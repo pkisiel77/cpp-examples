@@ -1,6 +1,6 @@
 # Walidacja repozytorium
 
-Ten dokument opisuje, jak lokalnie sprawdzić linki, przykłady, testy i ebooki
+Ten dokument opisuje, jak lokalnie sprawdzić linki, przykłady i testy
 z głównej ścieżki kursu. Używaj go przed zajęciami, po większych zmianach w
 materiałach albo przed przygotowaniem pull requesta.
 
@@ -17,12 +17,6 @@ sh tools/check-examples.sh
 Skrypt kompiluje przykłady z katalogów `examples`, uruchamia testy z katalogów
 `tests` oraz sprawdza przykłady wieloplikowe z segmentów `08` i `09`.
 
-Jeśli zmieniasz ebook, uruchom dodatkowo:
-
-```sh
-sh tools/check-ebooks.sh
-```
-
 ## Co sprawdza skrypt
 
 `tools/check-examples.sh` wykonuje:
@@ -38,33 +32,6 @@ sh tools/check-ebooks.sh
 
 Skrypt pomija katalogi `archive`, ponieważ zawierają materiały historyczne,
 które nie muszą być częścią bieżącej ścieżki zajęć.
-
-## Walidacja ebooków
-
-`tools/check-ebooks.sh` buduje obie wersje ebooka:
-
-- sprawdza spójność metadanych wersji PL i EN,
-- sprawdza, czy źródła wymienione w manifestach istnieją, nie są puste, nie są zdublowane i zaczynają się od właściwego front matter,
-- PL: `ebook/build/cpp-kurs.pdf` i `ebook/build/cpp-kurs.epub`,
-- EN: `ebook/build/cpp-course-en.pdf` i `ebook/build/cpp-course-en.epub`.
-
-Skrypt sprawdza też, czy istnieją gotowe pliki do pobrania w `ebook/download/`.
-Uruchamiaj go po zmianach w:
-
-- `ebook/manifest.txt`,
-- `ebook/metadata.yaml`,
-- `ebook/front-matter.md`,
-- `ebook/en/manifest.txt`,
-- `ebook/en/metadata.yaml`,
-- `ebook/en/front-matter.md`,
-- `ebook/README.md`,
-- `ebook/en/README.md`,
-- rozdziałach ebooka PL albo EN,
-- `ebook/CHANGELOG.md`,
-- skryptach `tools/build-ebook.sh` i `tools/check-ebooks.sh`.
-
-Jeśli zmiana treści ebooka jest zatwierdzona, przebuduj odpowiednią wersję i
-skopiuj nowe PDF/EPUB do `ebook/download/`.
 
 ## Konfiguracja
 
@@ -104,8 +71,6 @@ błędzie. W takim przypadku sprawdź:
 ## CI
 
 Ten sam skrypt przykładów działa w GitHub Actions po `push` i `pull_request`.
-CI uruchamia też lekki check metadanych ebooka:
-`python3 tools/check-ebook-metadata.py`.
 
 Konfiguracja znajduje się w:
 
@@ -113,13 +78,8 @@ Konfiguracja znajduje się w:
 .github/workflows/check-examples.yml
 ```
 
-Dzięki temu lokalne uruchomienie `sh tools/check-examples.sh` oraz
-`python3 tools/check-ebook-metadata.py` daje podobny wynik do sprawdzenia w
-repozytorium zdalnym.
-
-PDF i EPUB nie są obecnie budowane w GitHub Actions. Sprawdzaj je lokalnie
-komendą `sh tools/check-ebooks.sh`, szczególnie przed commitem zmieniającym
-katalog `ebook/`.
+Dzięki temu lokalne uruchomienie `sh tools/check-examples.sh` daje podobny
+wynik do sprawdzenia w repozytorium zdalnym.
 
 ## Kiedy uruchamiać
 
@@ -128,6 +88,5 @@ Uruchom pełną walidację:
 - po dodaniu albo zmianie przykładu `.cpp`,
 - po dodaniu testu w katalogu `tests`,
 - po zmianie skryptu build,
-- po zmianie źródeł ebooka albo plików do pobrania,
 - przed commitem obejmującym większą zmianę w materiałach,
 - przed zajęciami, jeśli chcesz upewnić się, że przykłady nadal się kompilują.

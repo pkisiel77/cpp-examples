@@ -11,7 +11,7 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 EXCLUDED_DIRS = {".git"}
-EXCLUDED_PATHS = {Path("ebook/build")}
+EXCLUDED_PATHS: set[Path] = set()
 LINK_PATTERN = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 
 

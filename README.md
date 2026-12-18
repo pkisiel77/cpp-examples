@@ -19,21 +19,12 @@ Dla prowadzącego:
 - walidacja repozytorium jest opisana w [docs/walidacja-repo.md](docs/walidacja-repo.md),
 - audyt przykładów jest w [docs/przyklady-do-uzupelnienia.md](docs/przyklady-do-uzupelnienia.md).
 
-## Pobierz ebook
+## Ebook
 
-Aktualne wersje ebooka można pobrać bez budowania lokalnego.
-
-Wersja polska:
-
-- [PDF PL](ebook/download/cpp-kurs.pdf),
-- [EPUB PL](ebook/download/cpp-kurs.epub).
-
-Wersja angielska:
-
-- [PDF EN](ebook/download/cpp-course-en.pdf),
-- [EPUB EN](ebook/download/cpp-course-en.epub).
-
-Źródła i instrukcja budowania są w katalogu [ebook](ebook/README.md).
+Na podstawie tego kursu powstaje ebook „Kurs C++” w wersji polskiej
+i angielskiej (PDF i EPUB, z archiwum kodu przykładów). Ebook jest
+przygotowany dla osób uczących się samodzielnie i będzie dostępny w modelu
+„zapłać, ile chcesz”.
 
 ## Ścieżka nauki
 
@@ -104,17 +95,10 @@ Szczegóły użycia i interpretacji wyników są opisane w
 [docs/walidacja-repo.md](docs/walidacja-repo.md).
 Indeks wszystkich lokalnych skryptów jest w [tools/README.md](tools/README.md).
 
-Po zmianach w ebooku uruchom również:
-
-```sh
-sh tools/check-ebooks.sh
-```
-
 ## Status porządkowania
 
 Główna ścieżka `00`-`10` została ujednolicona do wspólnego formatu. Materiały
-źródłowe głównej ścieżki pozostają po polsku, a ebook ma gotowe wersje PL i EN
-do pobrania. Zadania TNT mają już mapę docelowego użycia: część została
+źródłowe głównej ścieżki pozostają po polsku. Zadania TNT mają już mapę docelowego użycia: część została
 przeniesiona do ćwiczeń pomostowych, a symulator bankomatu trafił do głównej
 listy projektów. Aktualny status zamknięcia prac jest opisany w
 [docs/status-porzadkowania.md](docs/status-porzadkowania.md).
