@@ -6,7 +6,7 @@ Celem lekcji jest zrozumienie, kiedy w C++ powstaje kopia obiektu, czym jest kon
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - klasy, obiekty i metody z lekcji [01-klasy-i-obiekty.md](01-klasy-i-obiekty.md),
 - konstruktory i enkapsulację z lekcji [02-konstruktory-i-enkapsulacja.md](02-konstruktory-i-enkapsulacja.md),
@@ -63,7 +63,10 @@ Pełny przykład znajduje się w pliku [examples/copy_constructor.cpp](examples/
 
 ### Domyślne kopiowanie
 
-Jeśli klasa ma proste pola, C++ potrafi wygenerować konstruktor kopiujący automatycznie.
+Jeśli nie napiszesz własnego konstruktora kopiującego, kompilator wygeneruje go
+automatycznie. Taki konstruktor kopiuje obiekt pole po polu. Dotyczy to także
+pól typu `std::string` czy `std::vector`, bo te typy same potrafią się
+poprawnie skopiować.
 
 ```cpp
 class Punkt
@@ -84,7 +87,35 @@ a.y = 2;
 Punkt b = a;
 ```
 
-Własny konstruktor kopiujący piszemy wtedy, gdy chcemy mieć specjalne zachowanie podczas kopiowania albo gdy klasa zarządza zasobem.
+### Konstruktor kopiujący a operator przypisania
+
+Kopiowanie może wywołać dwie różne operacje:
+
+```cpp
+Konto konto2 = konto1; // konstruktor kopiujący: powstaje nowy obiekt
+konto2 = konto1;       // operator przypisania: istniejący obiekt dostaje nowe wartości
+```
+
+Konstruktor kopiujący tworzy nowy obiekt. Operator przypisania kopiującego
+(`operator=`) zmienia obiekt, który już istnieje. Kompilator generuje
+automatycznie obie te operacje.
+
+### Kiedy pisać własne kopiowanie
+
+Własny konstruktor kopiujący piszemy wtedy, gdy kopiowanie pole po polu nie
+wystarcza. Typowy przypadek to klasa, która sama zarządza zasobem, np. trzyma
+surowy wskaźnik do pamięci przydzielonej przez `new`. Skopiowanie samego
+wskaźnika dałoby dwa obiekty wskazujące tę samą pamięć. Każdy z nich próbowałby
+ją potem zwolnić.
+
+Tu obowiązuje **reguła trzech**: jeśli klasa potrzebuje własnego destruktora,
+konstruktora kopiującego albo operatora przypisania kopiującego, to prawie na
+pewno potrzebuje wszystkich trzech.
+
+W nowoczesnym C++ częściej stosuje się **regułę zera**. Zamiast ręcznie
+zarządzać zasobem, używamy typów, które robią to same: `std::string`,
+`std::vector`, `std::unique_ptr`. Wtedy nie trzeba pisać żadnej z tych trzech
+operacji, a kopiowanie wygenerowane przez kompilator jest poprawne.
 
 Na tym etapie najważniejsze jest rozumienie, kiedy kopia powstaje.
 
@@ -222,3 +253,5 @@ Program powinien:
 3. Dlaczego konstruktor kopiujący przyjmuje `const Konto&`, a nie `Konto`?
 4. Kiedy funkcja powinna przyjmować obiekt przez `const` referencję?
 5. Czy zmiana kopii obiektu zmienia oryginał?
+6. Czym różni się `Konto b = a;` od `b = a;`?
+7. Co mówi reguła trzech, a co reguła zera?

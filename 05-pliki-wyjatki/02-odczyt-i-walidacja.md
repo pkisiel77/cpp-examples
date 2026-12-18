@@ -6,7 +6,7 @@ Celem lekcji jest nauczenie się sprawdzania, czy odczyt z pliku lub wejścia u�
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - instrukcje warunkowe z segmentu [02-sterowanie-i-petle](../02-sterowanie-i-petle/README.md),
 - pętle z segmentu [02-sterowanie-i-petle](../02-sterowanie-i-petle/README.md),
@@ -117,8 +117,9 @@ while (std::getline(plik, linia))
 {
     std::istringstream strumienLinii(linia);
     int liczba = 0;
+    std::string reszta;
 
-    if (strumienLinii >> liczba)
+    if ((strumienLinii >> liczba) && !(strumienLinii >> reszta))
     {
         std::cout << "Liczba: " << liczba << std::endl;
     }
@@ -128,6 +129,11 @@ while (std::getline(plik, linia))
     }
 }
 ```
+
+Sam warunek `strumienLinii >> liczba` nie wystarczy. Dla linii `4.5` odczyt
+zatrzyma się na kropce i zwróci `4`, a dla `10abc` zwróci `10`. Dlatego po
+liczbie próbujemy odczytać jeszcze jedno słowo do zmiennej `reszta`. Linia jest
+poprawna tylko wtedy, gdy liczba się wczytała, a po niej nic już nie zostało.
 
 Do `std::istringstream` potrzebny jest nagłówek:
 

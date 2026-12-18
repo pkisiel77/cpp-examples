@@ -2,7 +2,7 @@
 
 ## Cel lekcji
 
-Celem lekcji jest pierwsze, praktyczne użycie `std::thread`. Student powinien
+Celem lekcji jest pierwsze, praktyczne użycie `std::thread`. Po lekcji będziesz
 umieć uruchomić funkcję w osobnym wątku, poczekać na zakończenie przez `join`
 oraz rozumieć, dlaczego wspólne dane trzeba chronić.
 

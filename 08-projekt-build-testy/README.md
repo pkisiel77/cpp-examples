@@ -6,7 +6,7 @@ testami i podstawową automatyzacją.
 
 ## Cele segmentu
 
-Po zakończeniu segmentu student powinien umieć:
+Po zakończeniu segmentu będziesz umieć:
 
 - rozdzielić program na pliki nagłówkowe i źródłowe,
 - wyjaśnić rolę preprocesora i dyrektywy `#include`,

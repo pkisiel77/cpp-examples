@@ -6,7 +6,7 @@ Celem lekcji jest poznanie podstawowych algorytmów STL: `std::sort`, `std::find
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - podstawy STL z lekcji [01-wprowadzenie-do-stl.md](01-wprowadzenie-do-stl.md),
 - `std::vector` z lekcji [02-vector.md](02-vector.md),

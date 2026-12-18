@@ -3,13 +3,13 @@
 ## Cel lekcji
 
 Celem lekcji jest zrozumienie, czym jest kompilator i jak użyć go do
-uruchomienia pierwszego programu C++. Po tej lekcji student powinien potrafić
+uruchomienia pierwszego programu C++. Po tej lekcji będziesz potrafić
 sprawdzić, czy kompilator jest zainstalowany, skompilować prosty plik `.cpp`
 i uruchomić powstały program.
 
 ## Wymagania wstępne
 
-Przed lekcją student powinien umieć:
+Przed lekcją warto umieć:
 
 - otworzyć terminal,
 - przejść do katalogu z plikami,

@@ -6,7 +6,7 @@ Celem lekcji jest nauczenie się podstaw pracy z `std::vector`: tworzenia wektor
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - tablice z segmentu [03-funkcje-tablice-napisy](../03-funkcje-tablice-napisy/README.md),
 - pętle z segmentu [02-sterowanie-i-petle](../02-sterowanie-i-petle/README.md),

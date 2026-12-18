@@ -4,7 +4,7 @@ Ten segment wprowadza programowanie obiektowe jako sposób modelowania większyc
 
 ## Cele segmentu
 
-Po zakończeniu segmentu student powinien umieć:
+Po zakończeniu segmentu będziesz umieć:
 
 - zdefiniować prostą klasę,
 - utworzyć obiekt klasy,

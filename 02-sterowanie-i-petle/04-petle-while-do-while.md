@@ -6,7 +6,7 @@ Celem lekcji jest nauczenie pętli zależnych od warunku: `while` i `do while`.
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - [01-instrukcje-warunkowe.md](01-instrukcje-warunkowe.md),
 - [03-petla-for.md](03-petla-for.md),

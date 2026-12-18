@@ -6,7 +6,7 @@ Celem lekcji jest poznanie tablic jednowymiarowych: deklaracji, inicjalizacji, i
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - pętlę `for` z segmentu [02-sterowanie-i-petle](../02-sterowanie-i-petle/README.md),
 - funkcje z lekcji [01-funkcje-podstawy.md](01-funkcje-podstawy.md),

@@ -6,7 +6,7 @@ Celem lekcji jest zrozumienie, czym jest funkcja, jak ją zadeklarować, zdefini
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - podstawową strukturę programu z funkcją `main`,
 - typy danych i zmienne,

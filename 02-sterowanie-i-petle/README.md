@@ -4,7 +4,7 @@ Ten segment uczy sterowania przepływem programu: podejmowania decyzji, powtarza
 
 ## Cele segmentu
 
-Po zakończeniu segmentu student powinien umieć:
+Po zakończeniu segmentu będziesz umieć:
 
 - używać instrukcji `if`, `else if` i `else`,
 - używać instrukcji `switch`,
@@ -15,7 +15,7 @@ Po zakończeniu segmentu student powinien umieć:
 - używać `break` i `continue` w prostych przypadkach,
 - rozwiązywać zadania wymagające warunków i powtórzeń.
 
-## Docelowa kolejność lekcji
+## Kolejność lekcji
 
 1. [01-instrukcje-warunkowe.md](01-instrukcje-warunkowe.md) - `if`, `else`, porównania, operatory logiczne.
 2. [02-switch-i-operator-warunkowy.md](02-switch-i-operator-warunkowy.md) - `switch` oraz `?:`.

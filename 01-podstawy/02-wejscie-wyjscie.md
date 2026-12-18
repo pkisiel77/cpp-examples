@@ -6,7 +6,7 @@ Celem lekcji jest nauczenie podstawowej komunikacji programu z użytkownikiem: w
 
 ## Wymagania wstępne
 
-Student powinien rozumieć materiał z lekcji [01-pierwszy-program.md](01-pierwszy-program.md): funkcję `main`, dołączanie biblioteki `iostream`, kompilację i uruchamianie programu.
+Warto rozumieć materiał z lekcji [01-pierwszy-program.md](01-pierwszy-program.md): funkcję `main`, dołączanie biblioteki `iostream`, kompilację i uruchamianie programu.
 
 ## Krótka teoria
 

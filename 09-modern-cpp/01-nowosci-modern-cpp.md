@@ -3,7 +3,7 @@
 ## Cel lekcji
 
 Celem lekcji jest uporządkowanie najważniejszych elementów współczesnego C++.
-Student powinien rozpoznać konstrukcje wprowadzone od C++11 wzwyż i rozumieć,
+Po lekcji będziesz umieć rozpoznać konstrukcje wprowadzone od C++11 wzwyż i rozumieć,
 które z nich poprawiają bezpieczeństwo, czytelność oraz organizację kodu.
 
 ## Wymagania wstępne

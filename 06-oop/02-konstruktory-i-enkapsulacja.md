@@ -6,7 +6,7 @@ Celem lekcji jest zrozumienie, po co stosujemy konstruktory, pola `private` oraz
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - klasy i obiekty z lekcji [01-klasy-i-obiekty.md](01-klasy-i-obiekty.md),
 - funkcje z segmentu [03-funkcje-tablice-napisy](../03-funkcje-tablice-napisy/README.md),

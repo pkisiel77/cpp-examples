@@ -6,7 +6,7 @@ Celem lekcji jest połączenie obsługi plików, walidacji wejścia i funkcji w 
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - podstawy plików tekstowych z lekcji [01-pliki-tekstowe.md](01-pliki-tekstowe.md),
 - walidację odczytu z lekcji [02-odczyt-i-walidacja.md](02-odczyt-i-walidacja.md),

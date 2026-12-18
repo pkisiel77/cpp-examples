@@ -12,7 +12,7 @@ zakres jest mniejszy: najważniejsze są podział na moduły, testy i czytelny b
 
 ## Wymagania wstępne
 
-Przed wykonaniem ćwiczenia student powinien znać:
+Przed wykonaniem ćwiczenia warto znać:
 
 - podział programu na pliki `.h` i `.cpp`,
 - strukturę katalogów `include`, `src`, `tests`, `build`,

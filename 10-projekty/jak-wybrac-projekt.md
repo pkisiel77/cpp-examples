@@ -1,7 +1,7 @@
 # Jak wybrać projekt
 
 Ten dokument pomaga dobrać temat projektu do poziomu zaawansowania, czasu i
-materiału, który student chce przećwiczyć. Najpierw wybierz stabilny wariant
+materiału, który chcesz przećwiczyć. Najpierw wybierz stabilny wariant
 minimum, a dopiero potem planuj rozszerzenia.
 
 ## 1. Wybierz poziom trudności
@@ -52,7 +52,7 @@ Przed zatwierdzeniem tematu odpowiedz na pytania:
 
 - Czy umiesz opisać wariant minimum w pięciu punktach?
 - Czy projekt da się uruchomić w terminalu bez dodatkowych bibliotek?
-- Czy jesteś w stanie przygotować pierwszą działającą wersję w ciągu jednych lub dwóch zajęć?
+- Czy jesteś w stanie przygotować pierwszą działającą wersję w ciągu jednej lub dwóch sesji pracy?
 - Czy wiesz, jakie dane program będzie przechowywał?
 - Czy potrafisz wymienić trzy scenariusze sprawdzenia?
 
@@ -73,7 +73,7 @@ Dobry pierwszy plan ma małe kroki:
 
 ## 5. Nie zaczynaj od rozszerzeń
 
-Rozszerzenia są oceniane dopiero wtedy, gdy wariant minimum działa stabilnie.
+Rozszerzenia mają sens dopiero wtedy, gdy wariant minimum działa stabilnie.
 Najczęstszy błąd to rozpoczęcie od funkcji dodatkowych, zanim program potrafi
 wykonać podstawowy przypadek użycia od początku do końca.
 

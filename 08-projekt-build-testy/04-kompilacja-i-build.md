@@ -3,7 +3,7 @@
 ## Cel lekcji
 
 Celem lekcji jest zrozumienie, jak kompilować projekt złożony z kilku plików
-oraz czym różni się kompilacja od linkowania. Student powinien umieć zbudować
+oraz czym różni się kompilacja od linkowania. Po lekcji będziesz umieć zbudować
 aplikację jedną komendą, przygotować pliki obiektowe i użyć prostego skryptu
 build.
 

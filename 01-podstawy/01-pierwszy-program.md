@@ -6,7 +6,7 @@ Celem lekcji jest zrozumienie, czym jest program w C++, gdzie zaczyna się jego 
 
 ## Wymagania wstępne
 
-Student powinien mieć przygotowane środowisko z segmentu [00-start](../00-start/README.md): edytor, kompilator i dostęp do terminala.
+Warto mieć przygotowane środowisko z segmentu [00-start](../00-start/README.md): edytor, kompilator i dostęp do terminala.
 
 ## Krótka teoria
 

@@ -6,7 +6,7 @@ edytorem, repozytorium Git i prostą organizacją projektu.
 
 ## Cele segmentu
 
-Po zakończeniu segmentu student powinien umieć:
+Po zakończeniu segmentu będziesz umieć:
 
 - wyjaśnić, czym jest kompilator,
 - skompilować i uruchomić prosty program C++,
@@ -14,7 +14,9 @@ Po zakończeniu segmentu student powinien umieć:
 - wykonać podstawowe operacje w Git,
 - rozumieć rolę pliku `CMakeLists.txt`,
 - odróżnić ręczną kompilację od budowania projektu,
+<!-- ebook:skip -->
 - odnaleźć związek materiału z kwalifikacjami technika programisty.
+<!-- /ebook:skip -->
 
 ## Kolejność lekcji
 
@@ -22,7 +24,9 @@ Po zakończeniu segmentu student powinien umieć:
 2. [vs-code.md](vs-code.md) - edytor i konfiguracja pracy.
 3. [git.md](git.md) - podstawy pracy z repozytorium.
 4. [cmake.md](cmake.md) - wprowadzenie do CMake.
+<!-- ebook:skip -->
 5. [technik-programista.md](technik-programista.md) - kontekst programu nauczania.
+<!-- /ebook:skip -->
 
 ## Status porządkowania
 
@@ -37,12 +41,12 @@ Lekcje w tym segmencie są uporządkowane w docelowym formacie:
 
 ## Efekt końcowy
 
-Student potrafi skompilować prosty program, uruchomić go lokalnie, pracować
+Potrafisz skompilować prosty program, uruchomić go lokalnie, pracować
 w edytorze i zapisać zmiany w repozytorium.
 
 ## Checklist dla studenta
 
-Po przejściu segmentu student powinien umieć:
+Po przejściu segmentu będziesz umieć:
 
 - uruchomić edytor i terminal,
 - sprawdzić dostępność kompilatora C++,

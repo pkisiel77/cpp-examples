@@ -2,8 +2,7 @@
 
 ## Cel lekcji
 
-Celem lekcji jest praktyczne użycie wyrażeń lambda z algorytmami STL. Student
-powinien umieć napisać prostą lambdę, przekazać ją jako predykat oraz
+Celem lekcji jest praktyczne użycie wyrażeń lambda z algorytmami STL. Po lekcji będziesz umieć napisać prostą lambdę, przekazać ją jako predykat oraz
 zrozumieć, czym jest przechwytywanie zmiennych.
 
 ## Wymagania wstępne

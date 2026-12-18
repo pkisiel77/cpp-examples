@@ -11,14 +11,14 @@ dziedziczenie oraz wywoływanie metod przez interfejs klasy bazowej.
 
 ## Wymagania wstępne
 
-Przed wykonaniem ćwiczenia student powinien znać:
+Przed wykonaniem ćwiczenia warto znać:
 
 - klasy i obiekty,
 - pola prywatne,
 - konstruktory,
 - metody `const`,
-- podstawy dziedziczenia,
-- podstawy pracy z `std::vector`.
+- dziedziczenie, metody wirtualne, klasy abstrakcyjne i `std::unique_ptr`
+  z lekcji [05-dziedziczenie.md](05-dziedziczenie.md).
 
 ## Opis zadania
 
@@ -87,11 +87,20 @@ private:
 };
 ```
 
+Słowo `explicit` przy konstruktorze z jednym parametrem blokuje niejawną
+konwersję. Bez niego zapis `Kwadrat k = 2.0;` skompilowałby się i po cichu
+utworzył kwadrat.
+
 W funkcji `main` możesz użyć `std::unique_ptr<Figura>`, aby bezpiecznie
 przechowywać obiekty różnych klas w jednej kolekcji:
 
 ```cpp
+#include <memory>
+#include <vector>
+
 std::vector<std::unique_ptr<Figura>> figury;
+figury.push_back(std::make_unique<Kwadrat>(2.0));
+figury.push_back(std::make_unique<Kolo>(1.0));
 ```
 
 Kompilowalny punkt startowy znajduje się w
@@ -139,8 +148,8 @@ Po wykonaniu wariantu podstawowego możesz dodać:
 Wizualizacja w SFML może być dodatkiem, ale nie jest wymagana w minimalnej
 wersji ćwiczenia.
 
-Jeśli student chce użyć SFML, powinien potraktować to jako osobny etap po
-działającej wersji konsolowej.
+Jeśli chcesz użyć SFML, potraktuj to jako osobny etap po działającej wersji
+konsolowej.
 
 Wariant z SFML może zawierać:
 

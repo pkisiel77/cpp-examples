@@ -6,7 +6,7 @@ Celem lekcji jest zrozumienie, czym jest referencja, jak różni się od wskaźn
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - zmienne i typy danych,
 - funkcje,

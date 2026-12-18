@@ -62,7 +62,14 @@ Taki zapis jest bardziej opisowy niż samo `std::string`.
 klasy bazowej.
 
 ```cpp
-class EmailNotifier : public Notifier {
+class Notifier {
+public:
+    virtual ~Notifier() = default;
+
+    virtual void send(const Message& message) const = 0;
+};
+
+class ConsoleNotifier : public Notifier {
 public:
     void send(const Message& message) const override;
 };
@@ -92,13 +99,22 @@ Taki zapis jest przydatny, gdy chcemy jawnie pokazać intencję.
 ```cpp
 class Notifier {
 public:
+    Notifier() = default;
     Notifier(const Notifier&) = delete;
     Notifier& operator=(const Notifier&) = delete;
+    virtual ~Notifier() = default;
+
+    virtual void send(const Message& message) const = 0;
 };
 ```
 
 Można tak zabronić kopiowania obiektu, jeśli kopiowanie nie ma sensu albo
 mogłoby prowadzić do błędów.
+
+Zwróć uwagę na `Notifier() = default;`. Zadeklarowanie jakiegokolwiek
+konstruktora, także usuniętego konstruktora kopiującego, sprawia, że kompilator
+przestaje generować konstruktor domyślny. Bez tej linii nie dałoby się utworzyć
+obiektu klasy pochodnej, np. `ConsoleNotifier`.
 
 ## Przykład referencyjny
 

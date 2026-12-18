@@ -3,7 +3,7 @@
 ## Cel lekcji
 
 Celem lekcji jest praktyczne użycie trzech częstych elementów modern C++:
-`auto`, `nullptr` oraz inicjalizacji klamrowej. Student powinien rozumieć, kiedy
+`auto`, `nullptr` oraz inicjalizacji klamrowej. Po lekcji będziesz rozumieć, kiedy
 te konstrukcje poprawiają czytelność i bezpieczeństwo kodu.
 
 ## Wymagania wstępne

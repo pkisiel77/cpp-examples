@@ -12,7 +12,7 @@ wyjścia programu.
 
 ## Wymagania wstępne
 
-Przed wykonaniem ćwiczenia student powinien znać:
+Przed wykonaniem ćwiczenia warto znać:
 
 - deklarowanie i definiowanie funkcji,
 - przekazywanie napisu do funkcji,

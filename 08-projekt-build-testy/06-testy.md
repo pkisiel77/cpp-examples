@@ -3,7 +3,7 @@
 ## Cel lekcji
 
 Celem lekcji jest pokazanie, jak sprawdzać działanie funkcji i klas bez
-frameworka testowego. Student powinien umieć napisać osobny program testujący,
+frameworka testowego. Po lekcji będziesz umieć napisać osobny program testujący,
 uruchomić go po kompilacji i interpretować kod zakończenia programu.
 
 ## Wymagania wstępne

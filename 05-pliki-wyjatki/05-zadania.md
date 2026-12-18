@@ -17,8 +17,8 @@ c++ -std=c++17 -Wall -Wextra -pedantic nazwa_pliku.cpp -o program
 ```
 
 Jeśli program tworzy pliki pomocnicze, używaj prostych nazw, np. `dane.txt`, `liczby.txt`, `raport.txt`.
-Nie dodawaj plików wynikowych ani lokalnych danych testowych do commita, jeśli
-prowadzący nie poprosił o to wprost.
+Nie dodawaj plików wynikowych ani lokalnych danych testowych do repozytorium Git,
+chyba że zadanie wprost tego wymaga.
 
 Przed oddaniem zadania sprawdź:
 

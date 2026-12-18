@@ -3,7 +3,7 @@
 ## Cel lekcji
 
 Celem lekcji jest zrozumienie, jak przestrzenie nazw pomagają organizować kod i
-unikać konfliktów nazw. Student powinien umieć zdefiniować własną przestrzeń
+unikać konfliktów nazw. Po lekcji będziesz umieć zdefiniować własną przestrzeń
 nazw, użyć operatora zakresu `::` oraz świadomie korzystać z deklaracji `using`.
 
 ## Wymagania wstępne

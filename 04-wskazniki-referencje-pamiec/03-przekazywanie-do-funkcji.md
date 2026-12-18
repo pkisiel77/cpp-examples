@@ -6,7 +6,7 @@ Celem lekcji jest porównanie trzech sposobów przekazywania danych do funkcji: 
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - funkcje z segmentu [03-funkcje-tablice-napisy](../03-funkcje-tablice-napisy/README.md),
 - wskaźniki z lekcji [01-adresy-i-wskazniki.md](01-adresy-i-wskazniki.md),
