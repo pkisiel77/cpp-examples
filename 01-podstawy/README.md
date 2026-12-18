@@ -1,10 +1,10 @@
 # 01 - Podstawy C++
 
-Ten segment jest pierwszym właściwym blokiem kursu. Materiały są przygotowywane po polsku i mają prowadzić studenta od pierwszego programu do prostych zadań konsolowych.
+Ten segment jest pierwszym właściwym blokiem kursu. Prowadzi od pierwszego programu do prostych zadań konsolowych.
 
 ## Cele segmentu
 
-Po zakończeniu segmentu student powinien umieć:
+Po zakończeniu segmentu będziesz umieć:
 
 - opisać rolę algorytmu, programu i funkcji `main`,
 - napisać, skompilować i uruchomić prosty program C++,
@@ -15,7 +15,7 @@ Po zakończeniu segmentu student powinien umieć:
 - formatować podstawowe wyjście tekstowe,
 - rozwiązać proste zadania konsolowe.
 
-## Docelowa kolejność lekcji
+## Kolejność lekcji
 
 1. [01-pierwszy-program.md](01-pierwszy-program.md) - algorytm, program, `main`, komentarze, pierwszy kod.
 2. [02-wejscie-wyjscie.md](02-wejscie-wyjscie.md) - `cin`, `cout`, `getline`, argumenty programu.

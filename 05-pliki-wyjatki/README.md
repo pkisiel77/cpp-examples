@@ -4,7 +4,7 @@ Ten segment pokazuje, jak program może zapisywać dane poza pamięcią operacyj
 
 ## Cele segmentu
 
-Po zakończeniu segmentu student powinien umieć:
+Po zakończeniu segmentu będziesz umieć:
 
 - otworzyć plik tekstowy do odczytu,
 - otworzyć plik tekstowy do zapisu,

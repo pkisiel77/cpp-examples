@@ -6,7 +6,7 @@ Celem lekcji jest poznanie tablic dwuwymiarowych, czyli struktur przydatnych do 
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - tablice jednowymiarowe z lekcji [03-tablice.md](03-tablice.md),
 - pętle zagnieżdżone z segmentu [02-sterowanie-i-petle](../02-sterowanie-i-petle/05-break-continue-i-zagniezdzenia.md).

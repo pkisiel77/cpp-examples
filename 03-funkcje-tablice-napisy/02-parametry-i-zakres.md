@@ -6,7 +6,7 @@ Celem lekcji jest zrozumienie, jak funkcje otrzymują dane przez parametry, czym
 
 ## Wymagania wstępne
 
-Student powinien znać materiał z lekcji [01-funkcje-podstawy.md](01-funkcje-podstawy.md): definicję funkcji, deklarację funkcji, wywołanie funkcji i `return`.
+Warto znać materiał z lekcji [01-funkcje-podstawy.md](01-funkcje-podstawy.md): definicję funkcji, deklarację funkcji, wywołanie funkcji i `return`.
 
 ## Krótka teoria
 

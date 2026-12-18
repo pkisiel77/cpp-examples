@@ -6,7 +6,7 @@ Celem lekcji jest nauczenie zapisu decyzji w programie przy pomocy instrukcji `i
 
 ## Wymagania wstępne
 
-Student powinien znać podstawy z segmentu [01-podstawy](../01-podstawy/README.md): zmienne, typy danych, operatory arytmetyczne oraz wejście i wyjście.
+Warto znać podstawy z segmentu [01-podstawy](../01-podstawy/README.md): zmienne, typy danych, operatory arytmetyczne oraz wejście i wyjście.
 
 ## Krótka teoria
 

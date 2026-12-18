@@ -6,7 +6,7 @@ pliki, testy, organizację kodu i prostą dokumentację.
 
 ## Cele segmentu
 
-Po zakończeniu segmentu student powinien umieć:
+Po zakończeniu segmentu będziesz umieć:
 
 - wybrać temat projektu i doprecyzować wymagania,
 - podzielić rozwiązanie na mniejsze moduły,
@@ -60,9 +60,11 @@ Opisy w docelowym formacie:
 - `project-11-parser-csv.md`,
 - `project-12-symulator-bankomatu.md`.
 
+<!-- ebook:skip -->
 Uporządkowane materiały pomocnicze:
 
 - `tnt-tasks/`.
+<!-- /ebook:skip -->
 
 ## Dodatkowe zadania źródłowe
 
@@ -98,15 +100,17 @@ Projekt powinien zawierać:
 - krótki opis decyzji projektowych,
 - testy albo opis ręcznych scenariuszy sprawdzenia.
 
-Przed oddaniem pracy student powinien przejść przez
+Przed oddaniem pracy przejdź przez
 [checklistę projektu](checklista-projektu.md). Checklista zbiera wymagania
 techniczne, dokumentacyjne i demonstracyjne w jednym miejscu.
 
 W trakcie pracy warto korzystać też z
 [planu pracy nad projektem](plan-pracy-nad-projektem.md), który rozbija projekt
 na małe etapy: start, model danych, wariant minimum, testy, dokumentację i pokaz.
+<!-- ebook:skip:samouk -->
 Do odbioru i wpisania punktacji służy
 [karta oceny projektu](karta-oceny-projektu.md).
+<!-- /ebook:skip:samouk -->
 
 ## Wariant minimum i rozszerzenie
 

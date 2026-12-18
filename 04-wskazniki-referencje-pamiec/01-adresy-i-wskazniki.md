@@ -6,7 +6,7 @@ Celem lekcji jest zrozumienie, czym jest adres zmiennej, czym jest wskaźnik i j
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - zmienne i typy danych z segmentu [01-podstawy](../01-podstawy/README.md),
 - funkcje z segmentu [03-funkcje-tablice-napisy](../03-funkcje-tablice-napisy/README.md).

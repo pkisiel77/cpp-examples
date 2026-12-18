@@ -3,7 +3,7 @@
 ## Cel lekcji
 
 Celem lekcji jest rozróżnienie dwóch pojęć: klasycznego podziału programu na
-pliki `.h` i `.cpp` oraz modułów C++20. Student powinien rozumieć, że w tym
+pliki `.h` i `.cpp` oraz modułów C++20. Po lekcji będziesz rozumieć, że w tym
 kursie stabilną podstawą pozostaje podział na nagłówki i pliki źródłowe, a
 moduły C++20 są tematem rozszerzającym.
 

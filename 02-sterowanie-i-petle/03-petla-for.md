@@ -6,7 +6,7 @@ Celem lekcji jest nauczenie klasycznej pętli `for`, czyli konstrukcji używanej
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - [01-instrukcje-warunkowe.md](01-instrukcje-warunkowe.md),
 - [02-switch-i-operator-warunkowy.md](02-switch-i-operator-warunkowy.md),

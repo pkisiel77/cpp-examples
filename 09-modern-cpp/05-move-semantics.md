@@ -2,7 +2,7 @@
 
 ## Cel lekcji
 
-Celem lekcji jest zrozumienie podstaw semantyki przenoszenia. Student powinien
+Celem lekcji jest zrozumienie podstaw semantyki przenoszenia. Po lekcji będziesz
 umieć rozpoznać sytuację, w której obiekt jest kopiowany, oraz sytuację, w
 której zasoby mogą zostać przeniesione.
 

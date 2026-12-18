@@ -2,11 +2,11 @@
 
 ## Cel lekcji
 
-Celem lekcji jest poznanie trzech struktur danych z biblioteki standardowej: stosu, kolejki i listy dwukierunkowej. Student powinien rozumieć różnicę między LIFO i FIFO oraz wiedzieć, kiedy `std::list` jest lepszym wyborem niż `std::vector`.
+Celem lekcji jest poznanie trzech struktur danych z biblioteki standardowej: stosu, kolejki i listy dwukierunkowej. Po lekcji będziesz rozumieć różnicę między LIFO i FIFO oraz wiedzieć, kiedy `std::list` jest lepszym wyborem niż `std::vector`.
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - podstawy STL z lekcji [01-wprowadzenie-do-stl.md](01-wprowadzenie-do-stl.md),
 - `std::vector` z lekcji [02-vector.md](02-vector.md),

@@ -213,7 +213,7 @@ Użytkownik podaje:
 
 Wzór:
 
-```cpp
+```text
 BMI = masa / (wzrost * wzrost)
 ```
 
@@ -414,7 +414,7 @@ Student zalicza segment, jeśli potrafi samodzielnie:
 
 ## Mini-sprawdzian segmentu
 
-Przed przejściem dalej student powinien samodzielnie napisać mały program, który:
+Przed przejściem dalej warto samodzielnie napisać mały program, który:
 
 - pyta użytkownika o nazwę produktu, cenę i liczbę sztuk,
 - oblicza wartość zamówienia,

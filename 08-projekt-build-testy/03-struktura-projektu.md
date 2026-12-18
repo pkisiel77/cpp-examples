@@ -2,8 +2,7 @@
 
 ## Cel lekcji
 
-Celem lekcji jest uporządkowanie małego projektu C++ w katalogach. Student
-powinien rozumieć, gdzie trzymać publiczne nagłówki, implementacje, testy oraz
+Celem lekcji jest uporządkowanie małego projektu C++ w katalogach. Po lekcji będziesz rozumieć, gdzie trzymać publiczne nagłówki, implementacje, testy oraz
 pliki wynikowe budowania.
 
 ## Wymagania wstępne

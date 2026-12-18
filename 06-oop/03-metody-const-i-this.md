@@ -6,7 +6,7 @@ Celem lekcji jest zrozumienie, kiedy metoda klasy powinna być oznaczona jako `c
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - klasy i obiekty z lekcji [01-klasy-i-obiekty.md](01-klasy-i-obiekty.md),
 - konstruktory i enkapsulację z lekcji [02-konstruktory-i-enkapsulacja.md](02-konstruktory-i-enkapsulacja.md).
@@ -21,6 +21,11 @@ Metoda oznaczona jako `const` obiecuje, że nie zmieni stanu obiektu.
 class Konto
 {
 public:
+    Konto(double saldoPoczatkowe)
+    {
+        saldo = saldoPoczatkowe;
+    }
+
     double pobierzSaldo() const
     {
         return saldo;
@@ -181,8 +186,6 @@ W materiałach stosujemy:
 - zmienne i metody: `camelCase` albo polskie nazwy bez znaków diakrytycznych, np. `pobierzSaldo`,
 - stałe: wielkie litery tylko wtedy, gdy są naprawdę stałymi globalnymi,
 - nazwy opisujące pojęcie z zadania, a nie szczegół techniczny.
-
-W istniejących przykładach mogą pojawiać się starsze style. Nowe materiały powinny być spójne i czytelne.
 
 ## Typowe błędy
 

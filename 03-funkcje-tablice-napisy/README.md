@@ -4,7 +4,7 @@ Ten segment uczy dzielenia programu na funkcje oraz pracy z prostymi kolekcjami 
 
 ## Cele segmentu
 
-Po zakończeniu segmentu student powinien umieć:
+Po zakończeniu segmentu będziesz umieć:
 
 - deklarować i definiować własne funkcje,
 - przekazywać argumenty do funkcji,
@@ -15,7 +15,7 @@ Po zakończeniu segmentu student powinien umieć:
 - wykonywać podstawowe operacje na `std::string`,
 - dzielić większe zadanie na mniejsze części.
 
-## Docelowa kolejność lekcji
+## Kolejność lekcji
 
 1. [01-funkcje-podstawy.md](01-funkcje-podstawy.md) - deklaracja, definicja, wywołanie, wartość zwracana.
 2. [02-parametry-i-zakres.md](02-parametry-i-zakres.md) - parametry funkcji, zmienne lokalne, proste przypadki przekazywania danych.

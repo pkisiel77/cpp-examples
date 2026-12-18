@@ -3,12 +3,12 @@
 ## Cel lekcji
 
 Celem lekcji jest przygotowanie edytora Visual Studio Code do pracy z kodem
-C++. Po tej lekcji student powinien umieć otworzyć katalog projektu, edytować
+C++. Po tej lekcji będziesz umieć otworzyć katalog projektu, edytować
 plik `.cpp`, uruchomić terminal w edytorze i skompilować program.
 
 ## Wymagania wstępne
 
-Przed lekcją student powinien:
+Przed lekcją warto:
 
 - mieć zainstalowany kompilator C++,
 - umieć otworzyć terminal,

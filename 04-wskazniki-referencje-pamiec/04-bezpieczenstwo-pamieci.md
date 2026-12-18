@@ -2,11 +2,11 @@
 
 ## Cel lekcji
 
-Celem lekcji jest poznanie podstawowych zasad bezpiecznej pracy ze wskaźnikami i referencjami.
+Celem lekcji jest poznanie podstawowych zasad bezpiecznej pracy ze wskaźnikami i referencjami oraz pierwsze spotkanie z pamięcią dynamiczną (`new` i `delete`).
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - wskaźniki z lekcji [01-adresy-i-wskazniki.md](01-adresy-i-wskazniki.md),
 - referencje z lekcji [02-referencje.md](02-referencje.md),
@@ -138,6 +138,74 @@ if (warunek)
 
 Im mniejszy zakres zmiennej, tym mniejsze ryzyko przypadkowego użycia jej w złym miejscu.
 
+## Pamięć dynamiczna: `new` i `delete`
+
+### Stos i sterta
+
+Zmienne lokalne powstają automatycznie i znikają po wyjściu z bloku `{ }`.
+Mówimy, że leżą na stosie. Czasem potrzebujemy pamięci, której rozmiar
+poznajemy dopiero w czasie działania programu albo która ma żyć dłużej niż
+funkcja. Taką pamięć przydziela się dynamicznie, na stercie.
+
+### `new` i `delete`
+
+Operator `new` przydziela pamięć i zwraca wskaźnik do niej. Pamięć przydzieloną
+przez `new` trzeba samodzielnie zwolnić operatorem `delete`.
+
+```cpp
+int* liczba = new int(42);
+std::cout << *liczba << std::endl;
+
+delete liczba;
+liczba = nullptr;
+```
+
+Tablicę przydziela się przez `new[]` i zwalnia przez `delete[]`:
+
+```cpp
+int rozmiar = 5;
+int* tablica = new int[rozmiar];
+
+for (int i = 0; i < rozmiar; i++)
+{
+    tablica[i] = i * i;
+}
+
+delete[] tablica;
+tablica = nullptr;
+```
+
+### Typowe błędy pamięci dynamicznej
+
+- **Wyciek pamięci**: brak `delete`. Pamięć pozostaje zajęta do końca
+  działania programu.
+- **Wiszący wskaźnik**: użycie wskaźnika po `delete`. To niezdefiniowane
+  zachowanie. Dlatego po `delete` warto od razu ustawić wskaźnik na `nullptr`.
+- **Podwójne zwolnienie**: dwa razy `delete` na tym samym adresie. To także
+  niezdefiniowane zachowanie.
+- **Pomylenie `delete` z `delete[]`**: pamięć z `new[]` musi być zwolniona
+  przez `delete[]`.
+
+### Jak tego unikać
+
+W nowoczesnym C++ rzadko pisze się `new` i `delete` ręcznie. Zamiast tego
+używa się typów, które same zwalniają pamięć, gdy przestają być potrzebne:
+
+- `std::vector<int>` zamiast tablicy z `new[]` (segment 07),
+- `std::string` zamiast ręcznie zarządzanych napisów,
+- `std::unique_ptr` zamiast surowego wskaźnika, który jest właścicielem obiektu
+  (segmenty 06 i 09).
+
+```cpp
+std::vector<int> liczby(rozmiar);
+std::unique_ptr<int> wartosc = std::make_unique<int>(42);
+```
+
+Taką technikę nazywa się RAII: zasób jest związany z czasem życia obiektu
+i zwalniany automatycznie w jego destruktorze. Warto jednak rozumieć `new`
+i `delete`, bo spotkasz je w starszym kodzie i w wyjaśnieniach, jak działają
+kontenery.
+
 ## Dobre praktyki
 
 - Ustawiaj pusty wskaźnik na `nullptr`.
@@ -147,6 +215,7 @@ Im mniejszy zakres zmiennej, tym mniejsze ryzyko przypadkowego użycia jej w zł
 - Używaj referencji, gdy argument musi istnieć.
 - Używaj `const` referencji, gdy funkcja ma tylko czytać większy obiekt.
 - Pisz małe funkcje, które jasno pokazują, kto modyfikuje dane.
+- Każde `new` musi mieć odpowiadające mu `delete` (a `new[]` odpowiadające `delete[]`), a jeszcze lepiej zastąp je `std::vector` lub `std::unique_ptr`.
 
 ## Zadania do wykonania
 
@@ -155,6 +224,7 @@ Im mniejszy zakres zmiennej, tym mniejsze ryzyko przypadkowego użycia jej w zł
 3. Napisz program, który bezpiecznie przechodzi po tablicy przez wskaźnik i jej rozmiar.
 4. Napisz funkcję `zwieksz`, która przyjmuje `int&`. Porównaj ją z wersją wskaźnikową.
 5. Znajdź w swoich wcześniejszych przykładach miejsca, w których można użyć `const` referencji.
+6. Wczytaj od użytkownika rozmiar `n`, przydziel tablicę `new int[n]`, wypełnij ją, wypisz sumę i zwolnij pamięć `delete[]`. Następnie przepisz program z użyciem `std::vector<int>`.
 
 ## Ćwiczenia dodatkowe
 
@@ -179,3 +249,5 @@ Program powinien:
 3. Dlaczego nie wolno zwracać adresu zmiennej lokalnej?
 4. Co oznacza wyjście poza zakres tablicy?
 5. Kiedy referencja jest bezpieczniejsza niż wskaźnik?
+6. Czym jest wyciek pamięci?
+7. Dlaczego po `delete` warto ustawić wskaźnik na `nullptr`?

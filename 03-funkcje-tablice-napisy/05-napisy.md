@@ -6,7 +6,7 @@ Celem lekcji jest poznanie podstaw pracy z napisami w C++ przy pomocy typu `std:
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - wejście i wyjście z segmentu [01-podstawy](../01-podstawy/02-wejscie-wyjscie.md),
 - pętle z segmentu [02-sterowanie-i-petle](../02-sterowanie-i-petle/README.md),
@@ -80,11 +80,15 @@ Możemy przechodzić po znakach napisu pętlą `for`.
 ```cpp
 std::string tekst = "program";
 
-for (int i = 0; i < tekst.length(); i++)
+for (int i = 0; i < static_cast<int>(tekst.length()); i++)
 {
     std::cout << tekst[i] << std::endl;
 }
 ```
+
+Metoda `length()` zwraca liczbę bez znaku (typ `std::size_t`). Porównanie jej
+z `int` bez `static_cast<int>` daje ostrzeżenie kompilatora przy flagach
+`-Wall -Wextra`.
 
 Możemy też użyć pętli zakresowej:
 
@@ -120,7 +124,7 @@ Funkcja sprawdzająca palindrom:
 bool czyPalindrom(std::string tekst)
 {
     int left = 0;
-    int right = tekst.length() - 1;
+    int right = static_cast<int>(tekst.length()) - 1;
 
     while (left < right)
     {

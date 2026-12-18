@@ -2,7 +2,7 @@
 
 Użyj tej listy przed oddaniem projektu i podczas krótkiego pokazu działania.
 Lista pomaga sprawdzić, czy projekt spełnia wariant minimum, czy da się go
-uruchomić na czystym stanowisku i czy student potrafi wyjaśnić własne decyzje.
+uruchomić na czystym stanowisku i czy potrafisz wyjaśnić własne decyzje.
 
 ## 1. Wariant minimum
 
@@ -42,7 +42,7 @@ uruchomić na czystym stanowisku i czy student potrafi wyjaśnić własne decyzj
 - [ ] Jest scenariusz dla poprawnych danych.
 - [ ] Jest scenariusz dla danych błędnych.
 - [ ] Jest scenariusz dla danych granicznych, np. pusta lista, zero, brak pliku.
-- [ ] Student potrafi uruchomić te scenariusze podczas odbioru projektu.
+- [ ] Potrafisz uruchomić te scenariusze podczas pokazu projektu.
 
 ## 6. Dokumentacja projektu
 
@@ -54,11 +54,11 @@ uruchomić na czystym stanowisku i czy student potrafi wyjaśnić własne decyzj
 
 ## 7. Pokaz i omówienie
 
-- [ ] Student potrafi uruchomić projekt bez pomocy prowadzącego.
-- [ ] Student potrafi wskazać najważniejsze funkcje, klasy albo moduły.
-- [ ] Student potrafi wyjaśnić, gdzie program przechowuje dane.
-- [ ] Student potrafi pokazać obsługę błędnego wejścia.
-- [ ] Student potrafi powiedzieć, co dodałby w kolejnej wersji.
+- [ ] Potrafisz uruchomić projekt samodzielnie, bez niczyjej pomocy.
+- [ ] Potrafisz wskazać najważniejsze funkcje, klasy albo moduły.
+- [ ] Potrafisz wyjaśnić, gdzie program przechowuje dane.
+- [ ] Potrafisz pokazać obsługę błędnego wejścia.
+- [ ] Potrafisz powiedzieć, co dodałby w kolejnej wersji.
 
 ## 8. Rozszerzenia
 

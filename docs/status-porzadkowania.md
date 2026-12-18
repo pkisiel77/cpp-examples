@@ -1,8 +1,8 @@
 # Status porządkowania materiałów
 
 Ten dokument zamyka bieżący etap porządkowania repozytorium z materiałami do
-nauki C++. Główne materiały źródłowe pozostają po polsku, a ebook ma już
-również pierwszą pełną edycję angielską.
+nauki C++. Główne materiały źródłowe pozostają po polsku. Ebook PL/EN oparty na tym
+kursie jest rozwijany w osobnym repozytorium.
 
 ## Zakres zakończony
 
@@ -14,8 +14,6 @@ Zakończone są:
 - tematy projektów zaliczeniowych w `10-projekty`,
 - przeniesienie najważniejszych zadań TNT do aktualnej struktury,
 - przykłady startowe dla trudniejszych miejsc projektowych,
-- ebook PL do pobrania jako PDF i EPUB,
-- ebook EN do pobrania jako PDF i EPUB,
 - lokalna walidacja przykładów, testów, linków i smoke checków.
 
 ## Najważniejsze punkty startowe
@@ -24,7 +22,6 @@ Dla studenta:
 
 - [README główne](../README.md),
 - [instrukcja dla studenta](student.md),
-- [ebook PL/EN](../ebook/README.md),
 - [co po segmencie](co-po-segmencie.md),
 - [checklista oddania](checklista-oddania.md).
 
@@ -33,7 +30,6 @@ Dla prowadzącego:
 - [przewodnik dla prowadzącego](prowadzacy.md),
 - [plan semestru](plan-semestru.md),
 - [postępy i ocenianie](postepy-i-ocenianie.md),
-- [ebook i pliki do pobrania](../ebook/README.md),
 - [walidacja repozytorium](walidacja-repo.md).
 
 Dla projektów:
@@ -66,5 +62,4 @@ gdy:
 
 Nowe materiały w głównej ścieżce powinny zachować polski język, format
 segmentów oraz możliwość walidacji przez `tools/check-examples.sh`, jeśli
-zawierają kod. Zmiany w ebooku angielskim powinny być spójne z wersją EN i
-odnotowane w `ebook/CHANGELOG.md`.
+zawierają kod.

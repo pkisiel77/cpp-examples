@@ -107,22 +107,41 @@ public:
     GameState state() const;
 
 private:
-    std::array<Cell, 9> cells_;
+    std::array<Cell, 9> cells_{};
 };
 ```
+
+Zapis `cells_{}` wypełnia planszę wartością `Cell::Empty`, bo jest to pierwsza
+wartość typu wyliczeniowego. Bez nawiasów `{}` pola tablicy miałyby wartości
+nieokreślone. Szkic wymaga nagłówka `<array>`.
 
 Pozycje mogą być numerowane od `1` do `9`, ponieważ jest to wygodne dla
 użytkownika. Wewnątrz programu można je przeliczać na indeksy od `0` do `8`.
 
 ## Strategia komputera
 
-Minimalna wersja strategii powinna:
+Widełki to ruch, po którym gracz ma jednocześnie dwie groźby wygranej.
+Przeciwnik może zablokować tylko jedną z nich, więc taki ruch zwykle wygrywa
+partię.
 
-1. Wygrać, jeśli komputer ma ruch kończący partię.
-2. Zablokować wygraną gracza, jeśli gracz ma taki ruch.
-3. Zająć środek, jeśli jest wolny.
-4. Zająć róg, jeśli jest wolny.
-5. Zająć dowolne wolne pole.
+Minimalna wersja strategii, która nigdy nie przegrywa, sprawdza reguły
+w kolejności:
+
+1. Wygraj, jeśli komputer ma ruch kończący partię.
+2. Zablokuj wygraną gracza, jeśli gracz ma taki ruch.
+3. Stwórz własne widełki, jeśli to możliwe.
+4. Zablokuj widełki gracza:
+   - jeśli gracz ma jedno pole, które dałoby mu widełki, zajmij je,
+   - jeśli ma kilka takich pól, postaw dwa własne znaki w jednej linii, tak
+     aby gracz musiał się bronić na polu, które nie daje mu widełek.
+5. Zajmij środek, jeśli jest wolny.
+6. Zajmij róg, jeśli jest wolny.
+7. Zajmij dowolne wolne pole.
+
+Same reguły 1, 2, 5, 6 i 7 nie wystarczą. Przykład: gracz gra w róg 1,
+komputer w środek 5, gracz w przeciwległy róg 9. Jeśli komputer zajmie teraz
+róg, gracz po wymuszonym bloku zbuduje widełki i wygra. Reguła 4 każe w tej
+sytuacji grać na bok (2, 4, 6 albo 8).
 
 Wersja rekomendowana powinna użyć algorytmu minimax. Dla planszy `3x3` jest to
 proste do policzenia, a komputer może grać optymalnie w każdej sytuacji.
@@ -171,7 +190,7 @@ Projekt jest zaliczony, jeśli:
 - poprawnie wykrywa remis,
 - komputer blokuje natychmiastową wygraną gracza,
 - komputer wykorzystuje własną natychmiastową wygraną,
-- komputer nigdy nie przegrywa przy poprawnej strategii,
+- komputer nigdy nie przegrywa,
 - kod jest podzielony na moduły,
 - zawiera instrukcję uruchomienia,
 - zawiera testy albo opis ręcznych scenariuszy sprawdzenia.

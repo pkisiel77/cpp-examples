@@ -6,7 +6,7 @@ Celem lekcji jest zrozumienie podstaw mechanizmu wyjątków w C++: `try`, `throw
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - funkcje z segmentu [03-funkcje-tablice-napisy](../03-funkcje-tablice-napisy/README.md),
 - podstawy odczytu i walidacji z lekcji [02-odczyt-i-walidacja.md](02-odczyt-i-walidacja.md),

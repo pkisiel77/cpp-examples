@@ -6,7 +6,7 @@ Celem lekcji jest poznanie dwóch dodatkowych sposobów zapisu decyzji w program
 
 ## Wymagania wstępne
 
-Student powinien znać materiał z lekcji [01-instrukcje-warunkowe.md](01-instrukcje-warunkowe.md): `if`, `else`, operatory porównania i operatory logiczne.
+Warto znać materiał z lekcji [01-instrukcje-warunkowe.md](01-instrukcje-warunkowe.md): `if`, `else`, operatory porównania i operatory logiczne.
 
 ## Krótka teoria
 

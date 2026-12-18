@@ -2,7 +2,7 @@
 
 ## Cel lekcji
 
-Celem lekcji jest rozdzielenie programu C++ na kilka plików. Student powinien
+Celem lekcji jest rozdzielenie programu C++ na kilka plików. Po lekcji będziesz
 rozumieć różnicę między deklaracją a definicją oraz wiedzieć, dlaczego pliki
 nagłówkowe nie powinny zawierać przypadkowych implementacji.
 

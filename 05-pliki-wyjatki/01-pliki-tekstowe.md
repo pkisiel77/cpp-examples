@@ -6,7 +6,7 @@ Celem lekcji jest poznanie podstaw zapisu, odczytu i dopisywania danych do pliku
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - zmienne i typy danych z segmentu [01-podstawy](../01-podstawy/README.md),
 - instrukcje warunkowe i pętle z segmentu [02-sterowanie-i-petle](../02-sterowanie-i-petle/README.md),

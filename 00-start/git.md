@@ -3,12 +3,12 @@
 ## Cel lekcji
 
 Celem lekcji jest poznanie podstawowych poleceń Git potrzebnych do pracy
-z materiałami kursu. Po tej lekcji student powinien umieć sprawdzić stan
+z materiałami kursu. Po tej lekcji będziesz umieć sprawdzić stan
 repozytorium, dodać zmiany do commita i zapisać je lokalnie.
 
 ## Wymagania wstępne
 
-Przed lekcją student powinien:
+Przed lekcją warto:
 
 - umieć otworzyć terminal,
 - umieć przejść do katalogu projektu,

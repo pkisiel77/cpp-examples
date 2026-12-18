@@ -2,8 +2,7 @@
 
 ## Cel lekcji
 
-Celem lekcji jest zrozumienie, po co automatyzować kompilację i testy. Student
-powinien umieć opisać podstawową ideę CI/CD oraz przygotować prosty workflow,
+Celem lekcji jest zrozumienie, po co automatyzować kompilację i testy. Po lekcji będziesz umieć opisać podstawową ideę CI/CD oraz przygotować prosty workflow,
 który po zmianie kodu uruchamia build i testy.
 
 ## Wymagania wstępne

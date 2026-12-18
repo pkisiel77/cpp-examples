@@ -6,7 +6,7 @@ Celem lekcji jest poznanie sterowania wykonaniem pętli za pomocą `break` i `co
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - [03-petla-for.md](03-petla-for.md),
 - [04-petle-while-do-while.md](04-petle-while-do-while.md),

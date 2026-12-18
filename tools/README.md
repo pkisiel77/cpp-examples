@@ -1,7 +1,6 @@
 # Narzędzia repozytorium
 
-Ten katalog zawiera proste skrypty do lokalnej walidacji materiałów, przykładów
-i ebooków. Wszystkie komendy uruchamiaj z katalogu głównego repozytorium.
+Ten katalog zawiera proste skrypty do lokalnej walidacji materiałów i przykładów. Wszystkie komendy uruchamiaj z katalogu głównego repozytorium.
 
 ## Walidacja przykładów
 
@@ -25,37 +24,4 @@ Przydatne zmienne:
 python3 tools/check-links.py
 ```
 
-Skrypt sprawdza lokalne linki Markdown poza katalogiem `ebook/build/`.
-
-## Budowanie ebooka
-
-Wersja polska:
-
-```sh
-sh tools/build-ebook.sh
-```
-
-Wersja angielska:
-
-```sh
-EBOOK_LANG=en sh tools/build-ebook.sh
-```
-
-Wyniki trafiają domyślnie do `ebook/build/`.
-
-## Walidacja ebooków
-
-```sh
-sh tools/check-ebooks.sh
-```
-
-Skrypt sprawdza metadane ebooków PL/EN, buduje PDF/EPUB i weryfikuje, czy
-gotowe pliki do pobrania istnieją w `ebook/download/`.
-
-Samo sprawdzenie metadanych:
-
-```sh
-python3 tools/check-ebook-metadata.py
-```
-
-Ten check jest lekki i działa również w GitHub Actions.
+Skrypt sprawdza lokalne linki Markdown w repozytorium.

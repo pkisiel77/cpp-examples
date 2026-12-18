@@ -299,10 +299,13 @@ Przykład:
 
 ```text
 input: "ABCD", "ACDF"
-output: 2
+output: 3
 ```
 
-To zadanie jest dodatkowe, ponieważ wymaga dynamicznego podejścia do problemu.
+Podciąg zachowuje kolejność znaków, ale nie muszą one leżeć obok siebie.
+W przykładzie wspólny podciąg o długości 3 to `ACD`.
+
+To zadanie jest dodatkowe, ponieważ wymaga programowania dynamicznego.
 
 ### Zadanie 23. Liczby skojarzone z funkcjami
 

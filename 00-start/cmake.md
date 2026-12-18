@@ -3,12 +3,12 @@
 ## Cel lekcji
 
 Celem lekcji jest zrozumienie, po co używa się CMake i jak wygląda minimalny
-plik `CMakeLists.txt` dla prostego programu C++. Po tej lekcji student powinien
+plik `CMakeLists.txt` dla prostego programu C++. Po tej lekcji będziesz
 umieć odróżnić ręczną kompilację pojedynczego pliku od budowania projektu.
 
 ## Wymagania wstępne
 
-Przed lekcją student powinien:
+Przed lekcją warto:
 
 - umieć skompilować pojedynczy plik `.cpp`,
 - znać podstawowe pojęcie katalogu projektu,

@@ -345,7 +345,7 @@ Dodaj do mini-projektu `README.md`, który zawiera:
 - informację, czego nie commitować.
 
 Jeśli chcesz przećwiczyć większy projekt wieloplikowy przed projektem
-zaliczeniowym, wykonaj
+końcowym, wykonaj
 [09-cwiczenie-kalkulator-rpn.md](09-cwiczenie-kalkulator-rpn.md).
 
 ## Wariant minimum

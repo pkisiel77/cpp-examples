@@ -4,7 +4,7 @@ Ten segment pokazuje standardowe kontenery C++ i ich praktyczne zastosowania. Ma
 
 ## Cele segmentu
 
-Po zakończeniu segmentu student powinien umieć:
+Po zakończeniu segmentu będziesz umieć:
 
 - dobrać kontener do prostego problemu,
 - używać `std::vector` do przechowywania listy danych,

@@ -6,7 +6,7 @@ Celem lekcji jest zrozumienie, czym jest STL, po co używamy kontenerów standar
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - tablice i pętle z segmentu [03-funkcje-tablice-napisy](../03-funkcje-tablice-napisy/README.md),
 - klasy i obiekty z segmentu [06-oop](../06-oop/README.md),

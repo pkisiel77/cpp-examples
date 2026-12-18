@@ -6,7 +6,7 @@ Celem lekcji jest nauczenie się pracy z `std::map`, czyli kontenerem przechowuj
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - podstawy STL z lekcji [01-wprowadzenie-do-stl.md](01-wprowadzenie-do-stl.md),
 - `std::vector` z lekcji [02-vector.md](02-vector.md),

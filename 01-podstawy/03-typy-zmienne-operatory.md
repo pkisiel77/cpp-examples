@@ -6,7 +6,7 @@ Celem lekcji jest zrozumienie, czym są typy danych, jak deklarować zmienne i j
 
 ## Wymagania wstępne
 
-Student powinien znać materiał z lekcji:
+Warto znać materiał z lekcji:
 
 - [01-pierwszy-program.md](01-pierwszy-program.md),
 - [02-wejscie-wyjscie.md](02-wejscie-wyjscie.md).

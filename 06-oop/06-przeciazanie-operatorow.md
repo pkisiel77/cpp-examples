@@ -6,7 +6,7 @@ Celem lekcji jest zrozumienie, czym jest przeciążanie operatorów i jak użyć
 
 ## Wymagania wstępne
 
-Student powinien znać:
+Warto znać:
 
 - klasy i obiekty z lekcji [01-klasy-i-obiekty.md](01-klasy-i-obiekty.md),
 - enkapsulację z lekcji [02-konstruktory-i-enkapsulacja.md](02-konstruktory-i-enkapsulacja.md),
@@ -46,6 +46,20 @@ Operator można zapisać jako metodę klasy.
 class Punkt
 {
 public:
+    Punkt(int x, int y) : x(x), y(y)
+    {
+    }
+
+    int pobierzX() const
+    {
+        return x;
+    }
+
+    int pobierzY() const
+    {
+        return y;
+    }
+
     Punkt operator+(const Punkt& inny) const
     {
         return Punkt(x + inny.x, y + inny.y);
@@ -56,6 +70,9 @@ private:
     int y;
 };
 ```
+
+Konstruktor `Punkt(int x, int y)` pozwala pisać `Punkt a(1, 2);`. Gettery
+`pobierzX()` i `pobierzY()` przydadzą się dalej przy operatorze `<<`.
 
 Słowo `operator+` oznacza przeciążenie operatora `+`.
 
@@ -151,6 +168,7 @@ Mniej precyzyjnie:
 ```cpp
 Punkt operator+(Punkt& inny)
 {
+    return Punkt(x + inny.x, y + inny.y);
 }
 ```
 
@@ -159,6 +177,7 @@ Lepiej:
 ```cpp
 Punkt operator+(const Punkt& inny) const
 {
+    return Punkt(x + inny.x, y + inny.y);
 }
 ```
 

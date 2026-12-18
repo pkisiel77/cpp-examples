@@ -3,7 +3,7 @@
 ## Cel lekcji
 
 Celem lekcji jest nauczenie się szybkiego sprawdzania kodu C++ bez tworzenia
-programu wynikowego. Student powinien umieć użyć kompilatora do kontroli
+programu wynikowego. Po lekcji będziesz umieć użyć kompilatora do kontroli
 składni, włączyć ostrzeżenia i odróżnić błąd kompilacji od błędu linkowania.
 
 ## Wymagania wstępne

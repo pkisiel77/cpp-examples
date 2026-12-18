@@ -1,10 +1,10 @@
 # 04 - Wskaźniki, referencje, pamięć
 
-Ten segment wprowadza pojęcia adresu, wskaźnika i referencji. Materiał powinien być prowadzony ostrożnie, ponieważ błędy w tej części często prowadzą do trudnych do diagnozowania problemów.
+Ten segment wprowadza pojęcia adresu, wskaźnika i referencji. Warto przerabiać go powoli, ponieważ błędy w tej części często prowadzą do trudnych do diagnozowania problemów.
 
 ## Cele segmentu
 
-Po zakończeniu segmentu student powinien umieć:
+Po zakończeniu segmentu będziesz umieć:
 
 - odróżnić wartość zmiennej od jej adresu,
 - używać operatora pobrania adresu `&`,
@@ -13,14 +13,15 @@ Po zakończeniu segmentu student powinien umieć:
 - używać operatora dereferencji `*`,
 - rozumieć podstawy referencji,
 - przekazywać dane do funkcji przez wskaźnik i przez referencję,
-- wskazać podstawowe ryzyka pracy z pamięcią.
+- wskazać podstawowe ryzyka pracy z pamięcią,
+- przydzielić i zwolnić pamięć przez `new` i `delete` oraz wskazać bezpieczniejsze alternatywy.
 
 ## Kolejność lekcji
 
 1. [01-adresy-i-wskazniki.md](01-adresy-i-wskazniki.md) - adres zmiennej, wskaźnik, `nullptr`, dereferencja.
 2. [02-referencje.md](02-referencje.md) - referencje i różnice względem wskaźników.
 3. [03-przekazywanie-do-funkcji.md](03-przekazywanie-do-funkcji.md) - przekazywanie przez wartość, wskaźnik i referencję.
-4. [04-bezpieczenstwo-pamieci.md](04-bezpieczenstwo-pamieci.md) - typowe błędy i dobre praktyki.
+4. [04-bezpieczenstwo-pamieci.md](04-bezpieczenstwo-pamieci.md) - typowe błędy, dobre praktyki, `new` i `delete`.
 5. [05-zadania.md](05-zadania.md) - zadania podstawowe i dodatkowe.
 
 ## Status porządkowania

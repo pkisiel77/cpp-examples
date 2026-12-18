@@ -11,7 +11,7 @@ aktualizowanie wyniku częściowego i obsługę przypadku braku danych.
 
 ## Wymagania wstępne
 
-Przed wykonaniem ćwiczenia student powinien znać:
+Przed wykonaniem ćwiczenia warto znać:
 
 - instrukcję `if`, `else if`, `else`,
 - pętle `while` albo `do while`,

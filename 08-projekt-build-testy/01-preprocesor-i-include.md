@@ -3,7 +3,7 @@
 ## Cel lekcji
 
 Celem lekcji jest zrozumienie, co dzieje się z plikiem C++ przed właściwą
-kompilacją. Student powinien umieć używać `#include`, prostych makr,
+kompilacją. Po lekcji będziesz umieć używać `#include`, prostych makr,
 kompilacji warunkowej oraz zabezpieczeń przed wielokrotnym dołączeniem pliku
 nagłówkowego.
 

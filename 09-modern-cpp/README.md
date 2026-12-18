@@ -7,7 +7,7 @@ nauki.
 
 ## Cele segmentu
 
-Po zakończeniu segmentu student powinien umieć:
+Po zakończeniu segmentu będziesz umieć:
 
 - rozpoznać wybrane elementy modern C++,
 - używać `auto`, `nullptr`, inicjalizacji klamrowej i pętli zakresowej,
