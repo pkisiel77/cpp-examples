@@ -79,11 +79,13 @@ g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o app
 ./app
 ```
 
-Na Windows z MinGW:
+Na Windows z MinGW terminal VS Code to zwykle PowerShell:
 
-```bash
-app.exe
+```powershell
+.\app.exe
 ```
+
+W klasycznym `cmd` wystarczy `app.exe`.
 
 ## Typowe problemy
 

@@ -17,7 +17,8 @@ Przed wykonaniem ćwiczenia warto znać:
 - pętle `while` albo `do while`,
 - typ `double`,
 - podstawowe operacje wejścia i wyjścia,
-- sprawdzanie poprawności danych wejściowych.
+- wczytywanie całej linii przez `std::getline`,
+- instrukcje `break` i `continue`.
 
 ## Opis zadania
 
@@ -31,8 +32,8 @@ Napisz program, który:
 - wyświetla liczbę poprawnie wczytanych wartości,
 - obsługuje sytuację, gdy użytkownik nie poda żadnej liczby.
 
-Zamiast obsługi klawisza `ESC` użyj rozwiązania przenośnego: użytkownik wpisuje
-`q`, `koniec` albo pustą linię, aby zakończyć wprowadzanie danych.
+Użytkownik kończy wprowadzanie danych, wpisując `q`, `koniec` albo pustą
+linię.
 
 ## Przykład działania
 
@@ -46,6 +47,38 @@ Liczba wartosci: 3
 Minimum: -2.5
 Maksimum: 10
 Srednia: 4
+```
+
+## Wskazówki: wczytywanie i sprawdzanie danych
+
+Wczytuj dane jako tekst, całymi liniami. `std::getline` wczyta też pustą linię,
+czego nie potrafi `std::cin >>`. Potem porównaj tekst z komendami kończącymi:
+
+```cpp
+std::string line;
+std::getline(std::cin, line);
+
+if (line.empty() || line == "q" || line == "koniec")
+{
+    break; // koniec wprowadzania danych
+}
+```
+
+`line.empty()` zwraca `true`, gdy linia jest pusta. Napisy porównujesz
+operatorem `==`, tak jak liczby.
+
+Aby sprawdzić, czy tekst jest poprawną liczbą, użyj funkcji `tryParseDouble`
+z punktu startowego (link poniżej). Zwraca `true`, gdy cały tekst jest liczbą,
+i zapisuje tę liczbę w drugim argumencie. Na razie traktuj ją jak gotowe
+narzędzie. Własne funkcje nauczysz się pisać w segmencie 03.
+
+```cpp
+double value = 0.0;
+if (!tryParseDouble(line, value))
+{
+    std::cout << "To nie jest poprawna liczba.\n";
+    continue; // pytamy o kolejną wartość
+}
 ```
 
 ## Wymagania techniczne

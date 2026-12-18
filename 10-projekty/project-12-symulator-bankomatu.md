@@ -106,8 +106,8 @@ enum class TransactionType {
 };
 
 struct Transaction {
-    TransactionType type;
-    double amount;
+    TransactionType type = TransactionType::Deposit;
+    double amount = 0.0;
     std::string description;
 };
 
@@ -115,16 +115,18 @@ class Account {
 public:
     Account(std::string id, std::string pin, double balance);
 
+    const std::string& id() const;
     bool verifyPin(const std::string& pin) const;
     double balance() const;
     bool deposit(double amount);
     bool withdraw(double amount);
     bool changePin(const std::string& oldPin, const std::string& newPin);
+    const std::vector<Transaction>& history() const;
 
 private:
     std::string id_;
     std::string pin_;
-    double balance_;
+    double balance_ = 0.0;
     std::vector<Transaction> history_;
 };
 ```

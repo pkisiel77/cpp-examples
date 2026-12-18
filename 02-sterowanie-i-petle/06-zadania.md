@@ -2,7 +2,7 @@
 
 ## Cel zestawu zadań
 
-Ten plik zbiera zadania do segmentu [02 - Sterowanie i pętle](README.md). Zadania sprawdzają instrukcje warunkowe, `switch`, operator `?:`, pętle oraz sterowanie wykonaniem pętli.
+Ten rozdział zbiera zadania do segmentu [02 - Sterowanie i pętle](README.md). Zadania sprawdzają instrukcje warunkowe, `switch`, operator `?:`, pętle oraz sterowanie wykonaniem pętli.
 
 ## Zasady wykonania
 
@@ -58,13 +58,13 @@ Wymagania:
 
 ### Zadanie 3. Kolejność rosnąca
 
-Napisz program, który wczytuje trzy liczby całkowite i sprawdza, czy są podane w kolejności rosnącej.
+Napisz program, który wczytuje trzy liczby całkowite i sprawdza, czy są podane w kolejności ściśle rosnącej, czyli każda kolejna liczba jest większa od poprzedniej.
 
 Przykłady:
 
-- `1 2 3` - kolejność rosnąca,
+- `1 2 3` - kolejność ściśle rosnąca,
 - `1 1 2` - nie jest ściśle rosnąca,
-- `3 2 1` - nie jest rosnąca.
+- `3 2 1` - nie jest ściśle rosnąca.
 
 ### Zadanie 4. Przedziały
 
@@ -223,7 +223,7 @@ Program powinien obsłużyć nieznaną opcję bez zakończenia działania.
 
 ### Zadanie 20. Potęgi dwójki
 
-Napisz program, który za pomocą pętli `while` wypisuje kolejne potęgi liczby `2`, aż do osiągnięcia wartości `m` podanej przez użytkownika.
+Napisz program, który za pomocą pętli `while` wypisuje kolejne potęgi liczby `2` nie większe niż wartość `m` podana przez użytkownika.
 
 Przykład dla `m = 20`:
 
@@ -342,7 +342,7 @@ Do zaliczenia segmentu wykonaj co najmniej:
 4. Zadanie 13 albo 15.
 5. Zadanie 17 albo 19.
 6. Zadanie 21 albo 22.
-7. Mini-sprawdzian segmentu z końca pliku.
+7. Mini-sprawdzian segmentu z końca rozdziału.
 
 Zadania 26-28 są dodatkowe. Możesz je robić po wykonaniu wariantu minimum.
 

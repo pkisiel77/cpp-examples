@@ -56,13 +56,13 @@ Przykłady:
 ## Przykład kodu: suma do zera
 
 ```cpp
-int liczba;
+int liczba = 0;
 int suma = 0;
 
 std::cout << "Podaj liczbe, 0 konczy program: ";
 std::cin >> liczba;
 
-while (liczba != 0)
+while (std::cin && liczba != 0)
 {
     suma += liczba;
 
@@ -72,6 +72,8 @@ while (liczba != 0)
 
 std::cout << "Suma: " << suma << std::endl;
 ```
+
+Warunek `std::cin` jest fałszywy, gdy odczyt się nie udał: wpisano coś, co nie jest liczbą, albo dane wejściowe się skończyły. Bez tego sprawdzenia pętla mogłaby nigdy się nie skończyć.
 
 Pełny przykład znajduje się w pliku [examples/while_sum_until_zero.cpp](examples/while_sum_until_zero.cpp).
 
@@ -94,7 +96,7 @@ Uwaga: po `while (warunek)` na końcu pętli `do while` stawiamy średnik.
 Przykład:
 
 ```cpp
-int wybor;
+int wybor = 0;
 
 do
 {
@@ -102,9 +104,16 @@ do
     std::cout << "0. Wyjscie\n";
     std::cout << "Wybor: ";
     std::cin >> wybor;
+
+    if (!std::cin)
+    {
+        wybor = 0; // odczyt się nie udał: kończymy
+    }
 }
 while (wybor != 0);
 ```
+
+Instrukcja `if (!std::cin)` kończy menu, gdy odczyt się nie udał, np. po wpisaniu litery. Bez niej pętla mogłaby nigdy się nie skończyć.
 
 Pełny przykład znajduje się w pliku [examples/do_while_menu.cpp](examples/do_while_menu.cpp).
 
@@ -162,8 +171,8 @@ W tym przykładzie `i` nigdy się nie zmienia, więc warunek `i <= 10` pozostaje
 ## Ćwiczenia dodatkowe
 
 1. Dodaj licznik prób w pętli `while`.
-2. Zmień menu `do while`, aby kończyło pracę po wyborze `0`.
-3. Dodaj obsługę błędnej wartości bez przerywania programu.
+2. Dodaj do menu z pliku [examples/do_while_menu.cpp](examples/do_while_menu.cpp) opcję `3`, która wypisuje, ile razy wybrano już opcję `1`.
+3. Dodaj obsługę błędnej wartości bez przerywania programu. Wskazówka: potrzebne są `std::cin.clear()` i `std::cin.ignore(...)`, opisane w segmencie 05 (lekcja o menu plikowym), więc możesz wrócić do tego ćwiczenia później.
 
 ## Kryteria zaliczenia
 

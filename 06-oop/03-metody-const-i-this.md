@@ -187,6 +187,11 @@ W materiałach stosujemy:
 - stałe: wielkie litery tylko wtedy, gdy są naprawdę stałymi globalnymi,
 - nazwy opisujące pojęcie z zadania, a nie szczegół techniczny.
 
+W większych przykładach i projektach (np. `MovieLibrary`, `Employee`,
+`Player` w segmencie 07) używamy też nazw angielskich. To normalne: w wielu
+zespołach kod pisze się po angielsku. Ważne, aby w jednym programie trzymać
+się jednego języka nazw.
+
 ## Typowe błędy
 
 ### Brak `const` przy getterze
@@ -225,7 +230,7 @@ Metoda `const` nie może zmieniać zwykłych pól obiektu.
 
 ### Niejasne nazwy
 
-Niepoprawnie:
+Mniej czytelnie:
 
 ```cpp
 class Data

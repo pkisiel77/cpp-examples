@@ -17,7 +17,8 @@ Przed lekcją warto:
 ## Krótka teoria
 
 CMake nie jest kompilatorem. CMake jest narzędziem, które generuje konfigurację
-budowania projektu dla właściwego kompilatora i systemu build.
+budowania projektu dla właściwego kompilatora i systemu budowania
+(np. Make albo Ninja).
 
 Ręczna kompilacja jest wygodna dla jednego pliku:
 
@@ -136,7 +137,7 @@ clang++ --version
 Jeśli w `CMakeLists.txt` wpiszesz `main.cpp`, a plik nazywa się inaczej,
 budowanie zakończy się błędem.
 
-### Mieszanie plików źródłowych i build
+### Mieszanie plików źródłowych z plikami w `build`
 
 Katalog `build/` powinien zawierać pliki generowane. Nie należy ręcznie
 edytować większości plików w tym katalogu.
@@ -161,7 +162,7 @@ cmake --version
 Przed zaliczeniem lekcji sprawdź, czy potrafisz:
 
 - wskazać rolę pliku `CMakeLists.txt`,
-- utworzyć katalog build poza kodem źródłowym,
+- utworzyć katalog `build` oddzielony od kodu źródłowego,
 - uruchomić `cmake -S . -B build`,
 - zbudować projekt komendą `cmake --build build`,
 - odróżnić pliki źródłowe od wygenerowanych artefaktów.

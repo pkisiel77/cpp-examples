@@ -120,7 +120,8 @@ Przykład znajduje się w pliku
 Kompilacja:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic examples/modern_cpp_overview.cpp -o modern_cpp_overview
+c++ -std=c++17 -Wall -Wextra -pedantic \
+  examples/modern_cpp_overview.cpp -o modern_cpp_overview
 ./modern_cpp_overview
 ```
 

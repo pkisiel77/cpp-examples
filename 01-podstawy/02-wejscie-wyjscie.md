@@ -71,7 +71,7 @@ Ten przykład znajduje się w pliku [examples/input_name.cpp](examples/input_nam
 
 ### Wczytywanie całej linii
 
-`std::cin >> zmienna` czyta dane do pierwszej spacji. Jeżeli potrzebujemy wczytać cały tekst, na przykład imię i nazwisko, używamy `std::getline`.
+`std::cin >> zmienna` czyta dane do pierwszego białego znaku (spacji, tabulatora albo końca linii). Jeżeli potrzebujemy wczytać cały tekst, na przykład imię i nazwisko, używamy `std::getline`.
 
 ```cpp
 #include <iostream>
@@ -91,17 +91,48 @@ int main()
 
 Ten przykład znajduje się w pliku [examples/input_line.cpp](examples/input_line.cpp).
 
+### Łączenie `>>` i `getline`
+
+Uwaga na kolejność wczytywania. Po `std::cin >> wiek` w strumieniu zostaje
+znak końca linii (Enter). Następne `std::getline` od razu go przeczyta
+i zwróci pusty tekst. Program nie poczeka wtedy na imię i nazwisko.
+
+Rozwiązanie: przed `std::getline` pomiń białe znaki manipulatorem `std::ws`.
+
+```cpp
+#include <iostream>
+#include <string>
+
+int main()
+{
+    int wiek = 0;
+    std::string imieINazwisko;
+
+    std::cout << "Podaj wiek: ";
+    std::cin >> wiek;
+
+    std::cout << "Podaj imie i nazwisko: ";
+    std::getline(std::cin >> std::ws, imieINazwisko);
+
+    std::cout << imieINazwisko << ", wiek: " << wiek << std::endl;
+    return 0;
+}
+```
+
 ### Argumenty programu
 
 Program może otrzymać dane już w chwili uruchomienia. Służą do tego argumenty funkcji `main`.
 
 ```cpp
 int main(int argc, char* argv[])
-{
-    // argc - liczba argumentow
-    // argv - tablica argumentow jako tekst
-}
 ```
+
+- `argc` - liczba argumentów,
+- `argv` - tablica argumentów jako tekst.
+
+Jeśli program nie korzysta z argumentów, pisz po prostu `int main()`.
+Nieużywane parametry `argc` i `argv` kompilator z flagą `-Wextra` zgłosi
+jako ostrzeżenie (`-Wunused-parameter`).
 
 Przykład:
 
@@ -126,14 +157,15 @@ Ten przykład znajduje się w pliku [examples/program_arguments.cpp](examples/pr
 Uruchomienie:
 
 ```sh
-c++ examples/program_arguments.cpp -o program_arguments
+g++ -std=c++17 -Wall -Wextra -pedantic \
+    examples/program_arguments.cpp -o program_arguments
 ./program_arguments Ala ma kota
 ```
 
 ## Zadania do wykonania
 
 1. Napisz program, który pyta użytkownika o imię i wypisuje powitanie.
-2. Napisz program, który pyta użytkownika o imię oraz wiek i wypisuje oba dane w jednym zdaniu.
+2. Napisz program, który pyta użytkownika o imię oraz wiek i wypisuje obie wartości w jednym zdaniu.
 3. Napisz program, który wczytuje dwie liczby całkowite i wypisuje ich sumę.
 4. Napisz program, który wczytuje imię i nazwisko w jednej linii przy pomocy `std::getline`.
 5. Napisz program, który wypisuje wszystkie argumenty przekazane przy uruchomieniu.

@@ -2,7 +2,7 @@
 
 ## Cel zestawu zadań
 
-Ten plik zbiera zadania do segmentu [03 - Funkcje, tablice, napisy](README.md). Zadania sprawdzają umiejętność dzielenia programu na funkcje oraz pracy z tablicami i napisami.
+Ten rozdział zbiera zadania do segmentu [03 - Funkcje, tablice, napisy](README.md). Zadania sprawdzają umiejętność dzielenia programu na funkcje oraz pracy z tablicami i napisami.
 
 ## Zasady wykonania
 
@@ -309,7 +309,7 @@ To zadanie jest dodatkowe, ponieważ wymaga programowania dynamicznego.
 
 ### Zadanie 23. Liczby skojarzone z funkcjami
 
-Przepisz zadanie o liczbach skojarzonych tak, aby program był podzielony na funkcje:
+Przepisz zadanie 21 o liczbach skojarzonych z segmentu [01 - Podstawy](../01-podstawy/05-zadania.md) tak, aby program był podzielony na funkcje:
 
 - `sumaDzielnikow`,
 - `czySkojarzone`,
@@ -325,7 +325,7 @@ Do zaliczenia segmentu wykonaj co najmniej:
 4. Zadanie 11 albo 12.
 5. Zadanie 16 albo 17.
 6. Zadanie 20.
-7. Mini-sprawdzian segmentu z końca pliku.
+7. Mini-sprawdzian segmentu z końca rozdziału.
 
 Zadania 21-23 są dodatkowe. Możesz je robić po wykonaniu wariantu minimum.
 

@@ -2,7 +2,7 @@
 
 ## Cel zestawu zadań
 
-Ten plik zbiera zadania do segmentu [07 - STL i struktury danych](README.md).
+Ten rozdział zbiera zadania do segmentu [07 - STL i struktury danych](README.md).
 Zadania sprawdzają użycie kontenerów, algorytmów STL, iteratorów, predykatów
 oraz łączenie struktur danych z klasami.
 
@@ -29,7 +29,7 @@ W zadaniach z tego segmentu zwracaj uwagę na:
 - dobór kontenera do sposobu użycia danych,
 - pętle zakresowe i `const auto&` tam, gdzie poprawiają czytelność,
 - algorytmy STL zamiast ręcznego sortowania lub wyszukiwania,
-- sprawdzanie wyniku `find` przed użyciem znalezionego elementu.
+- sprawdzanie wyniku `find` przed użyciem znalezionego elementu,
 - unikanie `operator[]` w `std::map`, jeśli samo wyszukiwanie nie powinno tworzyć wpisu.
 
 ## Poziom 1 - `std::vector`
@@ -193,9 +193,11 @@ ala ma kota ala
 
 Wynik:
 ala: 2
-ma: 1
 kota: 1
+ma: 1
 ```
+
+`std::map` wypisuje klucze alfabetycznie, dlatego `kota` jest przed `ma`.
 
 ### Zadanie 15. Magazyn
 
@@ -347,7 +349,7 @@ Do zaliczenia segmentu wykonaj co najmniej:
 4. Zadanie 12 albo 13.
 5. Zadanie 17 albo 18.
 6. Zadanie 19 albo 21.
-7. Mini-sprawdzian segmentu z końca pliku.
+7. Mini-sprawdzian segmentu z końca rozdziału.
 
 Zadania 22-24 są projektowe. Możesz je robić po wykonaniu wariantu minimum.
 

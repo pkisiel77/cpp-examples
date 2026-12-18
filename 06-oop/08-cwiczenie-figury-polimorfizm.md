@@ -52,7 +52,8 @@ Program powinien:
 Klasa bazowa:
 
 ```cpp
-class Figura {
+class Figura
+{
 public:
     virtual ~Figura() = default;
 
@@ -64,7 +65,8 @@ public:
 Klasy pochodne:
 
 ```cpp
-class Kwadrat : public Figura {
+class Kwadrat : public Figura
+{
 public:
     explicit Kwadrat(double bok);
 
@@ -75,7 +77,8 @@ private:
     double bok_;
 };
 
-class Kolo : public Figura {
+class Kolo : public Figura
+{
 public:
     explicit Kolo(double promien);
 
@@ -86,6 +89,10 @@ private:
     double promien_;
 };
 ```
+
+Podkreślnik na końcu nazwy pola (`bok_`, `promien_`) to popularna
+konwencja oznaczania pól prywatnych. Dzięki niej parametr konstruktora `bok`
+nie zasłania pola `bok_`, więc nie potrzebujesz `this->`.
 
 Słowo `explicit` przy konstruktorze z jednym parametrem blokuje niejawną
 konwersję. Bez niego zapis `Kwadrat k = 2.0;` skompilowałby się i po cichu
@@ -114,8 +121,8 @@ Minimalna wersja ćwiczenia powinna zawierać:
 2. Metodę czysto wirtualną `pole`.
 3. Metodę czysto wirtualną `opis`.
 4. Wirtualny destruktor w klasie bazowej.
-5. Klasę `Kwadrat` z prywatnym polem `bok`.
-6. Klasę `Kolo` z prywatnym polem `promien`.
+5. Klasę `Kwadrat` z prywatnym polem `bok_`.
+6. Klasę `Kolo` z prywatnym polem `promien_`.
 7. Implementację metod `pole` i `opis` w obu klasach pochodnych.
 8. Kolekcję przechowującą co najmniej jeden kwadrat i jedno koło.
 9. Pętlę, która wyświetla opis i pole każdej figury.

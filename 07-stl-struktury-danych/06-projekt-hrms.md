@@ -1,4 +1,4 @@
-# Projekt HRMS
+# 06 - Projekt HRMS
 
 ## Cel lekcji
 
@@ -17,7 +17,8 @@ Przed rozpoczęciem projektu warto znać:
 
 ## Krótka teoria
 
-System HRMS przechowuje pracowników i pozwala:
+HRMS (ang. *Human Resources Management System*) to system zarządzania kadrami.
+Nasz HRMS przechowuje pracowników i pozwala:
 
 - dodać pracownika wraz z wynagrodzeniem,
 - wyświetlić pracowników wskazanego działu,
@@ -30,7 +31,8 @@ System HRMS przechowuje pracowników i pozwala:
 Klasa `Employee` opisuje jednego pracownika:
 
 ```cpp
-class Employee {
+class Employee
+{
 private:
     std::string id;
     std::string name;
@@ -78,7 +80,8 @@ Do wyszukiwania wpisów w `std::map` używamy metody `find`:
 ```cpp
 auto salaryIt = salaries.find(employeeId);
 
-if (salaryIt != salaries.end()) {
+if (salaryIt != salaries.end())
+{
     salaryIt->second = newSalary;
 }
 ```
@@ -97,7 +100,8 @@ wyświetlić pensje malejąco:
 
 ```cpp
 std::sort(sortedSalaries.begin(), sortedSalaries.end(),
-          [](const auto& left, const auto& right) {
+          [](const auto& left, const auto& right)
+          {
               return left.second > right.second;
           });
 ```
@@ -107,10 +111,10 @@ std::sort(sortedSalaries.begin(), sortedSalaries.end(),
 Kod kompletnego programu znajduje się w pliku
 [`examples/hrms.cpp`](examples/hrms.cpp).
 
-Kompilacja i uruchomienie:
+Zapisz kod w pliku `hrms.cpp`, a potem skompiluj go i uruchom:
 
 ```bash
-c++ -std=c++17 examples/hrms.cpp -o hrms
+c++ -std=c++17 -Wall -Wextra -pedantic hrms.cpp -o hrms
 ./hrms
 ```
 

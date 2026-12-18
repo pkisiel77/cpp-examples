@@ -12,7 +12,7 @@ Warto znać:
 - walidację odczytu z lekcji [02-odczyt-i-walidacja.md](02-odczyt-i-walidacja.md),
 - funkcje z segmentu [03-funkcje-tablice-napisy](../03-funkcje-tablice-napisy/README.md).
 
-## Krótka teoria
+## Opis zadania
 
 Napisz program, który zarządza prostym plikiem tekstowym `dane.txt`.
 
@@ -89,7 +89,19 @@ if (!(std::cin >> wybor))
 }
 ```
 
-Po nieudanym odczycie trzeba wyczyścić stan `std::cin` i usunąć błędne dane z bufora. W przykładzie referencyjnym użyta jest do tego funkcja `ignorujReszteLinii()`.
+Po nieudanym odczycie `std::cin` jest w stanie błędu i kolejne odczyty nie działają. Trzeba wtedy wyczyścić ten stan i usunąć błędne dane z bufora:
+
+```cpp
+#include <limits>
+
+if (!(std::cin >> wybor))
+{
+    std::cin.clear();
+    std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+}
+```
+
+`std::cin.clear()` przywraca strumień do stanu poprawnego. `std::cin.ignore(...)` pomija wszystkie znaki do końca linii, łącznie z `'\n'`. W przykładzie referencyjnym to drugie wywołanie jest zamknięte w funkcji `ignorujReszteLinii()`.
 
 ## Przykład referencyjny
 
@@ -113,7 +125,7 @@ Przykład pokazuje:
 
 ## Ćwiczenia dodatkowe
 
-1. Dodaj opcję liczenia wpisów w pliku.
+1. Dodaj opcję `5. Szukaj`, która wypisuje tylko wpisy zawierające podany tekst.
 2. Dodaj walidację pustego wpisu.
 3. Zmień program tak, aby nazwa pliku była stałą na początku programu.
 

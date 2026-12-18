@@ -59,6 +59,15 @@ const Konto& inne
 
 Używamy referencji, żeby nie tworzyć kolejnej kopii. Używamy `const`, bo konstruktor kopiujący nie powinien zmieniać obiektu źródłowego.
 
+Ten sam konstruktor możesz zapisać z listą inicjalizacyjną z lekcji 02:
+
+```cpp
+Konto(const Konto& inne)
+    : wlasciciel(inne.wlasciciel), saldo(inne.saldo)
+{
+}
+```
+
 Pełny przykład znajduje się w pliku [examples/copy_constructor.cpp](examples/copy_constructor.cpp).
 
 ### Domyślne kopiowanie
@@ -92,8 +101,11 @@ Punkt b = a;
 Kopiowanie może wywołać dwie różne operacje:
 
 ```cpp
-Konto konto2 = konto1; // konstruktor kopiujący: powstaje nowy obiekt
-konto2 = konto1;       // operator przypisania: istniejący obiekt dostaje nowe wartości
+// konstruktor kopiujący: powstaje nowy obiekt
+Konto konto2 = konto1;
+
+// operator przypisania: istniejący obiekt dostaje nowe wartości
+konto2 = konto1;
 ```
 
 Konstruktor kopiujący tworzy nowy obiekt. Operator przypisania kopiującego

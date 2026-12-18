@@ -152,6 +152,14 @@ int main()
 
 Ten przykład znajduje się w pliku [examples/basic_types.cpp](examples/basic_types.cpp).
 
+Wartość typu `bool` jest domyślnie wypisywana jako `1` albo `0`, więc program
+wypisze `Aktywny: 1`. Aby zobaczyć `true` albo `false`, użyj manipulatora
+`std::boolalpha`:
+
+```cpp
+std::cout << std::boolalpha << "Aktywny: " << aktywny << std::endl;
+```
+
 ## Przykład kodu: kalkulator sumy
 
 ```cpp
@@ -186,7 +194,7 @@ Do wybranych obliczeń matematycznych używamy biblioteki `cmath`.
 Przykładowe funkcje:
 
 - `std::sqrt(x)` - pierwiastek kwadratowy,
-- `std::pow(a, b)` - potęga `a` do `b`,
+- `std::pow(a, b)` - `a` do potęgi `b`,
 - `std::sin(x)` - sinus,
 - `std::cos(x)` - cosinus.
 

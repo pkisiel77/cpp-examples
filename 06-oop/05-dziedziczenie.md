@@ -79,7 +79,7 @@ Jeśli `Pracownik` ma publiczną metodę `opis()`, to obiekt klasy `Menedzer` te
 
 Klasa pochodna musi zbudować część bazową obiektu.
 
-Robimy to na liście inicjalizacyjnej konstruktora:
+Robimy to na liście inicjalizacyjnej konstruktora (znasz ją z lekcji 02):
 
 ```cpp
 Menedzer(std::string imie, int pensja, int liczbaOsob)

@@ -2,7 +2,7 @@
 
 ## Cel zestawu zadań
 
-Ten plik zbiera zadania do segmentu [06 - Programowanie obiektowe](README.md). Zadania sprawdzają klasy, obiekty, konstruktory, enkapsulację, metody `const`, kopiowanie, dziedziczenie oraz przeciążanie operatorów.
+Ten rozdział zbiera zadania do segmentu [06 - Programowanie obiektowe](README.md). Zadania sprawdzają klasy, obiekty, konstruktory, enkapsulację, metody `const`, kopiowanie, dziedziczenie oraz przeciążanie operatorów.
 
 ## Zasady wykonania
 
@@ -26,7 +26,7 @@ W zadaniach z tego segmentu zwracaj uwagę na:
 - prywatne pola i publiczne metody tylko tam, gdzie są potrzebne,
 - metody `const` dla operacji, które nie zmieniają obiektu,
 - konstruktory ustawiające obiekt od razu w poprawnym stanie,
-- krótkie funkcje i czytelne nazwy klas, metod oraz pól.
+- krótkie funkcje i czytelne nazwy klas, metod oraz pól,
 - rozdzielenie logiki klasy od demonstracji w `main`.
 
 ## Poziom 1 - Klasy i obiekty

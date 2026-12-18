@@ -81,7 +81,7 @@ for (std::size_t i = 0; i < liczby.size(); i++)
 }
 ```
 
-Do `std::size_t` zwykle wystarczy dołączony już nagłówek standardowy, ale w większych programach można też użyć:
+Typ `std::size_t` jest zdefiniowany w nagłówku `<cstddef>`. Często trafia do programu pośrednio, np. razem z `<vector>`, ale pewniej jest dołączyć go jawnie:
 
 ```cpp
 #include <cstddef>
@@ -173,6 +173,10 @@ struct Kandydat
 
 std::vector<Kandydat> kandydaci;
 ```
+
+`struct` działa jak `class`, ale jego składowe są domyślnie publiczne. Używamy
+go dla prostych rekordów danych, które nie muszą pilnować żadnych reguł.
+Gdy obiekt ma chronić swoje dane, wybierz `class` z polami `private`.
 
 Pełny przykład znajduje się w pliku [examples/vector_records.cpp](examples/vector_records.cpp).
 

@@ -21,7 +21,7 @@ Git zapisuje historię zmian w plikach projektu. Najważniejsze pojęcia:
 
 - repozytorium - katalog śledzony przez Git,
 - working tree - bieżące pliki na dysku,
-- staging area - lista zmian przygotowanych do commita,
+- staging area (indeks) - lista zmian przygotowanych do commita,
 - commit - zapisany punkt historii,
 - remote - zdalne repozytorium, np. na GitHubie.
 

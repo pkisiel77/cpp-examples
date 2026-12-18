@@ -14,7 +14,7 @@ int main()
               << std::right << std::setw(8) << 3
               << std::setw(10) << std::fixed << std::setprecision(2) << 4.50 << std::endl;
 
-    std::cout << std::left << std::setw(12) << "Dlugoopis"
+    std::cout << std::left << std::setw(12) << "Dlugopis"
               << std::right << std::setw(8) << 1
               << std::setw(10) << std::fixed << std::setprecision(2) << 6.99 << std::endl;
 

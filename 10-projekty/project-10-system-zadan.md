@@ -6,15 +6,8 @@ Celem projektu jest przygotowanie konsolowego systemu do zarządzania zadaniami.
 Projekt ma pokazać modelowanie danych, priorytety, statusy, sortowanie,
 filtrowanie, zapis do pliku oraz podział programu na klasy.
 
-Punktem wyjścia są zadania opisane polami:
-
-- `UID` albo `PID`,
-- `Name`,
-- `Priority`,
-- `StartTime`,
-- `Function`.
-
-W projekcie warto doprecyzować te pola i nadać im jasne znaczenie.
+Każde zadanie ma identyfikator, nazwę, priorytet, status, czas startu i nazwę
+akcji do wykonania. Dokładny model danych znajdziesz w sekcji "Model danych".
 
 ## Zakres funkcjonalny
 
@@ -59,7 +52,7 @@ Projekt powinien:
 - rozdzielać deklaracje i implementacje na pliki `.h` i `.cpp`,
 - kompilować się z flagami `-Wall -Wextra -pedantic`.
 
-Pole `Function` można potraktować jako tekstowy opis akcji, np.
+Pole `functionName` to tekstowa nazwa akcji, np.
 `send_email`, `generate_report`, `backup_data`.
 
 ## Proponowana struktura plików

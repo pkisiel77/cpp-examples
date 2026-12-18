@@ -71,6 +71,11 @@ Przykładowy nagłówek funkcji:
 std::string encryptGaderypoluki(const std::string& text);
 ```
 
+Zapis `const std::string&` oznacza przekazanie napisu przez stałą referencję.
+Funkcja nie kopiuje wtedy tekstu i nie może go zmienić. Referencje poznasz
+dokładnie w segmencie 04. Na razie możesz też napisać `std::string text`,
+czyli przekazać tekst przez wartość. Program zadziała tak samo.
+
 Kompilowalny punkt startowy znajduje się w
 [examples/string_gaderypoluki.cpp](examples/string_gaderypoluki.cpp).
 

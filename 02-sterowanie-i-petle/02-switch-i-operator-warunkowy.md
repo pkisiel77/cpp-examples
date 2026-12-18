@@ -77,7 +77,7 @@ Ten przykład znajduje się w pliku [examples/switch_menu.cpp](examples/switch_m
 
 ### Dlaczego `break` jest ważny
 
-Jeżeli pominiemy `break`, program przejdzie do kolejnego przypadku. Takie zachowanie nazywa się przejściem dalej przez przypadki.
+Jeżeli pominiemy `break`, program przejdzie do kolejnego przypadku. Takie zachowanie nazywa się przejściem dalej przez przypadki (ang. *fall-through*).
 
 ```cpp
 switch (wybor)
@@ -107,7 +107,9 @@ Czasem jest to celowe, ale na początku nauki zwykle oznacza błąd.
 - warunek dotyczy przedziału, np. `x >= 10 && x <= 20`,
 - warunek łączy kilka zmiennych,
 - potrzebne są operatory logiczne,
-- sprawdzamy wartości zmiennoprzecinkowe.
+- sprawdzamy wartości zmiennoprzecinkowe albo napisy.
+
+`switch` działa tylko z liczbami całkowitymi (np. `int`) i znakami (`char`). Z wartością typu `double` albo `std::string` program się nie skompiluje. W takich przypadkach zostaje `if`.
 
 ### Operator warunkowy `?:`
 

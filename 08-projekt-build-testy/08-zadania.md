@@ -2,7 +2,7 @@
 
 ## Cel zestawu zadań
 
-Ten plik zbiera zadania do segmentu [08 - Projekt, build i testy](README.md).
+Ten rozdział zbiera zadania do segmentu [08 - Projekt, build i testy](README.md).
 Zadania sprawdzają preprocesor, podział programu na pliki, strukturę katalogów,
 kompilację, sprawdzanie składni, testy oraz podstawy CI/CD.
 
@@ -29,7 +29,7 @@ W zadaniach z tego segmentu zwracaj uwagę na:
 - oddzielenie deklaracji w `.h` od implementacji w `.cpp`,
 - uruchamianie testów jako osobnego programu,
 - build zapisujący artefakty do katalogu `build` albo `/tmp`,
-- brak plików wynikowych, `.o` i tymczasowych katalogów w commicie.
+- brak plików wynikowych, `.o` i tymczasowych katalogów w commicie,
 - dokumentowanie komend build/test w `README.md` projektu.
 
 ## Poziom 1 - Preprocesor i nagłówki
@@ -62,8 +62,18 @@ Dodaj do `greeting.h` klasyczny guard:
 #endif
 ```
 
-Dołącz nagłówek dwa razy w `main.cpp` i sprawdź, czy program nadal się
-kompiluje.
+Same deklaracje funkcji można powtórzyć bez błędu, więc najpierw dodaj do
+`greeting.h` definicję typu, na przykład:
+
+```cpp
+struct Greeting {
+    std::string text;
+};
+```
+
+Dołącz nagłówek dwa razy w `main.cpp` i skompiluj program bez guarda. Kompilator
+zgłosi błąd `redefinition of 'Greeting'`. Potem dodaj guard i sprawdź, czy
+program się kompiluje.
 
 W komentarzu zapisz, jaki problem rozwiązuje guard.
 
@@ -279,7 +289,7 @@ Wymagania:
 ### Zadanie 20. Lokalny odpowiednik CI
 
 Przygotuj jedną komendę, która uruchamia cały build i testy projektu `notes`.
-Zapisz ją w komentarzu w pliku `README.md` projektu.
+Zapisz ją w pliku `README.md` projektu.
 
 Przykład:
 
@@ -358,7 +368,7 @@ Do zaliczenia segmentu wykonaj co najmniej:
 4. Zadanie 10 albo 11.
 5. Zadanie 16 albo 17.
 6. Zadanie 19 albo 20.
-7. Mini-sprawdzian segmentu z końca pliku.
+7. Mini-sprawdzian segmentu z końca rozdziału.
 
 Zadania 21-24 są rozszerzone albo projektowe. Możesz je robić po wykonaniu
 wariantu minimum.

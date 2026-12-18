@@ -28,7 +28,7 @@ Do wypisywania i wczytywania `std::string` używamy `std::cout`, `std::cin` oraz
 
 ### `std::cin` i `std::getline`
 
-`std::cin >> tekst` wczytuje tekst do pierwszej spacji.
+`std::cin >> tekst` wczytuje jedno słowo. Pomija białe znaki na początku (spacje, tabulatory, znaki nowej linii) i czyta do pierwszego kolejnego białego znaku.
 
 ```cpp
 std::string imie;
@@ -161,7 +161,7 @@ Polskie znaki, takie jak `ą`, `ę`, `ł`, wymagają dodatkowej wiedzy o kodowan
 ## Ćwiczenia dodatkowe
 
 1. Dodaj zliczanie spacji w napisie.
-2. Zmień program tak, aby ignorował wielkość liter przy porównaniu.
+2. Zmień funkcję `czyPalindrom` tak, aby ignorowała wielkość liter. Użyj funkcji `std::tolower` z nagłówka `<cctype>`. Zamienia ona wielką literę na małą, więc warunek `std::tolower('A') == std::tolower('a')` jest prawdziwy.
 3. Dodaj funkcję sprawdzającą, czy napis zaczyna się od podanego znaku.
 
 ## Kryteria zaliczenia

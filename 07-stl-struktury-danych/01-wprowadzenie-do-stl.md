@@ -47,7 +47,7 @@ Do użycia `std::vector` potrzebny jest nagłówek:
 
 ### Najważniejsze kontenery w tym segmencie
 
-### `std::vector`
+#### `std::vector`
 
 `std::vector` jest listą elementów w ciągłej pamięci.
 
@@ -58,7 +58,7 @@ Dobry wybór, gdy:
 - chcesz szybko dostać się do elementu po indeksie,
 - nie znasz z góry liczby elementów.
 
-### `std::map`
+#### `std::map`
 
 `std::map` przechowuje pary klucz-wartość.
 
@@ -68,7 +68,7 @@ Dobry wybór, gdy:
 - chcesz powiązać nazwę z wartością,
 - np. tytuł filmu z oceną albo identyfikator pracownika z wynagrodzeniem.
 
-### `std::stack`
+#### `std::stack`
 
 `std::stack` to stos. Działa według zasady: ostatni dodany element wychodzi pierwszy.
 
@@ -78,7 +78,7 @@ Dobry wybór, gdy:
 - analizujesz nawiasy,
 - potrzebujesz struktury LIFO.
 
-### `std::queue`
+#### `std::queue`
 
 `std::queue` to kolejka. Działa według zasady: pierwszy dodany element wychodzi pierwszy.
 
@@ -88,7 +88,7 @@ Dobry wybór, gdy:
 - modelujesz klientów w kolejce,
 - przetwarzasz zgłoszenia w kolejności przyjścia.
 
-### `std::list`
+#### `std::list`
 
 `std::list` to lista dwukierunkowa.
 

@@ -13,7 +13,7 @@ Dla osób, które chcą przećwiczyć funkcje, pliki, proste klasy i menu konsol
 - [Projekt 01 - Logger](project-01-logger.md),
 - [Projekt 08 - Kalkulator](project-08-kalkulator.md),
 - [Projekt 11 - Parser plików CSV](project-11-parser-csv.md),
-- [Gra kółko i krzyżyk](gra-kolko-krzyzyk.md).
+- [Projekt 03 - Gra kółko i krzyżyk](gra-kolko-krzyzyk.md).
 
 ### Poziom średni
 

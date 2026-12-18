@@ -108,7 +108,7 @@ Można też pominąć nazwy parametrów:
 int dodaj(int, int);
 ```
 
-Deklaracja jest potrzebna, gdy funkcja jest zdefiniowana po funkcji `main`.
+Deklaracja jest potrzebna, gdy funkcja jest używana przed swoją definicją, np. gdy `main` wywołuje funkcję zdefiniowaną niżej w pliku.
 
 ```cpp
 #include <iostream>
@@ -144,7 +144,7 @@ int dodaj(int a, int b)
 }
 ```
 
-Funkcja może mieć wiele deklaracji, ale powinna mieć jedną definicję w programie.
+Funkcja może mieć wiele deklaracji, ale musi mieć dokładnie jedną definicję w programie.
 
 ### Nazwy funkcji
 

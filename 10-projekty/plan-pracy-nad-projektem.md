@@ -105,7 +105,7 @@ po udowodnieniu, że podstawowy program działa.
 
 | Moment pracy | Co powinno być gotowe |
 | --- | --- |
-| Start | Temat, wariant minimum, katalog, pierwsze `README.md` |
+| Start | Temat, wariant minimum, katalog, pierwszy `README.md` |
 | Po pierwszej iteracji | Program kompiluje się i wykonuje jedną prostą akcję |
 | Po drugiej iteracji | Istnieje model danych i część funkcji minimum |
 | Po trzeciej iteracji | Wariant minimum działa od początku do końca |

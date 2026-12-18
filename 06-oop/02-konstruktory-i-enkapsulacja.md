@@ -84,6 +84,30 @@ Konstruktor pozwala utworzyć obiekt od razu w poprawnym stanie.
 
 Pełny przykład znajduje się w pliku [examples/account_constructor.cpp](examples/account_constructor.cpp).
 
+### Lista inicjalizacyjna
+
+Pola możesz też ustawić na liście inicjalizacyjnej. Zapisujesz ją po
+dwukropku, między nawiasem z parametrami a ciałem konstruktora:
+
+```cpp
+class Konto
+{
+public:
+    Konto(double saldoPoczatkowe)
+        : saldo(saldoPoczatkowe)
+    {
+    }
+
+private:
+    double saldo;
+};
+```
+
+Zapis `saldo(saldoPoczatkowe)` nadaje polu wartość od razu przy tworzeniu
+obiektu, a nie dopiero w ciele konstruktora. Efekt jest taki sam jak
+przypisanie, ale to zapis zalecany w C++. Lista inicjalizacyjna wróci w
+lekcji o dziedziczeniu.
+
 ### Getter
 
 Getter to metoda, która zwraca wartość pola.

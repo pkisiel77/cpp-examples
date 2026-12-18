@@ -94,7 +94,7 @@ przechodzą.
 
 ### Katalog `build`
 
-`build` służy na pliki wynikowe:
+Katalog `build` przechowuje pliki wynikowe:
 
 - programy wykonywalne,
 - pliki obiektowe,
@@ -181,4 +181,4 @@ Student zalicza lekcję, jeśli potrafi:
 - użyć flagi `-I`,
 - skompilować aplikację z kodem w kilku katalogach,
 - skompilować osobny program testujący,
-- nie umieszczać plików wynikowych w kodzie źródłowym.
+- nie umieszczać plików wynikowych w katalogach z kodem źródłowym.

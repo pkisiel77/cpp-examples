@@ -35,7 +35,7 @@ Najczęściej używane kompilatory C++:
 - `clang++` - często dostępny na macOS i Linuxie,
 - `cl` - kompilator Microsoft Visual C++ na Windows.
 
-W tym repozytorium przykłady zakładają standard C++17.
+W tym kursie przykłady zakładają standard C++17.
 
 ## Sprawdzenie kompilatora
 
@@ -81,11 +81,14 @@ Uruchom program na Linuxie albo macOS:
 ./hello
 ```
 
-Na Windows, jeśli używasz MinGW:
+Na Windows, jeśli używasz MinGW, w PowerShellu (domyślny terminal Windows
+i VS Code) wpisz:
 
-```bash
-hello.exe
+```powershell
+.\hello.exe
 ```
+
+W klasycznym `cmd` wystarczy `hello.exe`.
 
 Oczekiwany wynik:
 

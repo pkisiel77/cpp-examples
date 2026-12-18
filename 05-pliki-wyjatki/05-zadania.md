@@ -2,7 +2,7 @@
 
 ## Cel zestawu zadań
 
-Ten plik zbiera zadania do segmentu [05 - Pliki i wyjątki](README.md). Zadania sprawdzają zapis i odczyt plików tekstowych, walidację danych, obsługę błędów oraz podstawy wyjątków.
+Ten rozdział zbiera zadania do segmentu [05 - Pliki i wyjątki](README.md). Zadania sprawdzają zapis i odczyt plików tekstowych, walidację danych, obsługę błędów oraz podstawy wyjątków.
 
 ## Zasady wykonania
 
@@ -186,7 +186,7 @@ Rozbuduj program z zadania 11 tak, aby funkcja `main` obsługiwała wyjątek i w
 Wymagania:
 
 - łap wyjątek przez `const std::exception&`,
-- po obsłudze wyjątku program powinien zakończyć się kontrolowanie.
+- po obsłudze wyjątku program powinien zakończyć się w kontrolowany sposób.
 
 ### Zadanie 13. Sprawdzanie wieku
 
@@ -321,7 +321,7 @@ Do zaliczenia segmentu wykonaj co najmniej:
 4. Zadanie 7 albo 10.
 5. Zadanie 11 albo 12.
 6. Zadanie 16 albo 18.
-7. Mini-sprawdzian segmentu z końca pliku.
+7. Mini-sprawdzian segmentu z końca rozdziału.
 
 Zadania 21-23 są dodatkowe. Możesz je robić po wykonaniu wariantu minimum.
 

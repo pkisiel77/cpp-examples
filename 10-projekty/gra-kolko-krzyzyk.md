@@ -1,4 +1,4 @@
-# Gra kółko i krzyżyk
+# Projekt 03 - Gra kółko i krzyżyk
 
 ## Cel projektu
 

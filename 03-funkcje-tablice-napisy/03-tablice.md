@@ -61,6 +61,8 @@ wyniki[1] = 15;
 wyniki[2] = 18;
 ```
 
+Uwaga: zanim nadasz elementom wartości, mają one przypadkowe wartości. Nie odczytuj elementu, któremu nic nie przypisałeś. Zapis `int wyniki[3] = {};` wypełnia całą tablicę zerami.
+
 Można też podać wartości od razu:
 
 ```cpp
@@ -91,7 +93,7 @@ Pełny przykład znajduje się w pliku [examples/array_print.cpp](examples/array
 
 ### Rozmiar tablicy
 
-Dla tablic statycznych w tym samym zakresie można obliczyć liczbę elementów:
+Gdy tablica jest zadeklarowana w tej samej funkcji, w której jej używasz, możesz obliczyć liczbę elementów:
 
 ```cpp
 int rozmiar = sizeof(liczby) / sizeof(liczby[0]);
@@ -144,6 +146,42 @@ for (int i = 1; i < rozmiar; i++)
 
 Pełny przykład znajduje się w pliku [examples/array_min_max.cpp](examples/array_min_max.cpp).
 
+## Przykład kodu: tablica jako parametr funkcji
+
+Tablicę przekazujesz do funkcji razem z jej rozmiarem.
+
+```cpp
+#include <iostream>
+
+int sumaTablicy(int tablica[], int rozmiar)
+{
+    int suma = 0;
+
+    for (int i = 0; i < rozmiar; i++)
+    {
+        suma += tablica[i];
+    }
+
+    return suma;
+}
+
+int main()
+{
+    int liczby[] = {4, 8, 15, 16, 23, 42};
+    int rozmiar = sizeof(liczby) / sizeof(liczby[0]);
+
+    std::cout << "Suma: " << sumaTablicy(liczby, rozmiar) << std::endl;
+    return 0;
+}
+```
+
+Na co uważać:
+
+- Funkcja nie dostaje kopii tablicy, tylko informację, gdzie tablica leży w pamięci. Mówimy, że tablica *rozpada się* do wskaźnika. Wskaźniki poznasz w segmencie 04.
+- Funkcja nie zna rozmiaru tablicy, dlatego przekazujesz go osobnym parametrem.
+- Wewnątrz funkcji `sizeof(tablica)` nie zwraca rozmiaru całej tablicy, tylko rozmiar wskaźnika. Liczbę elementów obliczaj tam, gdzie tablica jest zadeklarowana.
+- Zmiana elementu `tablica[i]` w funkcji zmienia oryginalną tablicę.
+
 ## Typowy błąd: wyjście poza zakres tablicy
 
 Dla tablicy:
@@ -160,7 +198,7 @@ Kod:
 liczby[3] = 10;
 ```
 
-jest błędny, bo zapisuje poza tablicą. Taki błąd może prowadzić do nieprzewidywalnego działania programu.
+jest błędny, bo zapisuje poza tablicą. To tzw. niezdefiniowane zachowanie (ang. *undefined behavior*, UB). Program może działać pozornie poprawnie, wypisać przypadkowe wartości albo się przerwać. Kompilator nie musi tego wykryć.
 
 ## Zadania do wykonania
 
@@ -173,7 +211,7 @@ jest błędny, bo zapisuje poza tablicą. Taki błąd może prowadzić do nieprz
 
 ## Ćwiczenia dodatkowe
 
-1. Dodaj funkcję liczącą sumę elementów tablicy.
+1. Dodaj funkcję, która wypisuje elementy tablicy w odwrotnej kolejności.
 2. Dodaj funkcję zliczającą elementy większe od podanej wartości.
 3. Zmień przykład tak, aby rozmiar tablicy był stałą nazwaną.
 
