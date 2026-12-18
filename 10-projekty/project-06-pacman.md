@@ -7,9 +7,8 @@ terminalu. Projekt ma pokazać reprezentację labiryntu, ruch postaci,
 zbieranie punktów, obsługę przeciwników, kolizje, punktację oraz rozdzielenie
 logiki gry od wyświetlania.
 
-Minimalna wersja może działać w terminalu tekstowym. Określenie "terminal
-graficzny" można potraktować jako czytelny interfejs z labiryntem złożonym ze
-znaków ASCII i opcjonalnymi kolorami ANSI.
+Minimalna wersja może działać w terminalu tekstowym. Zadbaj o czytelny
+interfejs: labirynt złożony ze znaków ASCII i opcjonalnie kolory ANSI.
 
 ## Zakres funkcjonalny
 
@@ -24,7 +23,7 @@ Gra powinna umożliwiać:
 - poruszanie przeciwników,
 - wykrywanie kolizji z przeciwnikiem,
 - wykrywanie wygranej po zebraniu wszystkich punktów,
-- wykrywanie przegranej po utracie życia,
+- wykrywanie przegranej po kolizji z przeciwnikiem,
 - rozpoczęcie kolejnej gry bez restartu programu.
 
 Przykładowy widok labiryntu:
@@ -35,7 +34,7 @@ Przykładowy widok labiryntu:
 #.##.#.####...#
 #....#........#
 ###############
-Wynik: 80  Zycia: 3
+Wynik: 80
 ```
 
 ## Wymagania techniczne
@@ -140,7 +139,7 @@ Minimalna wersja może używać prostego ruchu przeciwników:
 
 1. Przeciwnik próbuje iść w obecnym kierunku.
 2. Jeśli trafia na ścianę, wybiera losowy dostępny kierunek.
-3. Jeśli wejdzie na pole gracza, gracz traci życie albo gra się kończy.
+3. Jeśli wejdzie na pole gracza, gra się kończy przegraną.
 
 Wersja rozszerzona może dodać prostą pogoń za graczem, np. wybór ruchu, który
 zmniejsza odległość Manhattan od gracza.
@@ -156,7 +155,7 @@ Minimalna pętla gry powinna wykonywać powtarzalnie:
 5. Ruch przeciwników.
 6. Sprawdzenie kolizji z przeciwnikiem.
 7. Sprawdzenie warunku wygranej.
-8. Aktualizację wyniku i liczby żyć.
+8. Aktualizację wyniku.
 
 W prostej wersji można sterować komendami tekstowymi, np. `w`, `a`, `s`, `d`,
 zamiast obsługiwać natychmiastowy odczyt klawiszy.
@@ -178,7 +177,7 @@ Minimalna wersja projektu powinna zawierać:
 8. Kolizję z przeciwnikiem.
 9. Punktację.
 10. Warunek wygranej po zebraniu wszystkich punktów.
-11. Warunek przegranej po kolizji albo utracie żyć.
+11. Warunek przegranej po kolizji z przeciwnikiem.
 12. Instrukcję kompilacji i uruchomienia w `README.md` projektu.
 
 ## Rozszerzenia dla chętnych
@@ -188,7 +187,8 @@ Możliwe rozszerzenia:
 - kilka poziomów wczytywanych z plików,
 - kilku przeciwników,
 - różne strategie przeciwników,
-- życia gracza,
+- życia gracza: kolizja zabiera jedno życie, a gra kończy się po utracie
+  wszystkich,
 - bonusowe punkty,
 - czasowa możliwość zjadania przeciwników,
 - zapis najlepszego wyniku do pliku,
@@ -219,6 +219,6 @@ Projekt jest zaliczony, jeśli:
 1. Uruchom nową grę i sprawdź, czy pojawia się labirynt, gracz i przeciwnik.
 2. Spróbuj przejść graczem przez ścianę.
 3. Przejdź przez kilka pól z punktami i sprawdź wynik.
-4. Doprowadź do kolizji z przeciwnikiem i sprawdź przegraną albo utratę życia.
+4. Doprowadź do kolizji z przeciwnikiem i sprawdź przegraną.
 5. Zbierz wszystkie punkty i sprawdź warunek wygranej.
 6. Rozpocznij nową grę po zakończeniu poprzedniej.

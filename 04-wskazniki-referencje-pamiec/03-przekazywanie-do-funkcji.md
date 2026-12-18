@@ -120,7 +120,7 @@ Funkcja może zwrócić tylko jedną wartość przez `return`, ale dodatkowe wyn
 Przykład przez referencje:
 
 ```cpp
-void sumaIIloczyn(int a, int b, int& suma, int& iloczyn)
+void sumaIloczyn(int a, int b, int& suma, int& iloczyn)
 {
     suma = a + b;
     iloczyn = a * b;
@@ -133,7 +133,7 @@ Wywołanie:
 int suma;
 int iloczyn;
 
-sumaIIloczyn(3, 4, suma, iloczyn);
+sumaIloczyn(3, 4, suma, iloczyn);
 ```
 
 Pełny przykład znajduje się w pliku [examples/multiple_results_reference.cpp](examples/multiple_results_reference.cpp).
@@ -157,8 +157,8 @@ Pełny przykład znajduje się w pliku [examples/multiple_results_reference.cpp]
 
 ## Ćwiczenia dodatkowe
 
-1. Dodaj funkcję zwracającą dwa wyniki przez referencje.
-2. Zmień funkcję ze wskaźnikiem tak, aby sprawdzała `nullptr`.
+1. Napisz funkcję `minMax`, która przyjmuje tablicę `int` i jej rozmiar, a przez referencje zwraca najmniejszy i największy element.
+2. Wywołaj funkcję z zadania 5 z argumentem `nullptr` i sprawdź, że program nadal działa poprawnie.
 3. Porównaj czytelność wersji ze wskaźnikiem i wersji z referencją.
 
 ## Kryteria zaliczenia

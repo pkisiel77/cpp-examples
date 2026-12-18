@@ -47,14 +47,17 @@ worker.join();
 
 ### Dlaczego `join` jest ważny
 
-Jeśli utworzony wątek nie zostanie obsłużony przez `join` albo `detach`, program
-zakończy się błędem w czasie działania. Na tym etapie używamy `join`, bo jest
-łatwiejszy do zrozumienia i bezpieczniejszy.
+Jeśli obiekt `std::thread` zostanie zniszczony, zanim wywołasz na nim `join`
+albo `detach`, jego destruktor wywoła `std::terminate()`. Program kończy się
+wtedy natychmiast, bez normalnego sprzątania. Na tym etapie używamy `join`, bo
+jest łatwiejszy do zrozumienia i bezpieczniejszy.
 
 ## Przykład kodu: wspólne dane
 
-Jeśli kilka wątków modyfikuje tę samą zmienną, może dojść do wyścigu danych.
-Wynik programu staje się wtedy nieprzewidywalny.
+Jeśli kilka wątków modyfikuje tę samą zmienną bez synchronizacji, dochodzi do
+wyścigu danych (*data race*). W C++ wyścig danych to niezdefiniowane zachowanie
+(UB). Wynik może być błędny, różny przy każdym uruchomieniu, a czasem nawet
+poprawny, co utrudnia znalezienie błędu.
 
 Do ochrony wspólnych danych używamy `std::mutex`:
 
@@ -95,23 +98,24 @@ Przykład znajduje się w pliku
 Kompilacja:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic examples/thread_basics.cpp -o thread_basics
+c++ -std=c++17 -Wall -Wextra -pedantic -pthread \
+  examples/thread_basics.cpp -o thread_basics
 ./thread_basics
 ```
 
-Na niektórych systemach Linux może być potrzebna flaga:
-
-```sh
--pthread
-```
+Flaga `-pthread` włącza obsługę wątków. Na Linuksie z GCC bywa konieczna, a na
+innych systemach zwykle nie przeszkadza, więc warto ją dodawać zawsze.
 
 ## Zadania do wykonania
 
 1. Skompiluj i uruchom przykład.
 2. Zmień liczbę iteracji w każdym wątku.
 3. Dodaj trzeci wątek pracujący na tym samym liczniku.
-4. Usuń tymczasowo `lock_guard` i zaobserwuj, dlaczego wynik może być
-   niepewny. Następnie przywróć ochronę.
+4. Usuń tymczasowo `lock_guard` z metody `add`, zwiększ liczbę iteracji do
+   `1000000` i uruchom program kilka razy. Przy `1000` iteracji wątki często
+   kończą pracę, zanim zaczną sobie przeszkadzać, więc błąd się nie pokazuje.
+   Pamiętaj, że to UB: wynik może, ale nie musi być zły. Następnie przywróć
+   ochronę.
 5. Jako zadanie rozszerzające zaprojektuj szkic rozwiązania problemu pięciu
    filozofów z użyciem `std::thread` i `std::mutex`.
 

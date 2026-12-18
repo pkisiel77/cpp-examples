@@ -2,7 +2,7 @@
 
 ## Cel zestawu zadań
 
-Ten plik zbiera zadania do segmentu [04 - Wskaźniki, referencje, pamięć](README.md). Zadania sprawdzają rozumienie adresów, wskaźników, referencji, przekazywania argumentów do funkcji oraz podstawowych zasad bezpieczeństwa pamięci.
+Ten rozdział zbiera zadania do segmentu [04 - Wskaźniki, referencje, pamięć](README.md). Zadania sprawdzają rozumienie adresów, wskaźników, referencji, przekazywania argumentów do funkcji oraz podstawowych zasad bezpieczeństwa pamięci.
 
 ## Zasady wykonania
 
@@ -24,7 +24,7 @@ Przed oddaniem zadania sprawdź:
 - czy funkcje nie zwracają adresów zmiennych lokalnych,
 - czy tablice są przekazywane razem z rozmiarem,
 - czy indeksy tablic są sprawdzane przed użyciem,
-- czy w komentarzach nie ma nieprawdziwych założeń o czasie życia zmiennych.
+- czy każdy wskaźnik i każda referencja prowadzą do zmiennej, która jeszcze istnieje.
 
 ## Poziom 1 - Adresy i wskaźniki
 
@@ -315,7 +315,7 @@ Do zaliczenia segmentu wykonaj co najmniej:
 4. Zadanie 8 albo 9.
 5. Zadanie 12 albo 14.
 6. Zadanie 16 albo 17.
-7. Mini-sprawdzian segmentu z końca pliku.
+7. Mini-sprawdzian segmentu z końca rozdziału.
 
 Zadania 21-23 są dodatkowe. Możesz je robić po wykonaniu wariantu minimum.
 

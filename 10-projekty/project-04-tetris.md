@@ -6,9 +6,8 @@ Celem projektu jest przygotowanie gry Tetris działającej w terminalu. Projekt
 ma pokazać reprezentację planszy, modelowanie klocków, obsługę kolizji,
 pętlę gry, punktację oraz rozdzielenie logiki gry od wyświetlania.
 
-Minimalna wersja może działać w terminalu tekstowym. Określenie "terminal
-graficzny" można potraktować jako czytelny interfejs z ramką planszy,
-kolorami ANSI albo prostymi znakami tekstowymi.
+Minimalna wersja może działać w terminalu tekstowym. Zadbaj o czytelny
+interfejs: ramkę planszy, proste znaki tekstowe i opcjonalnie kolory ANSI.
 
 ## Zakres funkcjonalny
 
@@ -107,8 +106,14 @@ enum class TetrominoType {
 };
 
 struct Position {
-    int row;
-    int column;
+    int row = 0;
+    int column = 0;
+};
+
+struct Tetromino {
+    TetrominoType type = TetrominoType::I;
+    std::vector<Position> blocks;
+    int rotation = 0;
 };
 
 class Board {

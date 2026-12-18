@@ -64,19 +64,38 @@ Nie jest to jeszcze moduł C++20. To tylko organizacja kodu.
 
 C++20 wprowadził językową funkcję `module`.
 
-Przykładowy szkic:
+Przykładowy plik modułu `messages.cppm`:
 
 ```cpp
+module;
+
+#include <string>
+
 export module messages;
 
-export std::string formatMessage(const Message& message);
+export struct Message {
+    std::string author;
+    std::string text;
+};
+
+export std::string formatMessage(const Message& message) {
+    return message.author + ": " + message.text;
+}
 ```
+
+Linia `module;` otwiera część, w której wolno jeszcze dołączać zwykłe nagłówki.
+Słowo `export` oznacza, co moduł udostępnia na zewnątrz. Plik, który chce użyć
+modułu, pisze `import messages;` zamiast `#include`.
+
+Ten kod wymaga C++20 i kompilatora z obsługą modułów, a sposób kompilacji
+zależy od narzędzia. Nie skompilujesz go poleceniem `-std=c++17` używanym w
+kursie, więc traktuj go tylko jako ilustrację.
 
 Moduły C++20 mają rozwiązywać część problemów nagłówków, np. wielokrotne
 dołączanie i koszt preprocesora. W praktyce ich obsługa zależy od kompilatora,
 wersji narzędzi i systemu build.
 
-Dlatego w tym repozytorium przykłady kompilowalne trzymamy przy klasycznym
+Dlatego w tym kursie przykłady kompilowalne trzymamy przy klasycznym
 podziale na `.h` i `.cpp`.
 
 ### Co wybrać w tym kursie

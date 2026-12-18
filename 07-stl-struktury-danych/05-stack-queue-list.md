@@ -171,7 +171,7 @@ if (!stos.empty())
 
 ### Oczekiwanie dostępu po indeksie w `std::list`
 
-`std::list` nie obsługuje wygodnego dostępu:
+`std::list` nie ma dostępu po indeksie, więc taki zapis się nie skompiluje:
 
 ```cpp
 // lista[0] // tak nie dziala
@@ -184,6 +184,11 @@ Jeśli potrzebujesz indeksów, zwykle wybierz `std::vector`.
 `pop()` usuwa element, ale go nie zwraca.
 
 Najpierw odczytaj element przez `top()` albo `front()`, potem wywołaj `pop()`.
+
+Tak zaprojektowano bibliotekę standardową celowo. Gdyby `pop()` zwracał
+element przez wartość, a kopiowanie tego elementu rzuciło wyjątek, element
+byłby już usunięty z kontenera i przepadłby. Osobny odczyt i osobne usunięcie
+są bezpieczniejsze.
 
 ## Zadania do wykonania
 

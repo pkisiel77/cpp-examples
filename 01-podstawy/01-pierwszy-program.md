@@ -52,7 +52,7 @@ Program korzysta z biblioteki `iostream`, aby wypisać tekst na ekran.
 
 - `#include <iostream>` dołącza obsługę wejścia i wyjścia.
 - `std::cout` wypisuje dane na standardowe wyjście.
-- `std::endl` kończy linię.
+- `std::endl` kończy linię i opróżnia bufor wyjścia.
 - Średnik `;` kończy instrukcję.
 
 Ten sam przykład znajduje się w pliku [examples/hello.cpp](examples/hello.cpp).
@@ -62,14 +62,14 @@ Ten sam przykład znajduje się w pliku [examples/hello.cpp](examples/hello.cpp)
 Dla kompilatora `g++`:
 
 ```sh
-g++ examples/hello.cpp -o hello
+g++ -std=c++17 -Wall -Wextra -pedantic examples/hello.cpp -o hello
 ./hello
 ```
 
 Dla kompilatora `clang++`:
 
 ```sh
-clang++ examples/hello.cpp -o hello
+clang++ -std=c++17 -Wall -Wextra -pedantic examples/hello.cpp -o hello
 ./hello
 ```
 

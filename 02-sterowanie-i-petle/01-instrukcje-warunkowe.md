@@ -72,7 +72,7 @@ int main()
 }
 ```
 
-Ten przykład znajduje się w pliku [examples/if_positive_negative.cpp](examples/if_positive_negative.cpp).
+W pliku [examples/if_positive_negative.cpp](examples/if_positive_negative.cpp) znajduje się rozszerzona wersja tego przykładu. Rozróżnia trzy przypadki: liczbę dodatnią, ujemną i zero. Używa do tego `else if`, które poznasz poniżej.
 
 ### `else if`
 
@@ -129,7 +129,9 @@ if (a == 1);
 }
 ```
 
-Ten kod się skompiluje, ale blok w nawiasach klamrowych wykona się zawsze. Średnik kończy pustą instrukcję warunkową.
+Ten kod się skompiluje, ale blok w nawiasach klamrowych wykona się zawsze. Średnik jest tu pustą instrukcją, więc `if` ma puste ciało. Blok w klamrach nie należy już do `if`. To zwykły blok, który wykonuje się po nim zawsze.
+
+Kompilator może cię ostrzec przed tym błędem. Clang robi to domyślnie, a GCC z flagą `-Wextra`. Ostrzeżenie ma nazwę `-Wempty-body`. Dlatego warto zawsze kompilować z flagami `-Wall -Wextra`.
 
 Poprawny kod:
 
@@ -149,6 +151,8 @@ if (a == 1)
 5. Napisz program, który sprawdza, czy liczba należy do jednego z przedziałów: `<-10, 13>` albo `<25, 35>`.
 
 ## Ćwiczenia dodatkowe
+
+Punktem wyjścia jest program z pliku [examples/range_check.cpp](examples/range_check.cpp).
 
 1. Dodaj drugi warunek sprawdzający, czy liczba jest parzysta.
 2. Zmień program tak, aby obsługiwał zakres od `-100` do `100`.

@@ -8,7 +8,7 @@ kompilowalny w katalogu [examples](examples).
 
 | Projekt | Status szkicu | Co jest w opisie | Następny krok |
 | --- | --- | --- | --- |
-| [Gra kółko i krzyżyk](gra-kolko-krzyzyk.md) | wystarczający | `Cell`, `GameState`, `Board` | brak pilnych zmian |
+| [Projekt 03 - Gra kółko i krzyżyk](gra-kolko-krzyzyk.md) | wystarczający | `Cell`, `GameState`, `Board` | brak pilnych zmian |
 | [Projekt 01 - Logger](project-01-logger.md) | dobry | lista klas i przykład [logger_skeleton.cpp](examples/logger_skeleton.cpp) | utrzymywać przykład jako punkt startowy |
 | [Projekt 02 - Kolejkowanie zamówień](project-02-kolejkowanie-zamowien.md) | wystarczający | `OrderStatus`, `Order` | rozważyć przykład dopiero po projektach bez szkicu |
 | [Projekt 04 - Tetris](project-04-tetris.md) | wystarczający | `TetrominoType`, `Position`, `Board` | brak pilnych zmian |

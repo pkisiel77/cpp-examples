@@ -174,8 +174,8 @@ poprawne indeksy to:
 
 ## Ćwiczenia dodatkowe
 
-1. Dodaj obliczanie sumy każdej kolumny.
-2. Wypisz największą wartość w całej macierzy.
+1. Oblicz sumę elementów na przekątnej tablicy `3 x 3`.
+2. Wypisz tablicę transponowaną, czyli zamień wiersze z kolumnami.
 3. Zmień rozmiar macierzy i sprawdź, które fragmenty kodu wymagają aktualizacji.
 
 ## Kryteria zaliczenia

@@ -16,4 +16,4 @@ jobs:
         run: c++ --version
 
       - name: Build and test
-        run: BUILD_DIR=/tmp/task-counter-build sh 08-projekt-build-testy/examples/project-layout/build.sh
+        run: BUILD_DIR=/tmp/task-counter-build sh build.sh

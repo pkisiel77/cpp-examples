@@ -2,13 +2,13 @@
 
 int main()
 {
-    int liczba;
+    int liczba = 0;
     int suma = 0;
 
     std::cout << "Podaj liczbe, 0 konczy program: ";
     std::cin >> liczba;
 
-    while (liczba != 0)
+    while (std::cin && liczba != 0)
     {
         suma += liczba;
 

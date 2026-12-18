@@ -18,7 +18,7 @@ Program powinien umożliwiać:
 - wczytanie pliku CSV z dysku,
 - rozpoznanie nagłówka kolumn,
 - wyświetlenie danych w terminalu,
-- wybór wybranych kolumn,
+- wybór kolumn do wyświetlenia,
 - filtrowanie rekordów po wartości w kolumnie,
 - sortowanie rekordów po wskazanej kolumnie,
 - zapis wyniku do nowego pliku CSV,
@@ -31,8 +31,8 @@ Przykładowe operacje:
 ```text
 load students.csv
 show
+filter city == Warsaw
 select name,grade
-filter grade >= 4.0
 sort name asc
 save result.csv
 ```
@@ -113,12 +113,14 @@ class CsvTable {
 public:
     const std::vector<std::string>& headers() const;
     const std::vector<CsvRecord>& records() const;
+    char separator() const;
 
     std::optional<std::size_t> columnIndex(const std::string& name) const;
 
 private:
     std::vector<std::string> headers_;
     std::vector<CsvRecord> records_;
+    char separator_ = ',';
 };
 ```
 
@@ -193,8 +195,8 @@ Projekt jest zaliczony, jeśli:
 
 1. Wczytaj plik `students.csv` i wyświetl nagłówki.
 2. Wyświetl pierwsze rekordy w terminalu.
-3. Wybierz tylko kolumny `name` i `grade`.
-4. Przefiltruj rekordy po warunku `city == Warsaw`.
+3. Przefiltruj rekordy po warunku `city == Warsaw`.
+4. Z wyniku wybierz tylko kolumny `name` i `grade`.
 5. Posortuj wynik po kolumnie `name`.
 6. Zapisz wynik do pliku `result.csv`.
 7. Wczytaj plik z polem `"Kowalski, Jan"` i sprawdź, czy przecinek nie dzieli

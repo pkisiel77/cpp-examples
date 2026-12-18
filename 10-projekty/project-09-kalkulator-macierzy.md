@@ -4,11 +4,11 @@
 
 Celem projektu jest przygotowanie kalkulatora macierzy działającego w
 terminalu. Projekt ma pokazać pracę z tablicami dwuwymiarowymi, klasami,
-walidacją danych, przeciążaniem operatorów oraz obsługą błędów matematycznych.
+walidacją danych oraz obsługą błędów matematycznych.
 
-Minimalna wersja może działać jako zwykła aplikacja konsolowa. Określenie
-"terminal graficzny" można potraktować jako czytelny interfejs tekstowy:
-tabele, menu, historia operacji i uporządkowane komunikaty.
+Minimalna wersja może działać jako zwykła aplikacja konsolowa. Zadbaj o
+czytelny interfejs tekstowy: tabele, menu, historię operacji i uporządkowane
+komunikaty.
 
 ## Zakres funkcjonalny
 

@@ -39,9 +39,9 @@ już nie potrzebujemy.
 Report moved = std::move(original);
 ```
 
-Po `std::move(original)` obiekt `original` nadal istnieje, ale jego stan jest
-poprawny tylko w sensie technicznym. Nie należy zakładać, że zachował dawną
-zawartość.
+Po `std::move(original)` obiekt `original` nadal istnieje i jest w stanie
+poprawnym, ale nieokreślonym (*valid but unspecified*). Możesz go zniszczyć albo
+przypisać mu nową wartość, ale nie zakładaj, że zachował dawną zawartość.
 
 ## Przykład kodu: `std::move`
 
@@ -73,11 +73,24 @@ Przenoszenie jest przydatne, gdy:
 
 - obiekt posiada duży zasób,
 - obiekt tymczasowy ma trafić do kontenera,
-- funkcja zwraca duży obiekt,
+- funkcja zwraca duży obiekt (tu kompilator działa sam, patrz niżej),
 - nie potrzebujemy już starej zawartości obiektu.
 
 Nie należy używać `std::move` mechanicznie. Jeśli obiekt ma być dalej używany z
 oczekiwaną zawartością, przenoszenie będzie błędem projektowym.
+
+### Zwracanie obiektu z funkcji
+
+Gdy funkcja zwraca obiekt tymczasowy, np. `return Report{...};`, C++17
+gwarantuje pominięcie kopii (*guaranteed copy elision*). Obiekt powstaje od razu
+w miejscu docelowym, więc nie działa ani konstruktor kopiujący, ani
+przenoszący. Dlatego w przykładzie dla `createReport()` zobaczysz tylko
+`Construct report`, bez `Move report`.
+
+Gdy funkcja zwraca nazwaną zmienną lokalną, kompilator zwykle też pomija kopię
+(NRVO, *named return value optimization*), ale nie musi. Jeśli jej nie pominie,
+użyje przeniesienia. Nie pisz więc `return std::move(local);`, bo to utrudnia
+kompilatorowi NRVO.
 
 ## Przykład referencyjny
 
@@ -87,7 +100,8 @@ Przykład znajduje się w pliku
 Kompilacja:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic examples/move_semantics.cpp -o move_semantics
+c++ -std=c++17 -Wall -Wextra -pedantic \
+  examples/move_semantics.cpp -o move_semantics
 ./move_semantics
 ```
 

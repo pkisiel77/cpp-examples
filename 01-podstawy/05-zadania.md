@@ -2,7 +2,7 @@
 
 ## Cel zestawu zadań
 
-Ten plik zbiera zadania do segmentu [01 - Podstawy C++](README.md). Zadania są ułożone od najprostszych do trudniejszych i korzystają z materiału z lekcji:
+Ten zestaw zbiera zadania do segmentu [01 - Podstawy C++](README.md). Zadania są ułożone od najprostszych do trudniejszych i korzystają z materiału z lekcji:
 
 1. [01-pierwszy-program.md](01-pierwszy-program.md),
 2. [02-wejscie-wyjscie.md](02-wejscie-wyjscie.md),
@@ -17,7 +17,7 @@ kompilować się bez błędów i wypisywać wynik w czytelnej formie.
 Przykład kompilacji:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic nazwa_pliku.cpp -o program
+g++ -std=c++17 -Wall -Wextra -pedantic nazwa_pliku.cpp -o program
 ./program
 ```
 
@@ -278,7 +278,7 @@ Napisz program, który wypisuje tabelę produktów:
 | Produkt | Liczba sztuk | Cena |
 | --- | ---: | ---: |
 | Zeszyt | 3 | 4.50 |
-| Dlugoopis | 1 | 6.99 |
+| Dlugopis | 1 | 6.99 |
 | Linijka | 2 | 2.25 |
 
 Użyj `std::setw`, aby wyrównać kolumny.
@@ -321,6 +321,10 @@ Wymagania:
 - ceny i wartość wypisz z dokładnością do dwóch miejsc po przecinku.
 
 ## Poziom 5 - Zadania dodatkowe
+
+Zadania 19 i 21 wymagają instrukcji warunkowych i pętli z segmentu 02, a
+zadanie 19 także dostępu do znaków napisu z segmentu 03. Przeczytaj je teraz,
+ale rozwiąż po tych segmentach.
 
 ### Zadanie 19. Palindrom tekstowy
 
@@ -383,7 +387,7 @@ Do zaliczenia segmentu wykonaj co najmniej:
 3. Zadanie 9.
 4. Zadanie 10 albo 11.
 5. Zadanie 15 albo 16.
-6. Mini-sprawdzian segmentu z końca pliku.
+6. Mini-sprawdzian segmentu opisany niżej.
 
 Zadania z poziomu 5 są dodatkowe. Możesz je robić po wykonaniu wariantu minimum.
 

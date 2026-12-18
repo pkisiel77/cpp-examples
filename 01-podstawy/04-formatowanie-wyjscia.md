@@ -101,6 +101,8 @@ Przykładowy wynik:
 
 int main()
 {
+    std::cout << std::fixed << std::setprecision(2);
+
     std::cout << std::left;
     std::cout << std::setw(12) << "Produkt"
               << std::right << std::setw(8) << "Cena" << std::endl;

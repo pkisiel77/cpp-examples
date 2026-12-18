@@ -58,6 +58,13 @@ std::sort(liczby.begin(), liczby.end(), [](int a, int b)
 
 Predykat mówi, który element powinien być wcześniej.
 
+Ten sam efekt da gotowy obiekt funkcyjny `std::greater<int>()` z nagłówka
+`<functional>`:
+
+```cpp
+std::sort(liczby.begin(), liczby.end(), std::greater<int>());
+```
+
 ### Lambda
 
 Lambda to krótka funkcja zapisana w miejscu użycia.
@@ -91,6 +98,30 @@ if (wynik != liczby.end())
 }
 ```
 
+## Przykład kodu: `std::find` i `std::count_if`
+
+`std::find` szuka konkretnej wartości. Też zwraca iterator, więc wynik
+porównujesz z `end()`:
+
+```cpp
+auto pozycja = std::find(liczby.begin(), liczby.end(), 4);
+
+if (pozycja != liczby.end())
+{
+    std::cout << "Jest 4" << std::endl;
+}
+```
+
+`std::count_if` liczy elementy spełniające warunek i zwraca ich liczbę:
+
+```cpp
+auto ileDodatnich = std::count_if(liczby.begin(), liczby.end(),
+    [](int liczba)
+    {
+        return liczba > 0;
+    });
+```
+
 ## Przykład kodu: `std::copy_if`
 
 `std::copy_if` kopiuje do nowego kontenera tylko elementy spełniające warunek.
@@ -98,10 +129,11 @@ if (wynik != liczby.end())
 ```cpp
 std::vector<int> dodatnie;
 
-std::copy_if(liczby.begin(), liczby.end(), std::back_inserter(dodatnie), [](int liczba)
-{
-    return liczba > 0;
-});
+std::copy_if(liczby.begin(), liczby.end(), std::back_inserter(dodatnie),
+    [](int liczba)
+    {
+        return liczba > 0;
+    });
 ```
 
 Do `std::back_inserter` potrzebny jest nagłówek:
@@ -142,7 +174,7 @@ Przykłady predykatów:
 [](const Produkt& produkt) { return produkt.cena < 100; }
 ```
 
-Predykaty są używane w algorytmach takich jak `find_if`, `copy_if` i `remove_if`.
+Predykaty są używane w algorytmach takich jak `find_if`, `count_if`, `copy_if` i `remove_if`.
 
 ## Typowe błędy
 

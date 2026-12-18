@@ -168,7 +168,7 @@ Zmienna `i` zadeklarowana w pętli istnieje tylko w tej pętli.
 4. Napisz program, który wypisuje liczby podzielne przez `3` z przedziału od `1` do `100`.
 5. Napisz program, który sumuje liczby całkowite od `1` do `110`.
 6. Napisz program, który sumuje liczby parzyste od `1` do `110`.
-7. Napisz program, który oblicza silnię liczby `n` podanej przez użytkownika.
+7. Napisz program, który oblicza silnię liczby `n` podanej przez użytkownika. Silnia rośnie bardzo szybko. Typ `int` pomieści wynik tylko do `12!`, a typ `long long` do `20!`. Dla większego `n` wynik będzie błędny, bo nastąpi przepełnienie.
 8. Napisz program, który wypisuje litery alfabetu od `a` do `z`.
 
 ## Ćwiczenia dodatkowe

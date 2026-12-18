@@ -144,7 +144,7 @@ To jest szczególnie przydatne dla większych obiektów, takich jak `std::string
 
 ## Ćwiczenia dodatkowe
 
-1. Dodaj funkcję zwiększającą wartość przez referencję.
+1. Spróbuj zadeklarować referencję bez inicjalizacji (`int& r;`). Przeczytaj komunikat kompilatora i wyjaśnij go własnymi słowami.
 2. Porównaj wynik przekazania przez wartość i przez referencję.
 3. Dodaj przykład referencji `const` dla wartości tylko do odczytu.
 

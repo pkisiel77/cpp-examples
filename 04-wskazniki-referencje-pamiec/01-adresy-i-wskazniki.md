@@ -123,8 +123,10 @@ Nie wolno dereferencjonować `nullptr`.
 
 ```cpp
 int* wskaznik = nullptr;
-// std::cout << *wskaznik << std::endl; // błąd w czasie działania
+// std::cout << *wskaznik << std::endl; // niezdefiniowane zachowanie
 ```
+
+Dereferencja `nullptr` to niezdefiniowane zachowanie (ang. *undefined behavior*, UB). Standard C++ nie określa, co wtedy się stanie. Program może się zakończyć błędem, ale może też działać dalej z błędnymi danymi. Dlatego trzeba sprawdzać wskaźnik przed użyciem.
 
 Pełny przykład znajduje się w pliku [examples/nullptr_check.cpp](examples/nullptr_check.cpp).
 

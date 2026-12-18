@@ -10,7 +10,7 @@ testowanie podstawowych scenariuszy.
 Punktem wyjścia jest stary styl zapisu:
 
 ```c
-int ZapiszDoLog(char *sciezka, char *tryb)
+int ZapiszDoLog(char *sciezka, char *wiadomosc)
 {
     FILE *fp = fopen(sciezka, "a");
     if (fp == NULL)
@@ -18,7 +18,7 @@ int ZapiszDoLog(char *sciezka, char *tryb)
         return -1;
     }
 
-    fprintf(fp, "LOG: %s", tryb);
+    fprintf(fp, "LOG: %s", wiadomosc);
     fclose(fp);
     return 0;
 }

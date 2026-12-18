@@ -2,7 +2,7 @@
 
 int main()
 {
-    int wybor;
+    int wybor = 0;
 
     do
     {
@@ -11,6 +11,11 @@ int main()
         std::cout << "0. Wyjscie" << std::endl;
         std::cout << "Wybor: ";
         std::cin >> wybor;
+
+        if (!std::cin)
+        {
+            wybor = 0; // odczyt się nie udał: kończymy
+        }
 
         if (wybor == 1)
         {

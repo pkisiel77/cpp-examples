@@ -204,7 +204,7 @@ Wynik dodawania zwracamy przez wartość.
 2. Dodaj operator `==` dla klasy `Punkt`.
 3. Dodaj operator `<<`, który wypisuje punkt w formacie `(x, y)`.
 4. Utwórz klasę `Kwota` z polami `zlote` i `grosze`. Dodaj operator `+`.
-5. Rozbuduj klasę macierzy z wcześniejszych zadań o operator `+` i operator `==`.
+5. Utwórz klasę `Macierz2x2` z czterema polami typu `double`. Dodaj operator `+` i operator `==`. Pełniejszą klasę macierzy napiszesz w zadaniu 25 z pliku [07-zadania.md](07-zadania.md).
 
 ## Kryteria zaliczenia
 

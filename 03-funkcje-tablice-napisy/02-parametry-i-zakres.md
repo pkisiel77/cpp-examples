@@ -148,8 +148,8 @@ Pełny przykład znajduje się w pliku [examples/function_bmi.cpp](examples/func
 
 ## Zadania do wykonania
 
-1. Napisz funkcję `poleProstokata`, która przyjmuje dwa argumenty typu `double` i zwraca pole prostokąta.
-2. Napisz funkcję `obwodProstokata`, która przyjmuje dwa argumenty typu `double` i zwraca obwód prostokąta.
+1. Napisz funkcję `poleProstokata`, która przyjmuje dwa parametry typu `double` i zwraca pole prostokąta.
+2. Napisz funkcję `obwodProstokata`, która przyjmuje dwa parametry typu `double` i zwraca obwód prostokąta.
 3. Napisz funkcję `czyParzysta`, która przyjmuje liczbę całkowitą i zwraca `true` albo `false`.
 4. Napisz funkcję `maksimum`, która przyjmuje dwie liczby całkowite i zwraca większą z nich.
 5. Napisz funkcję `obliczBmi`, która przyjmuje masę i wzrost, a następnie zwraca wartość BMI.
@@ -157,7 +157,7 @@ Pełny przykład znajduje się w pliku [examples/function_bmi.cpp](examples/func
 
 ## Ćwiczenia dodatkowe
 
-1. Dodaj przykład funkcji z parametrem przekazywanym przez `const` referencję.
+1. Dodaj funkcję `poleKola`, która przyjmuje promień jako parametr typu `double` i zwraca pole koła.
 2. Zmień nazwę zmiennej lokalnej tak, aby nie myliła się z parametrem.
 3. Dodaj funkcję, która zwraca wynik zamiast wypisywać go w środku funkcji.
 

@@ -161,8 +161,10 @@ plikach `.cpp`.
 
 ### Brak guarda
 
-Nagłówek bez guarda może zostać dołączony więcej niż raz i spowodować błędy
-kompilacji.
+Nagłówek bez guarda może zostać dołączony więcej niż raz. Powtórzona deklaracja
+funkcji nie szkodzi, ale powtórzona definicja typu (`struct`, `class`, `enum`)
+daje błąd kompilacji `redefinition`. Dlatego każdy nagłówek dostaje guard, nawet
+jeśli na razie zawiera same deklaracje.
 
 ## Zadania do wykonania
 

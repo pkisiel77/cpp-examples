@@ -81,6 +81,12 @@ Aby go użyć w prawdziwym repozytorium, należy skopiować go do:
 Workflow uruchamia się dla `push` i `pull_request`, a następnie wykonuje skrypt
 build z przykładu.
 
+Ścieżki w workflow są liczone od katalogu głównego repozytorium. Przykład
+zakłada, że w Twoim repozytorium skrypt `build.sh` leży w katalogu głównym, obok
+katalogów `include`, `src` i `tests`. Tak będzie, jeśli skopiujesz zawartość
+`examples/project-layout` do nowego repozytorium. Jeśli skrypt leży gdzie
+indziej, popraw ścieżkę w kroku `run`.
+
 ### Minimalny workflow
 
 Najważniejsza część workflow to kroki:
@@ -90,7 +96,7 @@ Najważniejsza część workflow to kroki:
   uses: actions/checkout@v4
 
 - name: Build and test
-  run: BUILD_DIR=/tmp/task-counter-build sh 08-projekt-build-testy/examples/project-layout/build.sh
+  run: BUILD_DIR=/tmp/task-counter-build sh build.sh
 ```
 
 Pierwszy krok pobiera kod. Drugi uruchamia build i testy.

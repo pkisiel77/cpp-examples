@@ -38,7 +38,7 @@ projekt do poziomu trudności, czasu i materiału, który chcesz przećwiczyć.
 
 ### Gry
 
-- [Gra kółko i krzyżyk](gra-kolko-krzyzyk.md)
+- [Projekt 03 - Gra kółko i krzyżyk](gra-kolko-krzyzyk.md)
 - [Projekt 04 - Tetris](project-04-tetris.md)
 - [Projekt 05 - Snake](project-05-snake.md)
 - [Projekt 06 - Pac-Man](project-06-pacman.md)

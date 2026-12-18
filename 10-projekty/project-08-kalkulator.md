@@ -6,9 +6,9 @@ Celem projektu jest przygotowanie kalkulatora działającego w terminalu.
 Projekt ma pokazać parsowanie tekstu, obsługę błędów, priorytety operatorów,
 nawiasy, funkcje matematyczne oraz podział programu na mniejsze moduły.
 
-Minimalna wersja może działać jako zwykła aplikacja konsolowa. Określenie
-"terminal graficzny" można potraktować jako czytelny interfejs tekstowy:
-menu, historia obliczeń, wyróżnione komunikaty i uporządkowane wyniki.
+Minimalna wersja może działać jako zwykła aplikacja konsolowa. Zadbaj o
+czytelny interfejs tekstowy: menu, historię obliczeń, wyróżnione komunikaty
+i uporządkowane wyniki.
 
 ## Zakres funkcjonalny
 

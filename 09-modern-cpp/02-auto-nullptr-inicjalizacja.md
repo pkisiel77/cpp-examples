@@ -107,8 +107,18 @@ Dla struktur zapis jest czytelny:
 Student student{"Anna", 82};
 ```
 
-Klamry pomagają ograniczyć część przypadkowych konwersji zawężających, np.
-przypisanie liczby zmiennoprzecinkowej do `int`.
+Klamry zabraniają konwersji zawężających (*narrowing*), czyli takich, w których
+może zginąć część wartości. Zapis z `=` po cichu obetnie część ułamkową, a zapis
+z klamrami nie skompiluje się wcale:
+
+```cpp
+double average = 4.7;
+int a = average; // kompiluje się, a == 4
+int b{average};  // błąd kompilacji: konwersja zawężająca
+```
+
+Dzięki temu taki błąd wychodzi już podczas kompilacji, a nie w działającym
+programie.
 
 ## Przykład referencyjny
 
@@ -118,7 +128,8 @@ Przykład znajduje się w pliku
 Kompilacja:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic examples/auto_nullptr_initialization.cpp -o auto_nullptr_initialization
+c++ -std=c++17 -Wall -Wextra -pedantic \
+  examples/auto_nullptr_initialization.cpp -o auto_nullptr_initialization
 ./auto_nullptr_initialization
 ```
 

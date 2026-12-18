@@ -35,7 +35,8 @@ Projekt powinien:
 
 - być napisany w C++17,
 - używać klas do modelowania zamówienia i systemu kolejkowania,
-- używać `std::queue` albo `std::deque` do obsługi kolejności FIFO,
+- używać `std::deque` do obsługi kolejności FIFO (`std::queue` nie pozwala
+  przejść po wszystkich elementach, a menu musi wyświetlić całą kolejkę),
 - używać `std::map` albo `std::unordered_map` do szybkiego wyszukiwania po ID,
 - używać `enum class` dla statusu zamówienia,
 - zapisywać dane do pliku tekstowego, np. CSV,
@@ -89,8 +90,9 @@ Przykład:
 struct Order {
     std::string id;
     std::string customerName;
-    double totalAmount;
-    OrderStatus status;
+    std::string createdAt; // np. "2026-01-15 10:30"
+    double totalAmount = 0.0;
+    OrderStatus status = OrderStatus::New;
 };
 ```
 
@@ -102,6 +104,8 @@ Minimalna wersja projektu powinna zawierać:
    - dodaj zamówienie,
    - pobierz następne zamówienie,
    - wyświetl kolejkę,
+   - wyszukaj zamówienie po ID,
+   - zmień status zamówienia,
    - zapisz dane,
    - wczytaj dane,
    - zakończ.

@@ -7,9 +7,8 @@ ma pokazać reprezentację planszy, modelowanie ruchu w czasie, obsługę kolizj
 generowanie losowych elementów, punktację oraz rozdzielenie logiki gry od
 wyświetlania.
 
-Minimalna wersja może działać w terminalu tekstowym. Określenie "terminal
-graficzny" można potraktować jako czytelny interfejs z ramką planszy, znakami
-ASCII i opcjonalnymi kolorami ANSI.
+Minimalna wersja może działać w terminalu tekstowym. Zadbaj o czytelny
+interfejs: ramkę planszy, znaki ASCII i opcjonalnie kolory ANSI.
 
 ## Zakres funkcjonalny
 
@@ -107,8 +106,8 @@ enum class Direction {
 };
 
 struct Position {
-    int row;
-    int column;
+    int row = 0;
+    int column = 0;
 };
 
 class Snake {
@@ -120,7 +119,7 @@ public:
 
 private:
     std::deque<Position> segments_;
-    Direction direction_;
+    Direction direction_ = Direction::Right;
 };
 ```
 

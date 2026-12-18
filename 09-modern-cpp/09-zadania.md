@@ -2,7 +2,7 @@
 
 ## Cel zestawu zadań
 
-Ten plik zbiera zadania do segmentu [09 - Modern C++](README.md). Zadania
+Ten rozdział zbiera zadania do segmentu [09 - Modern C++](README.md). Zadania
 sprawdzają konstrukcje C++11 i C++17, lambdy, silniejsze typy, semantykę
 przenoszenia, przestrzenie nazw, organizację kodu oraz podstawy
 wielowątkowości.
@@ -30,7 +30,7 @@ W zadaniach z tego segmentu zwracaj uwagę na:
 - używanie `auto` tylko wtedy, gdy nie ukrywa znaczenia kodu,
 - `enum class` zamiast luźnych liczb lub napisów opisujących stan,
 - lambdy krótkie i czytelne, a dłuższą logikę przeniesioną do funkcji,
-- wywołanie `join` dla każdego uruchomionego wątku.
+- wywołanie `join` dla każdego uruchomionego wątku,
 - brak współdzielonych danych bez ochrony, jeśli używasz kilku wątków.
 
 ## Poziom 1 - Podstawy modern C++
@@ -114,7 +114,8 @@ Wynik: 100, 150
 
 Policz produkty tańsze niż `100` za pomocą `std::count_if`.
 
-Wynik wypisz jako pełne zdanie, np. `Produkty tansze niz 100: 2`.
+Wynik wypisz jako pełne zdanie. Dla produktów z zadania 7 (80, 100, 150)
+program powinien wypisać `Produkty tansze niz 100: 1`.
 
 ### Zadanie 9. `find_if`
 
@@ -214,8 +215,9 @@ Po przeniesieniu wypisz rozmiar obiektu źródłowego i docelowego. Zapisz w
 komentarzu, dlaczego nie należy zakładać konkretnej zawartości obiektu po
 przeniesieniu.
 
-Wymaganie: obiekt po przeniesieniu może być użyty tylko w poprawnym, ale
-nieokreślonym stanie. Nie pisz kodu zależnego od konkretnej zawartości.
+Wymaganie: obiekt po przeniesieniu jest w stanie poprawnym, ale nieokreślonym
+(*valid but unspecified*). Możesz go zniszczyć albo przypisać mu nową wartość,
+ale nie pisz kodu zależnego od jego konkretnej zawartości.
 
 ### Zadanie 19. Przestrzeń nazw
 
@@ -307,7 +309,8 @@ Napisz program `order-monitor`, który:
 - sortuje zamówienia po wartości przez `std::sort`,
 - używa aliasów `OrderId` i `Money`,
 - ma przestrzeń nazw `app::orders`,
-- uruchamia dwa wątki zwiększające bezpieczny licznik przetworzonych operacji.
+- uruchamia dwa wątki, z których każdy 1000 razy zwiększa bezpieczny licznik
+  przetworzonych operacji (razem 2 × 1000 = 2000).
 
 Scenariusz sprawdzenia:
 
