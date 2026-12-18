@@ -21,10 +21,14 @@ Dla prowadzącego:
 
 ## Ebook
 
-Na podstawie tego kursu powstaje ebook „Kurs C++” w wersji polskiej
+Na podstawie tego kursu powstał ebook „Kurs C++” w wersji polskiej
 i angielskiej (PDF i EPUB, z archiwum kodu przykładów). Ebook jest
-przygotowany dla osób uczących się samodzielnie i będzie dostępny w modelu
-„zapłać, ile chcesz”.
+przygotowany dla osób uczących się samodzielnie i jest dostępny w sklepie
+Payhip w modelu „zapłać, ile chcesz” (od 1,99 €):
+
+<!-- TODO: podmienić placeholdery na adresy produktów w Payhip przed scaleniem -->
+- [Kurs C++ (PL)](https://payhip.com/b/PLACEHOLDER-PL)
+- [C++ Course (EN)](https://payhip.com/b/PLACEHOLDER-EN)
 
 ## Ścieżka nauki
 
