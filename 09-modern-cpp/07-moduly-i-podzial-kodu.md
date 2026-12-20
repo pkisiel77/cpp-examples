@@ -88,8 +88,8 @@ Słowo `export` oznacza, co moduł udostępnia na zewnątrz. Plik, który chce u
 modułu, pisze `import messages;` zamiast `#include`.
 
 Ten kod wymaga C++20 i kompilatora z obsługą modułów, a sposób kompilacji
-zależy od narzędzia. Nie skompilujesz go poleceniem `-std=c++17` używanym w
-kursie, więc traktuj go tylko jako ilustrację.
+zależy od narzędzia. Samo `-std=c++20` zwykle nie wystarczy: potrzebne są
+dodatkowe opcje kompilatora. Traktuj więc ten kod tylko jako ilustrację.
 
 Moduły C++20 mają rozwiązywać część problemów nagłówków, np. wielokrotne
 dołączanie i koszt preprocesora. W praktyce ich obsługa zależy od kompilatora,
@@ -118,7 +118,7 @@ Przykład znajduje się w katalogu
 Kompilacja:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
   examples/code-organization/main.cpp \
   examples/code-organization/message.cpp \
   -o code_organization

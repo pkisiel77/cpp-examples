@@ -9,10 +9,10 @@ Test jest zwykłym programem C++, który zwraca:
 ## Uruchomienie
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic tests/test_podstawowe_funkcje.cpp -o /tmp/test_podstawowe_funkcje
+c++ -std=c++20 -Wall -Wextra -pedantic tests/test_podstawowe_funkcje.cpp -o /tmp/test_podstawowe_funkcje
 /tmp/test_podstawowe_funkcje
 
-c++ -std=c++17 -Wall -Wextra -pedantic tests/test_gaderypoluki.cpp -o /tmp/test_gaderypoluki
+c++ -std=c++20 -Wall -Wextra -pedantic tests/test_gaderypoluki.cpp -o /tmp/test_gaderypoluki
 /tmp/test_gaderypoluki
 ```
 

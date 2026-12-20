@@ -38,7 +38,7 @@ zewnętrznych.
 
 Program powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - używać metod czysto wirtualnych,
 - używać destruktora wirtualnego w klasie bazowej,
 - ukrywać dane figur w sekcji `private`,

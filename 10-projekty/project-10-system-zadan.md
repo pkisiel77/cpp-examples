@@ -42,7 +42,7 @@ Przykładowe priorytety:
 
 Projekt powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - używać klas do modelowania zadania i systemu zadań,
 - używać `enum class` dla statusu i priorytetu,
 - używać `std::vector` do przechowywania zadań,

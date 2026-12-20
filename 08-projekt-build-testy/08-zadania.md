@@ -14,7 +14,7 @@ jeśli zadanie jest krótkie. Program powinien kompilować się bez błędów.
 Przykład kompilacji:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o program
+c++ -std=c++20 -Wall -Wextra -pedantic main.cpp -o program
 ./program
 ```
 
@@ -25,7 +25,7 @@ Dla projektów wieloplikowych używaj katalogów `include`, `src`, `tests` i
 
 W zadaniach z tego segmentu zwracaj uwagę na:
 
-- kompilację z flagami `-std=c++17 -Wall -Wextra -pedantic`,
+- kompilację z flagami `-std=c++20 -Wall -Wextra -pedantic`,
 - oddzielenie deklaracji w `.h` od implementacji w `.cpp`,
 - uruchamianie testów jako osobnego programu,
 - build zapisujący artefakty do katalogu `build` albo `/tmp`,
@@ -85,7 +85,7 @@ kompilowany z flagą `DEBUG_MODE`.
 Kompilacja:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic -DDEBUG_MODE main.cpp greeting.cpp -o app
+c++ -std=c++20 -Wall -Wextra -pedantic -DDEBUG_MODE main.cpp greeting.cpp -o app
 ```
 
 Sprawdź program z flagą `DEBUG_MODE` i bez niej.
@@ -183,7 +183,7 @@ nagłówka w katalogu `include/notes`.
 Przykład komendy:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
     -I notes/include \
     notes/src/main.cpp notes/src/notes.cpp \
     -o notes/build/notes
@@ -240,7 +240,7 @@ Sprawdź składnię wybranego pliku `.cpp` bez tworzenia programu wynikowego.
 Użyj:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic -fsyntax-only plik.cpp
+c++ -std=c++20 -Wall -Wextra -pedantic -fsyntax-only plik.cpp
 ```
 
 W komentarzu zapisz różnicę między sprawdzeniem składni a pełnym buildem.

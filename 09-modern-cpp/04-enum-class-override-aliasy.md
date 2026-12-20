@@ -124,7 +124,7 @@ Przykład znajduje się w pliku
 Kompilacja:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
   examples/strong_types_api.cpp -o strong_types_api
 ./strong_types_api
 ```

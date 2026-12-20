@@ -17,7 +17,7 @@ kompilować się bez błędów i wypisywać wynik w czytelnej formie.
 Przykład kompilacji:
 
 ```sh
-g++ -std=c++17 -Wall -Wextra -pedantic nazwa_pliku.cpp -o program
+g++ -std=c++20 -Wall -Wextra -pedantic nazwa_pliku.cpp -o program
 ./program
 ```
 

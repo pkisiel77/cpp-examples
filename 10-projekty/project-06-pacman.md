@@ -41,7 +41,7 @@ Wynik: 80
 
 Projekt powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - używać klasy do reprezentowania labiryntu,
 - używać klasy albo struktury do reprezentowania postaci,
 - używać `enum class` do typów pól planszy,

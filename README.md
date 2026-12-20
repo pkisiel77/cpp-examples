@@ -40,7 +40,7 @@ Payhip w modelu „zapłać, ile chcesz” (od 1,99 €):
 7. [06-oop](06-oop/README.md) - klasy, obiekty, konstruktory, dziedziczenie, przeciążanie operatorów.
 8. [07-stl-struktury-danych](07-stl-struktury-danych/README.md) - kontenery STL i podstawowe struktury danych.
 9. [08-projekt-build-testy](08-projekt-build-testy/README.md) - organizacja projektu, preprocesor, build, testy, CI/CD.
-10. [09-modern-cpp](09-modern-cpp/README.md) - elementy modern C++, wielowątkowość, moduły.
+10. [09-modern-cpp](09-modern-cpp/README.md) - elementy modern C++, wielowątkowość, moduły, nowości C++20.
 11. [10-projekty](10-projekty/README.md) - zadania projektowe i tematy zaliczeniowe.
 
 ## Konwencja segmentu
@@ -88,10 +88,14 @@ Przykłady z głównej ścieżki można skompilować zbiorczo:
 sh tools/check-examples.sh
 ```
 
-Skrypt używa domyślnie `c++`, standardu C++17 i katalogu
+Skrypt używa domyślnie `c++`, standardu C++20 i katalogu
 `/tmp/cpp-examples-build`. Można to zmienić zmiennymi środowiskowymi `CXX`,
 `STD` i `BUILD_DIR`. Skrypt kompiluje przykłady, uruchamia testy segmentów oraz
 wykonuje smoke check wybranych przykładów startowych.
+
+Od wersji z C++20 kurs wymaga nowszego kompilatora (patrz
+[kompilator](00-start/kompilator.md)). Poprzednia wersja, w standardzie C++17, jest
+dostępna pod tagiem [`cpp17`](https://github.com/pkisiel77/cpp-examples/tree/cpp17).
 
 Ten sam skrypt jest uruchamiany w GitHub Actions po `push` i `pull_request`.
 Szczegóły użycia i interpretacji wyników są opisane w

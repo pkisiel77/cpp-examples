@@ -41,7 +41,7 @@ save result.csv
 
 Projekt powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - mieć osobny moduł parsera CSV,
 - mieć osobny model danych tabelarycznych,
 - używać `std::vector` do przechowywania rekordów,

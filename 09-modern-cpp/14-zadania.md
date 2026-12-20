@@ -1,9 +1,9 @@
-# 09 - Zadania
+# 14 - Zadania
 
 ## Cel zestawu zadań
 
 Ten rozdział zbiera zadania do segmentu [09 - Modern C++](README.md). Zadania
-sprawdzają konstrukcje C++11 i C++17, lambdy, silniejsze typy, semantykę
+sprawdzają konstrukcje od C++11 do C++20, lambdy, silniejsze typy, semantykę
 przenoszenia, przestrzenie nazw, organizację kodu oraz podstawy
 wielowątkowości.
 
@@ -16,7 +16,7 @@ ostrzeżeń.
 Przykład kompilacji:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic nazwa_pliku.cpp -o program
+c++ -std=c++20 -Wall -Wextra -pedantic nazwa_pliku.cpp -o program
 ./program
 ```
 
@@ -26,7 +26,7 @@ Dla zadań z wątkami użyj dodatkowo `-pthread`, jeśli wymaga tego system.
 
 W zadaniach z tego segmentu zwracaj uwagę na:
 
-- kompilację z flagami `-std=c++17 -Wall -Wextra -pedantic`,
+- kompilację z flagami `-std=c++20 -Wall -Wextra -pedantic`,
 - używanie `auto` tylko wtedy, gdy nie ukrywa znaczenia kodu,
 - `enum class` zamiast luźnych liczb lub napisów opisujących stan,
 - lambdy krótkie i czytelne, a dłuższą logikę przeniesioną do funkcji,
@@ -284,6 +284,95 @@ Przygotuj mini-projekt `task-monitor`, który:
 - uruchamia dwa wątki zwiększające licznik wykonanych operacji,
 - kompiluje się przez prostą komendę albo skrypt `build.sh`.
 
+## Poziom 6 - Nowości C++20
+
+### Zadanie 25. Paragon
+
+Utwórz wektor struktur `Item` z polami `name`, `price` i `count`. Wypisz paragon
+za pomocą `std::format`.
+
+Przykład wyniku:
+
+```text
+Chleb          5.50 x  2     11.00
+Kawa          34.90 x  1     34.90
+Razem                        45.90
+```
+
+Wymagania:
+
+- ceny mają dwa miejsca po przecinku,
+- kolumny są wyrównane,
+- nie używaj `std::setw` ani `std::setprecision`.
+
+### Zadanie 26. Statystyki dla dowolnych danych
+
+Napisz funkcje `minValue`, `maxValue` i `average`, które przyjmują
+`std::span<const int>`. Wywołaj je dla tablicy i dla wektora.
+
+Wymagania:
+
+- ustal i opisz zachowanie dla pustych danych,
+- policz też średnią trzech pierwszych elementów bez kopiowania.
+
+### Zadanie 27. Potok na produktach
+
+Dla wektora produktów z zadania 6 wypisz nazwy trzech najtańszych produktów,
+które kosztują co najmniej 50.
+
+Wymagania:
+
+- sortowanie przez `std::ranges::sort` z projekcją,
+- filtrowanie, ograniczenie liczby elementów i wybór nazwy w jednym potoku.
+
+Scenariusz sprawdzenia:
+
+```text
+Ceny: 30, 50, 80, 100, 150
+Wynik: produkty o cenach 50, 80, 100
+```
+
+### Zadanie 28. Daty
+
+Utwórz strukturę `Date` z domyślnym operatorem `<=>`. Posortuj kilka dat
+i znajdź najwcześniejszą.
+
+Scenariusz sprawdzenia: `2026-02-10` jest wcześniejsza niż `2026-11-01`,
+a późniejsza niż `2025-12-31`.
+
+### Zadanie 29. Tabela wyników
+
+Utwórz strukturę `Score` z polami `player` i `points`. Napisz operator `<=>`,
+który ustawia wyniki od najwyższego, a przy remisie alfabetycznie.
+
+Wymagania:
+
+- dodaj też `operator==`,
+- użyj `std::ranges::sort` bez lambdy.
+
+### Zadanie 30. Suma tylko dla liczb
+
+Napisz szablon `sum`, który przyjmuje wektor dowolnych liczb, ale nie przyjmuje
+wektora tekstów.
+
+Wymagania:
+
+- użyj concept,
+- dodaj `static_assert` pokazujący, że `std::string` nie spełnia wymagania.
+
+### Zadanie 31. Mini-projekt: ranking
+
+Przygotuj program `ranking`, który:
+
+- przechowuje wyniki graczy z zadania 29,
+- wypisuje trzech najlepszych graczy w tabeli z `std::format`,
+- wypisuje nazwy graczy z wynikiem powyżej średniej,
+- liczy średnią w funkcji przyjmującej `std::span<const int>`.
+
+<!-- ebook:skip -->
+Rozwiązania zadań 25-31 z omówieniem są w [ebooku](../README.md#ebook).
+<!-- /ebook:skip -->
+
 ## Wariant minimum
 
 Do zaliczenia segmentu wykonaj co najmniej:
@@ -295,8 +384,10 @@ Do zaliczenia segmentu wykonaj co najmniej:
 5. Zadanie 16 albo 17.
 6. Zadanie 19 albo 20.
 7. Zadanie 21 albo 23.
+8. Zadanie 25 albo 27.
+9. Zadanie 28 albo 30.
 
-Zadanie 24 jest mini-projektem rozszerzonym. Możesz je robić po wykonaniu
+Zadania 24 i 31 są mini-projektami rozszerzonymi. Możesz je robić po wykonaniu
 wariantu minimum.
 
 ## Mini-sprawdzian segmentu
@@ -334,7 +425,12 @@ Student zalicza segment, jeśli potrafi samodzielnie:
 - użyć `std::move`,
 - zorganizować kod w przestrzeni nazw,
 - rozdzielić mały moduł logiczny na `.h` i `.cpp`,
-- utworzyć `std::thread`, wywołać `join` i ochronić wspólne dane przez `std::mutex`.
+- utworzyć `std::thread`, wywołać `join` i ochronić wspólne dane przez `std::mutex`,
+- sformatować tekst przez `std::format`,
+- napisać funkcję przyjmującą `std::span`,
+- użyć algorytmu `std::ranges` z projekcją i prostego potoku,
+- dodać do struktury domyślne porównania,
+- ograniczyć szablon za pomocą concept.
 
 ## Checklista oddania
 
@@ -348,6 +444,7 @@ Przed oddaniem rozwiązań sprawdź:
 - [ ] Po `std::move` kod nie zakłada konkretnej zawartości obiektu źródłowego.
 - [ ] Każdy uruchomiony wątek ma `join`.
 - [ ] Wspólne dane używane przez wątki są chronione przez `std::mutex`.
+- [ ] Widoki i `std::span` nie są używane po zniknięciu danych.
 
 ## Archiwum
 

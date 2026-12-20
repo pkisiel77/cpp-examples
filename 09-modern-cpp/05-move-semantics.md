@@ -100,7 +100,7 @@ Przykład znajduje się w pliku
 Kompilacja:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
   examples/move_semantics.cpp -o move_semantics
 ./move_semantics
 ```
@@ -122,4 +122,4 @@ Student zalicza lekcję, jeśli potrafi:
 - wyjaśnić, że `std::move` samo nie przenosi danych,
 - rozpoznać konstruktor przenoszący,
 - zachować ostrożność przy używaniu obiektu po przeniesieniu,
-- skompilować przykład w standardzie C++17.
+- skompilować przykład w standardzie C++20.

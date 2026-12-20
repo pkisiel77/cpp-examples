@@ -111,7 +111,7 @@ Przykład znajduje się w pliku
 Kompilacja:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic examples/namespaces.cpp -o namespaces
+c++ -std=c++20 -Wall -Wextra -pedantic examples/namespaces.cpp -o namespaces
 ./namespaces
 ```
 

@@ -33,7 +33,7 @@ Przykładowe statusy:
 
 Projekt powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - używać klas do modelowania zamówienia i systemu kolejkowania,
 - używać `std::deque` do obsługi kolejności FIFO (`std::queue` nie pozwala
   przejść po wszystkich elementach, a menu musi wyświetlić całą kolejkę),

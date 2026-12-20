@@ -114,7 +114,7 @@ Kod kompletnego programu znajduje się w pliku
 Zapisz kod w pliku `hrms.cpp`, a potem skompiluj go i uruchom:
 
 ```bash
-c++ -std=c++17 -Wall -Wextra -pedantic hrms.cpp -o hrms
+c++ -std=c++20 -Wall -Wextra -pedantic hrms.cpp -o hrms
 ./hrms
 ```
 

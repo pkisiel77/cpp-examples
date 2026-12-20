@@ -42,7 +42,7 @@ Wynik: 1200
 
 Projekt powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - używać klasy do reprezentowania planszy,
 - używać klasy albo struktury do reprezentowania klocka,
 - używać `enum class` do typów klocków,

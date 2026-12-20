@@ -114,7 +114,7 @@ Przykład znajduje się w pliku
 Kompilacja:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
   examples/lambda_algorithms.cpp -o lambda_algorithms
 ./lambda_algorithms
 ```

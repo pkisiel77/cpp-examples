@@ -9,7 +9,7 @@ jak działa prosta kontrola wyniku programu.
 Z katalogu głównego repozytorium:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
     01-podstawy/tests/test_podstawy.cpp \
     -o /tmp/test_podstawy
 

@@ -27,7 +27,7 @@ Najprostszy sposób budowania małego projektu to podanie kompilatorowi wszystki
 plików `.cpp`:
 
 ```sh
-c++ -std=c++17 \
+c++ -std=c++20 \
   -I examples/project-layout/include \
   examples/project-layout/src/main.cpp \
   examples/project-layout/src/counter.cpp \
@@ -36,7 +36,7 @@ c++ -std=c++17 \
 
 Znaczenie elementów komendy:
 
-- `-std=c++17` - wybiera standard języka,
+- `-std=c++20` - wybiera standard języka,
 - `-I .../include` - wskazuje katalog z własnymi nagłówkami,
 - pliki `.cpp` - kod źródłowy do skompilowania,
 - `-o ...` - nazwa programu wynikowego.
@@ -52,7 +52,7 @@ Podczas nauki warto kompilować z ostrzeżeniami:
 Pełna komenda:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
   -I examples/project-layout/include \
   examples/project-layout/src/main.cpp \
   examples/project-layout/src/counter.cpp \
@@ -69,14 +69,14 @@ Budowanie programu można rozbić na dwa kroki.
 Pierwszy krok tworzy pliki obiektowe `.o`:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
   -I examples/project-layout/include \
   -c examples/project-layout/src/counter.cpp \
   -o examples/project-layout/build/counter.o
 ```
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
   -I examples/project-layout/include \
   -c examples/project-layout/src/main.cpp \
   -o examples/project-layout/build/main.o

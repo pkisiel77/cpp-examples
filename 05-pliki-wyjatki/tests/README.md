@@ -10,7 +10,7 @@ plików. Zamiast otwierać plik w teście, testujemy małe funkcje odpowiedzialn
 ## Uruchomienie
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic tests/test_walidacja.cpp -o /tmp/test_walidacja
+c++ -std=c++20 -Wall -Wextra -pedantic tests/test_walidacja.cpp -o /tmp/test_walidacja
 /tmp/test_walidacja
 ```
 

@@ -39,7 +39,7 @@ sqrt(16) + 2
 
 Projekt powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - rozdzielać logikę kalkulatora od interfejsu użytkownika,
 - mieć osobny moduł tokenizacji wyrażenia,
 - mieć osobny moduł parsowania albo obliczania wyrażenia,

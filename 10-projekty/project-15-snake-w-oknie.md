@@ -97,7 +97,7 @@ Dzięki temu szybkość węża nie zależy od szybkości komputera.
 
 Projekt powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - budować się przez CMake,
 - używać klasy `Game`, która nie korzysta z rayliba,
 - używać `enum class` do kierunku i stanu gry,

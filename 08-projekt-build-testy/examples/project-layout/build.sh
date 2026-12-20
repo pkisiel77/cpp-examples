@@ -5,7 +5,7 @@ set -eu
 PROJECT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 BUILD_DIR=${BUILD_DIR:-"$PROJECT_DIR/build"}
 CXX=${CXX:-c++}
-CXXFLAGS=${CXXFLAGS:-"-std=c++17 -Wall -Wextra -pedantic"}
+CXXFLAGS=${CXXFLAGS:-"-std=c++20 -Wall -Wextra -pedantic"}
 
 mkdir -p "$BUILD_DIR"
 

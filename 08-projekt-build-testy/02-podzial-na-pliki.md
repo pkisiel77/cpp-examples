@@ -120,7 +120,7 @@ Kompilator musi dostać wszystkie pliki `.cpp`, które zawierają potrzebne
 implementacje:
 
 ```sh
-c++ -std=c++17 main.cpp calculator.cpp -o calculator_app
+c++ -std=c++20 main.cpp calculator.cpp -o calculator_app
 ```
 
 Jeśli podamy tylko `main.cpp`, kompilator zobaczy deklarację funkcji, ale linker
@@ -134,7 +134,7 @@ Przykład znajduje się w katalogu
 Kompilacja:
 
 ```sh
-c++ -std=c++17 \
+c++ -std=c++20 \
   examples/split-project/main.cpp \
   examples/split-project/calculator.cpp \
   -o split_project

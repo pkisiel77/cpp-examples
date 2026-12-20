@@ -40,7 +40,7 @@ Przykładowy widok planszy:
 
 Projekt powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - używać klasy do reprezentowania planszy,
 - używać `enum class` do reprezentowania pól planszy,
 - oddzielać logikę gry od interfejsu terminalowego,

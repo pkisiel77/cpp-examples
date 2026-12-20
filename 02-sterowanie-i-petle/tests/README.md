@@ -9,13 +9,13 @@ warunkowych i pętlach. Testy są pisane bez zewnętrznego frameworka, aby były
 Z katalogu głównego repozytorium:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
     02-sterowanie-i-petle/tests/test_sterowanie_petle.cpp \
     -o /tmp/test_sterowanie_petle
 
 /tmp/test_sterowanie_petle
 
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
     02-sterowanie-i-petle/tests/test_min_max_average.cpp \
     -o /tmp/test_min_max_average
 

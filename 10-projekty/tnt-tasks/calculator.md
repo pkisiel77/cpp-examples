@@ -41,7 +41,7 @@ Przykłady:
 
 Program powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - mieć funkcję tokenizującą wyrażenie,
 - mieć funkcję zamieniającą tokeny na odwrotną notację polską,
 - mieć funkcję obliczającą wynik z odwrotnej notacji polskiej,

@@ -35,13 +35,13 @@ programu wynikowego.
 Dla pojedynczego pliku:
 
 ```sh
-c++ -std=c++17 -fsyntax-only examples/syntax-check/student_report.cpp
+c++ -std=c++20 -fsyntax-only examples/syntax-check/student_report.cpp
 ```
 
 Warto od razu dodać ostrzeżenia:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic -fsyntax-only \
+c++ -std=c++20 -Wall -Wextra -pedantic -fsyntax-only \
   examples/syntax-check/student_report.cpp
 ```
 
@@ -71,7 +71,7 @@ Na późniejszym etapie można potraktować ostrzeżenia jak błędy:
 Przykład:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic -Werror -fsyntax-only \
+c++ -std=c++20 -Wall -Wextra -pedantic -Werror -fsyntax-only \
   examples/syntax-check/student_report.cpp
 ```
 
@@ -93,7 +93,7 @@ a pełne linkowanie zakończy się błędem.
 Dla projektu z własnymi nagłówkami nadal trzeba podać ścieżkę `-I`:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic -fsyntax-only \
+c++ -std=c++20 -Wall -Wextra -pedantic -fsyntax-only \
   -I examples/project-layout/include \
   examples/project-layout/src/main.cpp
 ```
@@ -109,14 +109,14 @@ Przykład znajduje się w pliku
 Sprawdzenie składni:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic -fsyntax-only \
+c++ -std=c++20 -Wall -Wextra -pedantic -fsyntax-only \
   examples/syntax-check/student_report.cpp
 ```
 
 Pełna kompilacja:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
   examples/syntax-check/student_report.cpp \
   -o student_report
 ```
