@@ -62,7 +62,9 @@ Najlepiej używać kompilatora nie starszego niż:
 - GCC 13,
 - Clang 17,
 - Xcode 16 na macOS,
-- Visual Studio 2022 na Windows.
+- Visual Studio 2022 w wersji 17.2 na Windows.
+
+W Visual Studio standard włącza flaga `/std:c++20`, a nie `-std=c++20`.
 
 Segmenty 00-08 skompilujesz też w GCC 11 i 12. Nowsza wersja jest potrzebna
 dopiero w lekcji o `std::format` w segmencie 09.
