@@ -56,6 +56,9 @@ Wybierz projekt, jeśli:
 | Pliki i walidację | [Logger](../10-projekty/project-01-logger.md), [Parser CSV](../10-projekty/project-11-parser-csv.md) |
 | Klasy i stan programu | [Symulator bankomatu](../10-projekty/project-12-symulator-bankomatu.md), [System zadań](../10-projekty/project-10-system-zadan.md) |
 | STL i kolejki | [Kolejkowanie zamówień](../10-projekty/project-02-kolejkowanie-zamowien.md) |
+| Grafy i algorytmy | [Labirynt](../10-projekty/project-13-labirynt.md) |
+| Wykresy w terminalu | [Menedżer wydatków](../10-projekty/project-14-menedzer-wydatkow.md) |
+| Okno graficzne i CMake | [Snake w oknie](../10-projekty/project-15-snake-w-oknie.md) |
 | Parsowanie tekstu | [Kalkulator](../10-projekty/project-08-kalkulator.md), [Parser CSV](../10-projekty/project-11-parser-csv.md) |
 | Gry i stan planszy | [Kółko i krzyżyk](../10-projekty/gra-kolko-krzyzyk.md), [Snake](../10-projekty/project-05-snake.md) |
 

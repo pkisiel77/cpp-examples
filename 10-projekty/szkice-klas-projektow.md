@@ -20,6 +20,9 @@ kompilowalny w katalogu [examples](examples).
 | [Projekt 10 - System zarządzania zadaniami](project-10-system-zadan.md) | dobry | `TaskPriority`, `TaskStatus`, `Task` i przykład [task_manager_skeleton.cpp](examples/task_manager_skeleton.cpp) | utrzymywać przykład jako punkt startowy |
 | [Projekt 11 - Parser plików CSV](project-11-parser-csv.md) | dobry | `CsvRecord`, `CsvTable` i przykład [csv_parser_skeleton.cpp](examples/csv_parser_skeleton.cpp) | utrzymywać przykład jako punkt startowy |
 | [Projekt 12 - Symulator bankomatu](project-12-symulator-bankomatu.md) | dobry | `TransactionType`, `Transaction`, `Account` | utrzymywać przykład [atm_account.cpp](examples/atm_account.cpp) |
+| [Projekt 13 - Najkrótsza droga w labiryncie](project-13-labirynt.md) | dobry | `Tile`, `Position`, `SearchResult` | brak pilnych zmian |
+| [Projekt 14 - Menedżer wydatków](project-14-menedzer-wydatkow.md) | dobry | `Expense`, `ExpenseBook` | brak pilnych zmian |
+| [Projekt 15 - Snake w oknie graficznym](project-15-snake-w-oknie.md) | dobry | `Direction`, `GameState`, `Game` | brak pilnych zmian |
 
 ## Projekty bez kodowego szkicu klasy
 
