@@ -35,6 +35,7 @@ projekt do poziomu trudności, czasu i materiału, który chcesz przećwiczyć.
 - [Projekt 07 - Baza danych pojazdów](project-07-baza-pojazdow.md)
 - [Projekt 10 - System zarządzania zadaniami](project-10-system-zadan.md)
 - [Projekt 12 - Symulator bankomatu](project-12-symulator-bankomatu.md)
+- [Projekt 14 - Menedżer wydatków](project-14-menedzer-wydatkow.md)
 
 ### Gry
 
@@ -42,6 +43,11 @@ projekt do poziomu trudności, czasu i materiału, który chcesz przećwiczyć.
 - [Projekt 04 - Tetris](project-04-tetris.md)
 - [Projekt 05 - Snake](project-05-snake.md)
 - [Projekt 06 - Pac-Man](project-06-pacman.md)
+- [Projekt 15 - Snake w oknie graficznym](project-15-snake-w-oknie.md)
+
+### Algorytmy i wizualizacja
+
+- [Projekt 13 - Najkrótsza droga w labiryncie](project-13-labirynt.md)
 
 ## Status porządkowania
 
@@ -58,7 +64,10 @@ Opisy w docelowym formacie:
 - `project-09-kalkulator-macierzy.md`,
 - `project-10-system-zadan.md`,
 - `project-11-parser-csv.md`,
-- `project-12-symulator-bankomatu.md`.
+- `project-12-symulator-bankomatu.md`,
+- `project-13-labirynt.md`,
+- `project-14-menedzer-wydatkow.md`,
+- `project-15-snake-w-oknie.md`.
 
 <!-- ebook:skip -->
 Uporządkowane materiały pomocnicze:
