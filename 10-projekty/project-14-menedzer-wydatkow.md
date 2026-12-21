@@ -84,7 +84,7 @@ for (const Expense& expense : expenses) {
 
 Projekt powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - używać struktury `Expense` do opisu wydatku,
 - używać klasy `ExpenseBook` do przechowywania wydatków i liczenia sum,
 - przechowywać kwoty w groszach, w liczbach całkowitych,

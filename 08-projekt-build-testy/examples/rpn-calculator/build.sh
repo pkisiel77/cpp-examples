@@ -4,7 +4,7 @@ set -eu
 cd "$(dirname "$0")"
 
 CXX=${CXX:-c++}
-STD=${STD:--std=c++17}
+STD=${STD:--std=c++20}
 BUILD_DIR=${BUILD_DIR:-build}
 
 mkdir -p "$BUILD_DIR"

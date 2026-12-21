@@ -51,7 +51,7 @@ Program powinien:
 
 Program powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - zawierać funkcję `encryptGaderypoluki`,
 - przyjmować tekst jako `std::string`,
 - zwracać zaszyfrowany tekst jako `std::string`,

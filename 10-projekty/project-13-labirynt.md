@@ -123,7 +123,7 @@ poprzednikach z powrotem do startu i odwraca wynik przez `std::reverse`.
 
 Projekt powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - używać klasy `Maze` do przechowywania labiryntu,
 - używać `enum class` do rodzaju pola,
 - używać `std::queue` w BFS i `std::priority_queue` w algorytmie Dijkstry,

@@ -6,7 +6,7 @@ i algorytmów biblioteki standardowej.
 ## Uruchomienie
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic tests/test_stl_algorytmy.cpp -o /tmp/test_stl_algorytmy
+c++ -std=c++20 -Wall -Wextra -pedantic tests/test_stl_algorytmy.cpp -o /tmp/test_stl_algorytmy
 /tmp/test_stl_algorytmy
 ```
 

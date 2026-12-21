@@ -11,7 +11,7 @@ Opisz jednym lub dwoma zdaniami, co program ma ćwiczyć.
 ## Kompilacja
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o zadanie
+c++ -std=c++20 -Wall -Wextra -pedantic main.cpp -o zadanie
 ```
 
 ## Uruchomienie

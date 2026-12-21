@@ -39,7 +39,7 @@ Domyślne wartości:
 
 ```text
 CXX=c++
-STD=-std=c++17
+STD=-std=c++20
 BUILD_DIR=/tmp/cpp-examples-build
 ```
 

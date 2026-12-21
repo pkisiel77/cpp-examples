@@ -88,7 +88,7 @@ Flagę można zdefiniować w kodzie:
 albo podczas kompilacji:
 
 ```sh
-c++ -std=c++17 -DDEBUG_MODE examples/preprocessor_info.cpp -o preprocessor_info
+c++ -std=c++20 -DDEBUG_MODE examples/preprocessor_info.cpp -o preprocessor_info
 ```
 
 ### Guardy w plikach nagłówkowych
@@ -138,14 +138,14 @@ Przykład znajduje się w pliku
 Kompilacja bez trybu debug:
 
 ```sh
-c++ -std=c++17 examples/preprocessor_info.cpp -o preprocessor_info
+c++ -std=c++20 examples/preprocessor_info.cpp -o preprocessor_info
 ./preprocessor_info
 ```
 
 Kompilacja z trybem debug:
 
 ```sh
-c++ -std=c++17 -DDEBUG_MODE examples/preprocessor_info.cpp -o preprocessor_info
+c++ -std=c++20 -DDEBUG_MODE examples/preprocessor_info.cpp -o preprocessor_info
 ./preprocessor_info
 ```
 

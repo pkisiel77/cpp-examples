@@ -14,7 +14,7 @@ Przed rozpoczęciem lekcji warto znać:
 - lambdy,
 - referencje,
 - podstawy klas i obiektów,
-- kompilację programu C++17.
+- kompilację programu C++20.
 
 ## Krótka teoria
 
@@ -98,7 +98,7 @@ Przykład znajduje się w pliku
 Kompilacja:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic -pthread \
+c++ -std=c++20 -Wall -Wextra -pedantic -pthread \
   examples/thread_basics.cpp -o thread_basics
 ./thread_basics
 ```

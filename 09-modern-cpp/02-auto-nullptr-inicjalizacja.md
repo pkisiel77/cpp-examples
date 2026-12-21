@@ -128,7 +128,7 @@ Przykład znajduje się w pliku
 Kompilacja:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
   examples/auto_nullptr_initialization.cpp -o auto_nullptr_initialization
 ./auto_nullptr_initialization
 ```

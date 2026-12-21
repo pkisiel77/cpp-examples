@@ -42,7 +42,7 @@ det(A)
 
 Projekt powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - używać klasy `Matrix` do przechowywania danych macierzy,
 - używać `std::vector<std::vector<double>>` albo jednowymiarowego
   `std::vector<double>` z przeliczaniem indeksów,

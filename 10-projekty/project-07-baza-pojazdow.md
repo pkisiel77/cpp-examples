@@ -28,7 +28,7 @@ System powinien umożliwiać:
 
 Projekt powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - używać klas do modelowania pojazdu i bazy pojazdów,
 - używać `std::vector` do przechowywania pojazdów,
 - używać `std::map` albo `std::unordered_map` jako indeksu po numerze

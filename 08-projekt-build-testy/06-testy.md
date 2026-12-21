@@ -96,7 +96,7 @@ wykryciu błędu.
 Testy kompilujemy jako osobny program:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
   -I examples/project-layout/include \
   examples/project-layout/tests/counter_tests.cpp \
   examples/project-layout/src/counter.cpp \

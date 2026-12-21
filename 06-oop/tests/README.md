@@ -9,10 +9,10 @@ Test jest zwykłym programem C++, który tworzy obiekty, wywołuje metody i zwra
 ## Uruchomienie
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic tests/test_konto.cpp -o /tmp/test_konto
+c++ -std=c++20 -Wall -Wextra -pedantic tests/test_konto.cpp -o /tmp/test_konto
 /tmp/test_konto
 
-c++ -std=c++17 -Wall -Wextra -pedantic tests/test_figures_polymorphism.cpp -o /tmp/test_figures_polymorphism
+c++ -std=c++20 -Wall -Wextra -pedantic tests/test_figures_polymorphism.cpp -o /tmp/test_figures_polymorphism
 /tmp/test_figures_polymorphism
 ```
 

@@ -48,7 +48,7 @@ Srednia: 4
 
 Program powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - używać pętli `while` albo `do while`,
 - przechowywać sumę wartości w zmiennej typu `double`,
 - przechowywać licznik poprawnych wartości,

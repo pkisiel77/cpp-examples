@@ -9,7 +9,7 @@ referencjach. Testy są pisane bez zewnętrznego frameworka, aby student mógł
 Z katalogu głównego repozytorium:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
     04-wskazniki-referencje-pamiec/tests/test_wskazniki_referencje.cpp \
     -o /tmp/test_wskazniki_referencje
 

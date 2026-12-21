@@ -62,14 +62,14 @@ Ten sam przykład znajduje się w pliku [examples/hello.cpp](examples/hello.cpp)
 Dla kompilatora `g++`:
 
 ```sh
-g++ -std=c++17 -Wall -Wextra -pedantic examples/hello.cpp -o hello
+g++ -std=c++20 -Wall -Wextra -pedantic examples/hello.cpp -o hello
 ./hello
 ```
 
 Dla kompilatora `clang++`:
 
 ```sh
-clang++ -std=c++17 -Wall -Wextra -pedantic examples/hello.cpp -o hello
+clang++ -std=c++20 -Wall -Wextra -pedantic examples/hello.cpp -o hello
 ./hello
 ```
 

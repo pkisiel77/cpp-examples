@@ -22,7 +22,7 @@ Do nauki na zajęciach wystarczą materiały z tego repozytorium.
 Większość pojedynczych plików można kompilować tak:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic plik.cpp -o program
+c++ -std=c++20 -Wall -Wextra -pedantic plik.cpp -o program
 ./program
 ```
 

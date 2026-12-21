@@ -16,7 +16,7 @@ musi robić wszystko. Najpierw wybierz zadania podstawowe, potem mini-sprawdzian
 | `06-oop` | zadania z `06-oop/07-zadania.md` | [figury i polimorfizm](../06-oop/08-cwiczenie-figury-polimorfizm.md) | wybieraj projekty z klasami i stanem |
 | `07-stl-struktury-danych` | zadania z `07-stl-struktury-danych/07-zadania.md` | rozbudowa HRMS albo katalogu danych | dobry moment na system zadań, bazę pojazdów albo kolejkę zamówień |
 | `08-projekt-build-testy` | mini-projekt z `08-projekt-build-testy/08-zadania.md` | [kalkulator RPN](../08-projekt-build-testy/09-cwiczenie-kalkulator-rpn.md) | przygotuj szkielet projektu zaliczeniowego |
-| `09-modern-cpp` | zadania z `09-modern-cpp/09-zadania.md` | refaktoryzacja wcześniejszego programu | można rozpocząć projekt zaliczeniowy |
+| `09-modern-cpp` | zadania z `09-modern-cpp/14-zadania.md` | refaktoryzacja wcześniejszego programu | można rozpocząć projekt zaliczeniowy |
 | `10-projekty` | [checklista projektu](../10-projekty/checklista-projektu.md) | wariant rozszerzony projektu | odbiór i prezentacja |
 
 ## Jak wybrać poziom

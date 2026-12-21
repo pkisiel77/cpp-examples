@@ -35,7 +35,7 @@ Najczęściej używane kompilatory C++:
 - `clang++` - często dostępny na macOS i Linuxie,
 - `cl` - kompilator Microsoft Visual C++ na Windows.
 
-W tym kursie przykłady zakładają standard C++17.
+W tym kursie przykłady zakładają standard C++20.
 
 ## Sprawdzenie kompilatora
 
@@ -55,6 +55,20 @@ Jeśli terminal wypisze wersję kompilatora, środowisko jest gotowe do prostych
 ćwiczeń. Jeśli pojawi się komunikat typu `command not found`, kompilator nie
 jest zainstalowany albo nie jest dostępny w zmiennej `PATH`.
 
+### Jaka wersja wystarczy
+
+Najlepiej używać kompilatora nie starszego niż:
+
+- GCC 13,
+- Clang 17,
+- Xcode 16 na macOS,
+- Visual Studio 2022 w wersji 17.2 na Windows.
+
+W Visual Studio standard włącza flaga `/std:c++20`, a nie `-std=c++20`.
+
+Segmenty 00-08 skompilujesz też w GCC 11 i 12. Nowsza wersja jest potrzebna
+dopiero w lekcji o `std::format` w segmencie 09.
+
 ## Przykład praktyczny
 
 Utwórz plik `main.cpp`:
@@ -72,7 +86,7 @@ int main()
 Skompiluj program:
 
 ```bash
-g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o hello
+g++ -std=c++20 -Wall -Wextra -pedantic main.cpp -o hello
 ```
 
 Uruchom program na Linuxie albo macOS:
@@ -101,13 +115,13 @@ Hello, C++!
 W poleceniu:
 
 ```bash
-g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o hello
+g++ -std=c++20 -Wall -Wextra -pedantic main.cpp -o hello
 ```
 
 poszczególne elementy oznaczają:
 
 - `g++` - uruchomienie kompilatora,
-- `-std=c++17` - użycie standardu C++17,
+- `-std=c++20` - użycie standardu C++20,
 - `-Wall` - włączenie podstawowych ostrzeżeń,
 - `-Wextra` - włączenie dodatkowych ostrzeżeń,
 - `-pedantic` - dokładniejsze sprawdzanie zgodności ze standardem,
@@ -132,6 +146,23 @@ Co sprawdzić:
 - czy kompilator jest zainstalowany,
 - czy terminal został uruchomiony ponownie po instalacji,
 - czy katalog z kompilatorem jest dodany do `PATH`.
+
+### Za stary kompilator
+
+Objaw:
+
+```text
+error: unrecognized command line option '-std=c++20'
+```
+
+albo:
+
+```text
+fatal error: format: No such file or directory
+```
+
+Sprawdź wersję kompilatora i zainstaluj nowszą. Jeśli masz kilka wersji, podaj
+właściwą w poleceniu, np. `g++-13` zamiast `g++`.
 
 ### Błąd składni
 
@@ -164,7 +195,7 @@ dir
 1. Sprawdź wersję kompilatora poleceniem `g++ --version` albo
    `clang++ --version`.
 2. Utwórz plik `main.cpp` z programem wypisującym `Hello, C++!`.
-3. Skompiluj program z flagami `-std=c++17 -Wall -Wextra -pedantic`.
+3. Skompiluj program z flagami `-std=c++20 -Wall -Wextra -pedantic`.
 4. Uruchom program w terminalu.
 5. Celowo usuń średnik z programu, skompiluj ponownie i przeczytaj komunikat
    błędu.

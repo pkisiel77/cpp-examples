@@ -20,7 +20,7 @@ Przed rozpoczęciem lekcji warto znać:
 ### Co oznacza modern C++
 
 Modern C++ to styl pisania kodu korzystający z nowszych standardów języka,
-szczególnie C++11, C++14, C++17 i nowszych. Nie chodzi tylko o nowe słowa
+szczególnie C++11, C++14, C++17 i C++20. Nie chodzi tylko o nowe słowa
 kluczowe. Ważniejsza jest zmiana stylu:
 
 - mniej ręcznego zarządzania pamięcią,
@@ -110,7 +110,9 @@ Ten segment rozwija wybrane tematy:
 - podstawy semantyki przenoszenia,
 - przestrzenie nazw,
 - moduły jako temat C++20,
-- podstawy wielowątkowości.
+- podstawy wielowątkowości,
+- nowości C++20: `std::format`, `std::span`, zakresy i widoki, operator `<=>`
+  oraz concepts.
 
 ## Przykład referencyjny
 
@@ -120,7 +122,7 @@ Przykład znajduje się w pliku
 Kompilacja:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
   examples/modern_cpp_overview.cpp -o modern_cpp_overview
 ./modern_cpp_overview
 ```
@@ -139,8 +141,8 @@ c++ -std=c++17 -Wall -Wextra -pedantic \
 Student zalicza lekcję, jeśli potrafi:
 
 - wyjaśnić ogólnie, czym jest modern C++,
-- wskazać przykłady konstrukcji z C++11 i C++17,
+- wskazać przykłady konstrukcji z C++11, C++17 i C++20,
 - użyć inicjalizacji klamrowej,
 - zastosować pętlę zakresową,
 - rozpoznać lambdę,
-- skompilować przykład w standardzie C++17.
+- skompilować przykład w standardzie C++20.

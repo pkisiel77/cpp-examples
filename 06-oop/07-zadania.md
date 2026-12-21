@@ -12,7 +12,7 @@ kompilować się bez błędów i wypisywać wynik w czytelnej formie.
 Przykład kompilacji:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic nazwa_pliku.cpp -o program
+c++ -std=c++20 -Wall -Wextra -pedantic nazwa_pliku.cpp -o program
 ./program
 ```
 
@@ -22,7 +22,7 @@ Klasy powinny mieć czytelne nazwy, a pola powinny być prywatne, jeśli zadanie
 
 W zadaniach z tego segmentu zwracaj uwagę na:
 
-- kompilację z flagami `-std=c++17 -Wall -Wextra -pedantic`,
+- kompilację z flagami `-std=c++20 -Wall -Wextra -pedantic`,
 - prywatne pola i publiczne metody tylko tam, gdzie są potrzebne,
 - metody `const` dla operacji, które nie zmieniają obiektu,
 - konstruktory ustawiające obiekt od razu w poprawnym stanie,

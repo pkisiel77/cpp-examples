@@ -40,7 +40,7 @@ Przykładowe menu:
 
 Projekt powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - używać klasy `Account` do reprezentowania konta,
 - używać klasy `Atm` albo `AtmSession` do obsługi sesji użytkownika,
 - ukrywać saldo i PIN w polach prywatnych,

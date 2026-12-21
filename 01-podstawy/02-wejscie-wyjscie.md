@@ -157,7 +157,7 @@ Ten przykład znajduje się w pliku [examples/program_arguments.cpp](examples/pr
 Uruchomienie:
 
 ```sh
-g++ -std=c++17 -Wall -Wextra -pedantic \
+g++ -std=c++20 -Wall -Wextra -pedantic \
     examples/program_arguments.cpp -o program_arguments
 ./program_arguments Ala ma kota
 ```

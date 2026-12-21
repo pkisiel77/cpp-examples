@@ -49,7 +49,7 @@ Przykład formatu:
 
 Projekt powinien:
 
-- być napisany w C++17,
+- być napisany w C++20,
 - używać `std::ofstream` zamiast `FILE*`,
 - używać `std::string` zamiast `char*`,
 - mieć interfejs wspólny dla różnych miejsc zapisu,

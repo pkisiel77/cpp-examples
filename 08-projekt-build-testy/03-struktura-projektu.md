@@ -122,7 +122,7 @@ examples/project-layout/
 Kompilacja aplikacji:
 
 ```sh
-c++ -std=c++17 \
+c++ -std=c++20 \
   -I examples/project-layout/include \
   examples/project-layout/src/main.cpp \
   examples/project-layout/src/counter.cpp \
@@ -138,7 +138,7 @@ Uruchomienie aplikacji:
 Kompilacja testów:
 
 ```sh
-c++ -std=c++17 \
+c++ -std=c++20 \
   -I examples/project-layout/include \
   examples/project-layout/tests/counter_tests.cpp \
   examples/project-layout/src/counter.cpp \

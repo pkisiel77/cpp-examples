@@ -15,7 +15,7 @@ wynikowe w `/tmp/cpp-examples-build`.
 Przydatne zmienne:
 
 - `CXX` - kompilator, domyślnie `c++`,
-- `STD` - standard C++, domyślnie `-std=c++17`,
+- `STD` - standard C++, domyślnie `-std=c++20`,
 - `BUILD_DIR` - katalog wynikowy.
 
 ## Walidacja linków

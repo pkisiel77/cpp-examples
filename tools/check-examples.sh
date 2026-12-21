@@ -3,7 +3,7 @@
 set -eu
 
 CXX=${CXX:-c++}
-STD=${STD:--std=c++17}
+STD=${STD:--std=c++20}
 BUILD_DIR=${BUILD_DIR:-/tmp/cpp-examples-build}
 
 mkdir -p "$BUILD_DIR"
@@ -149,6 +149,12 @@ echo "test 09 modern-cpp"
     09-modern-cpp/tests/test_modern_cpp.cpp \
     -o "$BUILD_DIR/09_test_modern_cpp"
 "$BUILD_DIR/09_test_modern_cpp"
+
+echo "test 09 cpp20"
+"$CXX" "$STD" -Wall -Wextra -pedantic \
+    09-modern-cpp/tests/test_cpp20.cpp \
+    -o "$BUILD_DIR/09_test_cpp20"
+"$BUILD_DIR/09_test_cpp20"
 
 echo "compile 09 code-organization"
 "$CXX" "$STD" -Wall -Wextra -pedantic \

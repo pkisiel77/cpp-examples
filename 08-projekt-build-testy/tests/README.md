@@ -9,7 +9,7 @@ spójne z lekcją o prostych testach.
 Z katalogu głównego repozytorium:
 
 ```sh
-c++ -std=c++17 -Wall -Wextra -pedantic \
+c++ -std=c++20 -Wall -Wextra -pedantic \
     08-projekt-build-testy/tests/test_split_project_calculator.cpp \
     08-projekt-build-testy/examples/split-project/calculator.cpp \
     -o /tmp/test_split_project_calculator
