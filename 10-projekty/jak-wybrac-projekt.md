@@ -35,7 +35,8 @@ obiektów i więcej przypadków brzegowych:
 - [Projekt 05 - Snake](project-05-snake.md),
 - [Projekt 06 - Pac-Man](project-06-pacman.md),
 - [Projekt 13 - Najkrótsza droga w labiryncie](project-13-labirynt.md),
-- [Projekt 15 - Snake w oknie graficznym](project-15-snake-w-oknie.md).
+- [Projekt 15 - Snake w oknie graficznym](project-15-snake-w-oknie.md),
+- [Projekt 16 - Wykresy wydatków w oknie](project-16-wykresy-w-oknie.md).
 
 ## 2. Dopasuj projekt do materiału
 
@@ -47,7 +48,8 @@ obiektów i więcej przypadków brzegowych:
 | Stan użytkownika i walidację | Symulator bankomatu, System zadań |
 | Grafy, kolejki i animację w terminalu | Labirynt |
 | Wykresy w terminalu i grupowanie danych | Menedżer wydatków |
-| Okno graficzne, CMake i bibliotekę zewnętrzną | Snake w oknie |
+| Okno graficzne, CMake i bibliotekę zewnętrzną | Snake w oknie, Wykresy w oknie |
+| Mysz, skalę osi i oddzielenie geometrii od rysowania | Wykresy w oknie |
 | Algorytmy i parsowanie | Kalkulator, Parser CSV |
 | Pętlę gry i stan planszy | Kółko i krzyżyk, Snake, Tetris, Pac-Man |
 | Testy i strukturę projektu | Każdy projekt, szczególnie Logger albo Kalkulator |
@@ -57,7 +59,7 @@ obiektów i więcej przypadków brzegowych:
 Przed zatwierdzeniem tematu odpowiedz na pytania:
 
 - Czy umiesz opisać wariant minimum w pięciu punktach?
-- Czy projekt da się uruchomić w terminalu bez dodatkowych bibliotek? Wyjątkiem jest Projekt 15, w którym bibliotekę pobiera CMake.
+- Czy projekt da się uruchomić w terminalu bez dodatkowych bibliotek? Wyjątkiem są projekty 15 i 16, w których bibliotekę pobiera CMake.
 - Czy jesteś w stanie przygotować pierwszą działającą wersję w ciągu jednej lub dwóch sesji pracy?
 - Czy wiesz, jakie dane program będzie przechowywał?
 - Czy potrafisz wymienić trzy scenariusze sprawdzenia?

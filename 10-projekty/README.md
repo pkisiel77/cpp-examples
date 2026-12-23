@@ -48,6 +48,7 @@ projekt do poziomu trudności, czasu i materiału, który chcesz przećwiczyć.
 ### Algorytmy i wizualizacja
 
 - [Projekt 13 - Najkrótsza droga w labiryncie](project-13-labirynt.md)
+- [Projekt 16 - Wykresy wydatków w oknie](project-16-wykresy-w-oknie.md)
 
 ## Status porządkowania
 
@@ -67,7 +68,8 @@ Opisy w docelowym formacie:
 - `project-12-symulator-bankomatu.md`,
 - `project-13-labirynt.md`,
 - `project-14-menedzer-wydatkow.md`,
-- `project-15-snake-w-oknie.md`.
+- `project-15-snake-w-oknie.md`,
+- `project-16-wykresy-w-oknie.md`.
 
 <!-- ebook:skip -->
 Uporządkowane materiały pomocnicze:
