@@ -143,6 +143,9 @@ Minimalna pętla gry powinna wykonywać powtarzalnie:
 W prostej wersji można sterować komendami tekstowymi, np. `w`, `a`, `s`, `d`,
 zamiast obsługiwać natychmiastowy odczyt klawiszy.
 
+Natychmiastowy odczyt klawiszy, pętlę gry z limitem czasu i kolory pokazuje
+lekcja [Interaktywny terminal: ncurses](terminal-ncurses.md).
+
 ## Minimalny wariant zaliczeniowy
 
 Minimalna wersja projektu powinna zawierać:
@@ -176,7 +179,7 @@ Możliwe rozszerzenia:
 - poziomy trudności,
 - testy automatyczne ruchu i kolizji,
 - tryb demonstracyjny z ustalonymi pozycjami jedzenia,
-- obsługa natychmiastowego odczytu klawiszy.
+- obsługa natychmiastowego odczytu klawiszy (biblioteka ncurses).
 
 ## Kryteria oceny
 
