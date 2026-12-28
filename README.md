@@ -2,6 +2,8 @@
 
 Repozytorium jest uporządkowane jako kurs C++ podzielony na segmenty nauki. Każdy segment ma własny katalog i `README.md` z proponowaną kolejnością pracy.
 
+Wolisz czytać jako książkę? Kurs jest też dostępny jako [ebook](#ebook) (PDF i EPUB, z rozwiązaniami projektów).
+
 ## Jak korzystać z repozytorium
 
 Dla studenta:
@@ -21,13 +23,22 @@ Dla prowadzącego:
 
 ## Ebook
 
-Na podstawie tego kursu powstał ebook „Kurs C++” w wersji polskiej
-i angielskiej (PDF i EPUB, z archiwum kodu przykładów). Ebook jest
-przygotowany dla osób uczących się samodzielnie i jest dostępny w sklepie
-Payhip w modelu „zapłać, ile chcesz” (od 2,99 €):
+Na podstawie tego kursu powstał ebook „Kurs C++: Od podstaw do własnego
+projektu” dla osób uczących się samodzielnie. Ma te same lekcje co
+repozytorium, a do tego:
 
-- [Kurs C++ (PL)](https://payhip.com/b/RNo9K)
-- [C++ Course (EN)](https://payhip.com/b/cB2Hi)
+- diagramy i kolorowe ramki z celami, typowymi błędami i pytaniami kontrolnymi,
+- pełne rozwiązania wybranych projektów (m.in. Tetris w terminalu) z kodem i testami,
+- PDF, EPUB i archiwum kodu przykładów,
+- wersję angielską.
+
+Ebook jest w sklepie Payhip w modelu „zapłać, ile chcesz”. Na stronie
+produktu jest bezpłatna próbka PDF.
+
+- [Kurs C++ (PL)](https://payhip.com/b/RNo9K), od 7,99 €
+- [C++ Course (EN)](https://payhip.com/b/cB2Hi), od 9,99 €
+
+Kurs w tym repozytorium pozostaje bezpłatny.
 
 ## Ścieżka nauki
 
