@@ -21,11 +21,15 @@ compile_one() {
         *thread_basics.cpp)
             extra_flags="-pthread"
             ;;
+        *ncurses_*.cpp)
+            # Biblioteka ncurses: w Ubuntu pakiet libncurses-dev.
+            extra_flags="-lncurses"
+            ;;
     esac
 
     echo "compile $src"
     # shellcheck disable=SC2086
-    "$CXX" "$STD" -Wall -Wextra -pedantic $extra_flags "$src" -o "$out"
+    "$CXX" "$STD" -Wall -Wextra -pedantic "$src" -o "$out" $extra_flags
 }
 
 run_compiled_example() {

@@ -39,6 +39,9 @@ projekt do poziomu trudności, czasu i materiału, który chcesz przećwiczyć.
 
 ### Gry
 
+Do gier w terminalu przydaje się lekcja
+[Interaktywny terminal: ncurses](terminal-ncurses.md).
+
 - [Projekt 03 - Gra kółko i krzyżyk](gra-kolko-krzyzyk.md)
 - [Projekt 04 - Tetris](project-04-tetris.md)
 - [Projekt 05 - Snake](project-05-snake.md)
@@ -165,6 +168,7 @@ Student zalicza segment, jeśli potrafi samodzielnie:
 - [jak-wybrac-projekt.md](jak-wybrac-projekt.md) - przewodnik wyboru tematu i pierwszego planu pracy.
 - [plan-pracy-nad-projektem.md](plan-pracy-nad-projektem.md) - harmonogram pracy od pierwszej wersji do pokazu.
 - [checklista-projektu.md](checklista-projektu.md) - lista kontroli przed oddaniem i pokazem projektu.
+- [terminal-ncurses.md](terminal-ncurses.md) - lekcja o bibliotece ncurses: klawisze, pętla gry i kolory w terminalu.
 - [karta-oceny-projektu.md](karta-oceny-projektu.md) - karta odbioru, punktacji i poprawek.
 - `tnt-tasks/` - starsze zadania źródłowe z mapą ich docelowego użycia.
 - `archive/` - stare wersje plików po wchłonięciu ich treści do nowych opisów.
