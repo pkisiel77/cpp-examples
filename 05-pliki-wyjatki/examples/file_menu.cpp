@@ -26,6 +26,13 @@ int wczytajWybor()
 
     if (!(std::cin >> wybor))
     {
+        // Koniec danych (Ctrl+D, Ctrl+Z albo koniec pliku na wejsciu):
+        // clear i ignore nic tu nie pomoga, wiec konczymy program.
+        if (std::cin.eof())
+        {
+            return 0;
+        }
+
         std::cin.clear();
         ignorujReszteLinii();
         return -1;

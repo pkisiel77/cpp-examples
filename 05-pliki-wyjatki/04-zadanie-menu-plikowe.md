@@ -103,6 +103,20 @@ if (!(std::cin >> wybor))
 
 `std::cin.clear()` przywraca strumień do stanu poprawnego. `std::cin.ignore(...)` pomija wszystkie znaki do końca linii, łącznie z `'\n'`. W przykładzie referencyjnym to drugie wywołanie jest zamknięte w funkcji `ignorujReszteLinii()`.
 
+Jest jeszcze jeden przypadek: koniec danych. Użytkownik może nacisnąć
+`Ctrl+D` (Linux, macOS) albo `Ctrl+Z` i Enter (Windows), a dane mogą też
+przyjść z pliku, w którym zabraknie opcji `0`. Wtedy `std::cin.eof()` zwraca
+`true`, a `clear()` i `ignore()` nie pomogą, bo nie ma już czego czytać.
+Menu wypisywałoby się w nieskończoność. Przykład referencyjny traktuje koniec
+danych jak wybór `0`:
+
+```cpp
+if (std::cin.eof())
+{
+    return 0;
+}
+```
+
 ## Przykład referencyjny
 
 Pełny przykład znajduje się w pliku [examples/file_menu.cpp](examples/file_menu.cpp).
