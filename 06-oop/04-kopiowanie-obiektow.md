@@ -112,6 +112,23 @@ Konstruktor kopiujący tworzy nowy obiekt. Operator przypisania kopiującego
 (`operator=`) zmienia obiekt, który już istnieje. Kompilator generuje
 automatycznie obie te operacje.
 
+Jest jeden wyjątek. Jeśli klasa ma własny konstruktor kopiujący, jak `Konto`
+wyżej, automatycznie wygenerowany operator przypisania jest przestarzały.
+Przy flagach `-Wall -Wextra` Clang i GCC ostrzegają przy `konto2 = konto1;`
+(`-Wdeprecated-copy`). Wtedy trzeba napisać także operator przypisania:
+
+```cpp
+Konto& operator=(const Konto& inne)
+{
+    wlasciciel = inne.wlasciciel;
+    saldo = inne.saldo;
+    return *this;
+}
+```
+
+Operator zwraca referencję do obiektu, żeby działał zapis `a = b = c;`.
+To pierwszy przykład reguły trzech, opisanej niżej.
+
 ### Kiedy pisać własne kopiowanie
 
 Własny konstruktor kopiujący piszemy wtedy, gdy kopiowanie pole po polu nie

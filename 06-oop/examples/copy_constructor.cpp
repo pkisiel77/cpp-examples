@@ -17,6 +17,16 @@ public:
         saldo = inne.saldo;
     }
 
+    // Klasa ma wlasny konstruktor kopiujacy, wiec potrzebuje tez operatora
+    // przypisania. Bez niego -Wextra ostrzega przy "trzecie = pierwsze".
+    Konto& operator=(const Konto& inne)
+    {
+        std::cout << "Przypisanie konta: " << inne.wlasciciel << std::endl;
+        wlasciciel = inne.wlasciciel;
+        saldo = inne.saldo;
+        return *this;
+    }
+
     std::string pobierzWlasciciela() const
     {
         return wlasciciel;
@@ -47,8 +57,12 @@ int main()
 
     drugie.wplac(50);
 
+    Konto trzecie("Bartek", 0);
+    trzecie = pierwsze;
+
     std::cout << pierwsze.pobierzWlasciciela() << ": " << pierwsze.pobierzSaldo() << std::endl;
     std::cout << drugie.pobierzWlasciciela() << ": " << drugie.pobierzSaldo() << std::endl;
+    std::cout << trzecie.pobierzWlasciciela() << ": " << trzecie.pobierzSaldo() << std::endl;
 
     return 0;
 }
