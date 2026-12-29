@@ -121,6 +121,47 @@ for (int row = 0; row < rows; row++)
 
 Pełny przykład znajduje się w pliku [examples/matrix_row_sums.cpp](examples/matrix_row_sums.cpp).
 
+### Tablica dwuwymiarowa jako parametr funkcji
+
+Tablicę dwuwymiarową też można przekazać do funkcji. W typie parametru
+liczba kolumn musi być podana, a liczbę wierszy można pominąć:
+
+```cpp
+const int WIERSZE = 3;
+const int KOLUMNY = 4;
+
+int sumaWiersza(int macierz[][KOLUMNY], int row)
+{
+    int suma = 0;
+
+    for (int col = 0; col < KOLUMNY; col++)
+    {
+        suma += macierz[row][col];
+    }
+
+    return suma;
+}
+```
+
+Wywołanie wygląda tak samo jak dla tablicy jednowymiarowej:
+
+```cpp
+int macierz[WIERSZE][KOLUMNY] = {};
+std::cout << sumaWiersza(macierz, 0) << std::endl;
+```
+
+Na co uważać:
+
+- Kompilator musi znać liczbę kolumn, żeby wiedzieć, gdzie zaczyna się
+  kolejny wiersz. Dlatego stałe `WIERSZE` i `KOLUMNY` deklarujemy przed
+  funkcjami, poza `main`.
+- Funkcja działa tylko dla tablic o tej liczbie kolumn. Tablica `int[3][5]`
+  nie pasuje do parametru `int[][4]`.
+- Tak jak przy tablicy jednowymiarowej, funkcja pracuje na oryginale.
+  Zmiana `macierz[row][col]` w funkcji zmienia tablicę w `main`.
+
+Pełny przykład znajduje się w pliku [examples/matrix_function.cpp](examples/matrix_function.cpp).
+
 ### Tablica dwuwymiarowa jako plansza
 
 Tablica dwuwymiarowa dobrze nadaje się do reprezentowania plansz.
