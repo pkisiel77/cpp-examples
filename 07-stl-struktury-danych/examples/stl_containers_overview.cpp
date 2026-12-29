@@ -27,7 +27,11 @@ int main()
         std::cout << liczba << std::endl;
     }
 
-    std::cout << "Ocena Matrix: " << ocenyFilmow["Matrix"] << std::endl;
+    auto matrix = ocenyFilmow.find("Matrix");
+    if (matrix != ocenyFilmow.end())
+    {
+        std::cout << "Ocena Matrix: " << matrix->second << std::endl;
+    }
     std::cout << "Pierwsze zadanie: " << zadania.front() << std::endl;
     std::cout << "Ostatnia operacja: " << historia.top() << std::endl;
 
