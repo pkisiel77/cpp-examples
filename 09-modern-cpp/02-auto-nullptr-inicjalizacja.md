@@ -114,11 +114,13 @@ z klamrami nie skompiluje się wcale:
 ```cpp
 double average = 4.7;
 int a = average; // kompiluje się, a == 4
-int b{average};  // błąd kompilacji: konwersja zawężająca
+int b{average};  // konwersja zawężająca: Clang zgłasza błąd, GCC ostrzega
 ```
 
-Dzięki temu taki błąd wychodzi już podczas kompilacji, a nie w działającym
-programie.
+Standard zabrania konwersji zawężającej w klamrach. Clang zgłasza błąd
+kompilacji. GCC tylko ostrzega (`-Wnarrowing`), a błąd zgłasza dopiero
+z flagą `-pedantic-errors`. W obu przypadkach problem widać już podczas
+kompilacji, a nie w działającym programie.
 
 ## Przykład referencyjny
 
