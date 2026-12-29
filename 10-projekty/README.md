@@ -22,6 +22,10 @@ Jeśli nie wiesz, który temat wybrać, zacznij od
 [przewodnika wyboru projektu](jak-wybrac-projekt.md). Dokument pomaga dobrać
 projekt do poziomu trudności, czasu i materiału, który chcesz przećwiczyć.
 
+Gry i część systemów korzystają z `enum class`, liczb losowych,
+`std::deque` albo `std::priority_queue`. Te narzędzia zbiera lekcja
+[Przed projektami](przed-projektami.md).
+
 ### Narzędzia konsolowe
 
 - [Projekt 01 - Logger](project-01-logger.md)
@@ -169,6 +173,7 @@ Student zalicza segment, jeśli potrafi samodzielnie:
 - [plan-pracy-nad-projektem.md](plan-pracy-nad-projektem.md) - harmonogram pracy od pierwszej wersji do pokazu.
 - [checklista-projektu.md](checklista-projektu.md) - lista kontroli przed oddaniem i pokazem projektu.
 - [terminal-ncurses.md](terminal-ncurses.md) - lekcja o bibliotece ncurses: klawisze, pętla gry i kolory w terminalu.
+- [przed-projektami.md](przed-projektami.md) - lekcja o `enum class`, liczbach losowych, `std::deque` i `std::priority_queue`.
 - [karta-oceny-projektu.md](karta-oceny-projektu.md) - karta odbioru, punktacji i poprawek.
 - `tnt-tasks/` - starsze zadania źródłowe z mapą ich docelowego użycia.
 - `archive/` - stare wersje plików po wchłonięciu ich treści do nowych opisów.
