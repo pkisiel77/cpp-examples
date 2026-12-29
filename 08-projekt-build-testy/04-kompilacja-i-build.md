@@ -112,6 +112,11 @@ zgłosić błąd podobny do:
 undefined reference to `Counter::addTask()'
 ```
 
+Tak wygląda komunikat linkera GNU (Linux, MinGW). Na macOS ten sam błąd
+zaczyna się od `Undefined symbols for architecture arm64:` i zawiera nazwę
+`"Counter::addTask()"`. Przykład pełnego komunikatu jest w lekcji
+[02-podzial-na-pliki.md](02-podzial-na-pliki.md).
+
 ### Artefakty w repozytorium
 
 Programy wynikowe, pliki `.o` i tymczasowe katalogi build nie powinny trafiać do
