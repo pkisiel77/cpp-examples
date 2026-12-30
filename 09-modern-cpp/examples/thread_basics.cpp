@@ -21,11 +21,16 @@ private:
     int total = 0;
 };
 
+// Osobny mutex do wypisywania: bez niego fragmenty linii z dwoch watkow
+// moga sie wymieszac.
+std::mutex outputMutex;
+
 void addMany(SafeCounter& counter, const std::string& name, int times) {
     for (int i = 0; i < times; ++i) {
         counter.add(1);
     }
 
+    std::lock_guard<std::mutex> lock{outputMutex};
     std::cout << name << " finished\n";
 }
 
