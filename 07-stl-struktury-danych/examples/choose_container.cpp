@@ -16,7 +16,16 @@ int main()
     std::cout << "Uczestnicy:" << std::endl;
     for (const auto& uczestnik : uczestnicy)
     {
-        std::cout << uczestnik << " ma punktow: " << punkty[uczestnik] << std::endl;
+        // find zamiast [], zeby nie dodawac do mapy uczestnika bez punktow.
+        auto wynik = punkty.find(uczestnik);
+        if (wynik != punkty.end())
+        {
+            std::cout << uczestnik << " ma punktow: " << wynik->second << std::endl;
+        }
+        else
+        {
+            std::cout << uczestnik << " nie ma jeszcze punktow" << std::endl;
+        }
     }
 
     std::cout << "Pierwsze do obslugi: " << kolejkaZgloszen.front() << std::endl;
