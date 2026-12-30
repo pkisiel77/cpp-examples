@@ -49,7 +49,8 @@ Projekt powinien:
 - używać `enum class` do kierunku ruchu,
 - oddzielać logikę gry od interfejsu terminalowego,
 - walidować zmianę kierunku, aby nie zawrócić bezpośrednio w siebie,
-- używać generatora liczb losowych z biblioteki standardowej,
+- używać generatora liczb losowych z biblioteki standardowej
+  (zob. lekcja [Przed projektami](przed-projektami.md)),
 - rozdzielać deklaracje i implementacje na pliki `.h` i `.cpp`,
 - kompilować się z flagami `-Wall -Wextra -pedantic`.
 

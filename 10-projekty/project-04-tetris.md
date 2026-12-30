@@ -49,7 +49,8 @@ Projekt powinien:
 - oddzielać logikę gry od interfejsu terminalowego,
 - obsługiwać wejście użytkownika w pętli gry,
 - walidować ruchy i obroty klocka przed ich wykonaniem,
-- używać generatora liczb losowych z biblioteki standardowej,
+- używać generatora liczb losowych z biblioteki standardowej
+  (zob. lekcja [Przed projektami](przed-projektami.md)),
 - rozdzielać deklaracje i implementacje na pliki `.h` i `.cpp`,
 - kompilować się z flagami `-Wall -Wextra -pedantic`.
 

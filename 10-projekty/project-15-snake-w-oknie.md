@@ -102,7 +102,8 @@ Projekt powinien:
 - używać klasy `Game`, która nie korzysta z rayliba,
 - używać `enum class` do kierunku i stanu gry,
 - używać `std::deque` do segmentów węża,
-- używać generatora liczb losowych z biblioteki standardowej,
+- używać generatora liczb losowych z biblioteki standardowej
+  (zob. lekcja [Przed projektami](przed-projektami.md)),
 - mieć testy logiki, które działają bez otwierania okna,
 - kompilować się z flagami `-Wall -Wextra -pedantic`.
 
