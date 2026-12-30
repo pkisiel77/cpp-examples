@@ -17,6 +17,14 @@ int main()
 
     liczby.remove(5);
 
+    if (!liczby.empty())
+    {
+        liczby.pop_front();
+    }
+
+    // Lista ma wlasna metode sort. std::sort nie dziala z lista.
+    liczby.sort();
+
     std::cout << "Lista:" << std::endl;
     for (const auto& liczba : liczby)
     {

@@ -119,9 +119,12 @@ Przydatne operacje:
 
 - `push_front` - dodaje element na początek,
 - `push_back` - dodaje element na koniec,
+- `pop_front` - usuwa pierwszy element,
+- `pop_back` - usuwa ostatni element,
 - `insert` - wstawia element w wybrane miejsce,
 - `erase` - usuwa element,
-- `remove` - usuwa elementy o podanej wartości.
+- `remove` - usuwa elementy o podanej wartości,
+- `sort` - sortuje listę rosnąco.
 
 Przykład:
 
@@ -129,6 +132,24 @@ Przykład:
 std::list<int> liczby = {7, 5, 16, 8};
 liczby.push_front(25);
 liczby.push_back(13);
+```
+
+`pop_front` i `pop_back`, tak jak `pop` w stosie i kolejce, nie wolno
+wywoływać na pustej liście:
+
+```cpp
+if (!liczby.empty())
+{
+    liczby.pop_front();
+}
+```
+
+Lista ma własną metodę `sort`. Algorytm `std::sort` z lekcji 03 nie działa
+z listą i daje błąd kompilacji, bo wymaga dostępu do elementów po
+indeksie, a lista go nie ma.
+
+```cpp
+liczby.sort();  // nie std::sort(liczby.begin(), liczby.end())
 ```
 
 Pełny przykład znajduje się w pliku [examples/list_operations.cpp](examples/list_operations.cpp).
