@@ -61,10 +61,15 @@ Wymagania:
 Utwórz strukturę `Student` oraz funkcję zwracającą wskaźnik do najlepszego
 studenta albo `nullptr`, jeśli lista jest pusta.
 
+Dodaj drugą funkcję, która szuka studenta po imieniu i zwraca wskaźnik do
+niego albo `nullptr`, jeśli takiego studenta nie ma.
+
 Scenariusze sprawdzenia:
 
 - pusta lista zwraca `nullptr`,
-- lista z kilkoma studentami zwraca studenta z najwyższą liczbą punktów.
+- lista z kilkoma studentami zwraca studenta z najwyższą liczbą punktów,
+- szukanie nieznanego imienia zwraca `nullptr`, a program wypisuje czytelny
+  komunikat zamiast odwoływać się do pustego wskaźnika.
 
 ### Zadanie 4. Pętla zakresowa
 
@@ -221,26 +226,32 @@ ale nie pisz kodu zależnego od jego konkretnej zawartości.
 
 ### Zadanie 19. Przestrzeń nazw
 
-Utwórz przestrzeń nazw `app::reports` i funkcję `printSummary`. Wywołaj ją przez
-operator `::`.
+Utwórz przestrzenie nazw `school::grades` i `school::attendance`. W każdej
+umieść funkcję `printReport` o tej samej nazwie: jedna wypisuje średnią ocen,
+druga liczbę nieobecności. Wywołaj obie przez operator `::`.
 
-Dodaj drugą funkcję o tej samej nazwie w innej przestrzeni nazw, aby pokazać,
-po co używa się kwalifikacji nazw.
+Następnie w osobnej funkcji użyj deklaracji `using` dla jednej z nich
+i wywołaj ją bez kwalifikacji. W komentarzu wyjaśnij, dlaczego
+`using namespace` dla obu przestrzeni naraz sprawiłoby kłopot.
 
 ### Zadanie 20. Podział na pliki
 
-Utwórz mały moduł logiczny `messages` z plikami:
+Utwórz mały moduł logiczny `tasks` z plikami:
 
-- `message.h`,
-- `message.cpp`,
+- `task.h`,
+- `task.cpp`,
 - `main.cpp`.
+
+Moduł ma strukturę `Task` z tytułem i informacją, czy zadanie jest wykonane,
+oraz funkcję, która zwraca opis zadania, np. `[x] Napisac testy` albo
+`[ ] Poprawic README`. Umieść je w przestrzeni nazw `app::tasks`.
 
 W komentarzu wyjaśnij różnicę między takim modułem logicznym a modułem C++20.
 
 Wymagania:
 
-- `message.h` ma zawierać deklaracje,
-- `message.cpp` ma zawierać implementację,
+- `task.h` ma zawierać deklaracje i ochronę przed wielokrotnym dołączeniem,
+- `task.cpp` ma zawierać implementację,
 - `main.cpp` ma korzystać z interfejsu z nagłówka.
 
 ## Poziom 5 - Wątki i mini-projekty
@@ -264,14 +275,21 @@ W komentarzu zapisz, dlaczego nie należy zakładać stałej kolejności wypisyw
 
 ### Zadanie 23. Bezpieczny licznik
 
-Utwórz klasę `SafeCounter` z `std::mutex`, metodą `add` i metodą `getTotal`.
-Uruchom kilka wątków zwiększających licznik.
+Utwórz klasę `SafeStats` z `std::mutex`, która zbiera liczby dodawane
+z kilku wątków. Metoda `add(int value)` zwiększa jednocześnie liczbę
+dodanych wartości i ich sumę. Metody `getCount` i `getSum` zwracają wyniki.
+Uruchom trzy wątki, z których każdy dodaje liczby od 1 do 100.
 
 Wymagania:
 
 - użyj `std::lock_guard<std::mutex>`,
+- obie zmiany w `add` mają być chronione tym samym zamknięciem mutexu,
 - wszystkie wątki muszą zostać zakończone przez `join`,
-- wynik końcowy powinien być zgodny z liczbą wykonanych inkrementacji.
+- wynik końcowy: 300 wartości o sumie 15150.
+
+W komentarzu wyjaśnij, czym ta klasa różni się od licznika `SafeCounter`
+z przykładu `thread_basics.cpp` i dlaczego dwa pola wymagają jednego
+wspólnego zamknięcia.
 
 ### Zadanie 24. Mini-projekt: monitor zadań
 
