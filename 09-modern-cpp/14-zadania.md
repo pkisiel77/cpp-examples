@@ -394,23 +394,37 @@ a późniejsza niż `2025-12-31`.
 
 ### Zadanie 29. Tabela wyników
 
-Utwórz strukturę `Score` z polami `player` i `points`. Napisz operator `<=>`,
-który ustawia wyniki od najwyższego, a przy remisie alfabetycznie.
+Utwórz strukturę `Score` z polami `player`, `points` i `seconds` (czas
+gry w sekundach). Napisz operator `<=>`, który ustawia wyniki według trzech
+reguł:
+
+1. więcej punktów jest wyżej,
+2. przy tej samej liczbie punktów wyżej jest krótszy czas,
+3. przy pełnym remisie gracze stoją alfabetycznie.
 
 Wymagania:
 
 - dodaj też `operator==`,
-- użyj `std::ranges::sort` bez lambdy.
+- użyj `std::ranges::sort` bez lambdy,
+- dane sprawdzające mają zawierać dwa wyniki z tą samą liczbą punktów
+  i różnym czasem oraz dwa wyniki z tymi samymi punktami i czasem.
+
+W komentarzu wyjaśnij, dlaczego przy punktach kolejność porównania jest
+odwrócona, a przy czasie nie.
 
 ### Zadanie 30. Suma tylko dla liczb
 
 Napisz szablon `sum`, który przyjmuje wektor dowolnych liczb, ale nie przyjmuje
-wektora tekstów.
+wektora tekstów ani wektora `bool` i `char`. Typy `bool` i `char` są dla
+kompilatora typami całkowitymi, ale suma wartości logicznych albo znaków
+rzadko ma sens.
 
 Wymagania:
 
-- użyj concept,
-- dodaj `static_assert` pokazujący, że `std::string` nie spełnia wymagania.
+- napisz własny concept, który łączy gotowe concepty z nagłówka `<concepts>`,
+- dodaj `static_assert` pokazujące, że `int` i `double` spełniają wymaganie,
+  a `std::string`, `bool` i `char` nie,
+- w komentarzu zapisz komunikat kompilatora dla wywołania z wektorem `bool`.
 
 ### Zadanie 31. Mini-projekt: ranking
 
