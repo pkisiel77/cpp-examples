@@ -145,11 +145,26 @@ c++ -std=c++20 \
 
 ### Brak pliku `.cpp` w kompilacji
 
-Objawem jest błąd linkera podobny do:
+Objawem jest błąd linkera. Na Linuksie i w Windows (MinGW) linker GNU
+zgłasza:
 
 ```text
 undefined reference to `add(int, int)'
 ```
+
+Na macOS ten sam błąd wygląda tak, niezależnie od tego, czy kompilujesz
+Clangiem, czy GCC:
+
+```text
+Undefined symbols for architecture arm64:
+  "add(int, int)", referenced from:
+      _main in main-1a2b3c.o
+ld: symbol(s) not found for architecture arm64
+```
+
+Na Macu z procesorem Intel zamiast `arm64` pojawia się `x86_64`. W obu
+wersjach ważna jest nazwa funkcji: linker zna jej deklarację, ale nie
+znalazł definicji.
 
 Rozwiązanie: dopisz do komendy kompilacji plik `.cpp` z implementacją.
 
