@@ -144,6 +144,36 @@ if (!liczby.empty())
 }
 ```
 
+### Wstawianie i usuwanie w środku
+
+`insert` wstawia element przed wskazanym miejscem, a `erase` usuwa element
+ze wskazanego miejsca. Miejsce podajemy iteratorem: `begin()` to pierwszy
+element, a `begin() + i` to element o indeksie `i`.
+
+```cpp
+std::vector<int> wartosci = {10, 20, 30, 40};
+
+wartosci.insert(wartosci.begin(), 5);      // 5 10 20 30 40
+wartosci.erase(wartosci.begin() + 2);      // 5 10 30 40
+```
+
+Gdy znasz wartość, ale nie jej indeks, najpierw ją wyszukaj. `std::find`
+z lekcji [03-algorytmy-stl.md](03-algorytmy-stl.md) zwraca iterator, który
+można od razu przekazać do `erase`:
+
+```cpp
+auto pozycja = std::find(wartosci.begin(), wartosci.end(), 30);
+if (pozycja != wartosci.end())
+{
+    wartosci.erase(pozycja);  // 5 10 40
+}
+```
+
+Sprawdzenie `!= wartosci.end()` jest konieczne: `erase(end())` to
+zachowanie niezdefiniowane. `insert` i `erase` w środku wektora przesuwają
+wszystkie dalsze elementy, więc przy dużych wektorach są wolniejsze niż
+`push_back` i `pop_back`.
+
 ### `empty`, `front`, `back`
 
 Przydatne metody:
