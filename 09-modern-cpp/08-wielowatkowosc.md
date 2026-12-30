@@ -90,6 +90,32 @@ std::thread worker{[&counter]() {
 Jeśli lambda przechwytuje referencje, trzeba pilnować, aby obiekty istniały tak
 długo, jak działa wątek.
 
+### Wypisywanie z kilku wątków
+
+`std::cout` też jest wspólnym zasobem. Sam strumień nie ulegnie uszkodzeniu, ale
+każde `<<` to osobna operacja. Zapis:
+
+```cpp
+std::cout << name << " finished\n";
+```
+
+to dwie operacje, a między nimi drugi wątek może wypisać swój tekst. Wynik
+wygląda wtedy np. tak:
+
+```text
+first threadsecond thread finished
+ finished
+```
+
+Kolejność całych linii i tak może się zmieniać przy każdym uruchomieniu. Żeby
+linie się nie mieszały, wypisywanie chroni się osobnym mutexem, tak jak
+w przykładzie referencyjnym:
+
+```cpp
+std::lock_guard<std::mutex> lock{outputMutex};
+std::cout << name << " finished\n";
+```
+
 ## Przykład referencyjny
 
 Przykład znajduje się w pliku
