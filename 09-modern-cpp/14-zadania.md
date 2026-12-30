@@ -71,6 +71,40 @@ Scenariusze sprawdzenia:
 Przepisz program z klasyczną pętlą indeksową na pętlę zakresową. Zapisz w
 komentarzu, która wersja jest czytelniejsza i dlaczego.
 
+```cpp
+#include <iostream>
+#include <string>
+#include <vector>
+
+int main()
+{
+    std::vector<std::string> cities = {"Krakow", "Gdansk", "Wroclaw"};
+    std::vector<int> temperatures = {3, -1, 5};
+
+    for (std::size_t i = 0; i < cities.size(); i++)
+    {
+        std::cout << cities[i] << std::endl;
+    }
+
+    int sum = 0;
+    for (std::size_t i = 0; i < temperatures.size(); i++)
+    {
+        sum += temperatures[i];
+    }
+    std::cout << "Suma temperatur: " << sum << std::endl;
+
+    for (std::size_t i = 0; i < cities.size(); i++)
+    {
+        std::cout << i + 1 << ". " << cities[i] << ": " << temperatures[i] << std::endl;
+    }
+
+    return 0;
+}
+```
+
+Zastanów się, czy wszystkie trzy pętle warto przepisać. Trzecia korzysta
+z indeksu w dwóch wektorach naraz.
+
 Nie używaj pętli zakresowej, jeśli potrzebujesz modyfikować indeks. W komentarzu
 opisz tę różnicę.
 
