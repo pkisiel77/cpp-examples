@@ -403,6 +403,13 @@ Przygotuj program `ranking`, który:
 - wypisuje nazwy graczy z wynikiem powyżej średniej,
 - liczy średnią w funkcji przyjmującej `std::span<const int>`.
 
+Podpowiedź: `std::span` pokazuje ciągły blok elementów jednego typu. Punkty
+leżą w strukturach `Score` obok nazw graczy, więc nie da się utworzyć z nich
+`std::span<const int>` bezpośrednio. Najpierw skopiuj punkty do
+`std::vector<int>`, np. przez `std::ranges::copy` z widokiem
+`std::views::transform` i `std::back_inserter` (lekcja
+[11-ranges-i-widoki.md](11-ranges-i-widoki.md)).
+
 <!-- ebook:skip -->
 Rozwiązania zadań 25-31 z omówieniem są w [ebooku](../README.md#ebook).
 <!-- /ebook:skip -->
