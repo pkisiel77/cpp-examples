@@ -403,6 +403,15 @@ Napisz program `order-monitor`, który:
 - uruchamia dwa wątki, z których każdy 1000 razy zwiększa bezpieczny licznik
   przetworzonych operacji (razem 2 × 1000 = 2000).
 
+Dane do sprawdzenia (możesz je wpisać w `main`):
+
+| Id | Wartość | Status |
+|---|---|---|
+| ORD-1 | 120 | Paid |
+| ORD-2 | 80 | New |
+| ORD-3 | 300 | Paid |
+| ORD-4 | 150 | Sent |
+
 Scenariusz sprawdzenia:
 
 ```text
