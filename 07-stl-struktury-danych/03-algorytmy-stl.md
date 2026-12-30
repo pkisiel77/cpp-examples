@@ -176,6 +176,28 @@ Przykłady predykatów:
 
 Predykaty są używane w algorytmach takich jak `find_if`, `count_if`, `copy_if` i `remove_if`.
 
+### Lambda, która korzysta ze zmiennej
+
+Puste nawiasy `[]` na początku lambdy oznaczają, że lambda nie widzi
+zmiennych lokalnych funkcji, w której powstała. Często predykat potrzebuje
+jednak wartości z zewnątrz, np. imienia wpisanego przez użytkownika. Wtedy
+podajemy tę zmienną w nawiasach kwadratowych:
+
+```cpp
+std::string szukane = "Ewa";
+
+auto wynik = std::find_if(osoby.begin(), osoby.end(), [&szukane](const Osoba& osoba)
+{
+    return osoba.imie == szukane;
+});
+```
+
+Zapis `[&szukane]` oznacza, że lambda używa zmiennej `szukane` przez
+referencję, bez kopiowania. Zapis `[szukane]` robi kopię. Bez niczego
+w nawiasach, czyli `[]`, kod się nie skompiluje: kompilator zgłosi, że
+zmiennej `szukane` nie można użyć w lambdzie. Więcej o przechwytywaniu
+jest w lekcji [09-modern-cpp/03-lambda-i-algorytmy.md](../09-modern-cpp/03-lambda-i-algorytmy.md).
+
 ## Typowe błędy
 
 ### Brak sprawdzenia wyniku `find_if`
