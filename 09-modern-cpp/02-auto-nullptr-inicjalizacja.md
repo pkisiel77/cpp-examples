@@ -108,8 +108,8 @@ Student student{"Anna", 82};
 ```
 
 Klamry zabraniają konwersji zawężających (*narrowing*), czyli takich, w których
-może zginąć część wartości. Zapis z `=` po cichu obetnie część ułamkową, a zapis
-z klamrami nie skompiluje się wcale:
+może zginąć część wartości. Zapis z `=` po cichu obetnie część ułamkową, a przy
+zapisie z klamrami kompilator zgłosi problem:
 
 ```cpp
 double average = 4.7;
