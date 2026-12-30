@@ -364,17 +364,21 @@ Napisz program `Biblioteka ocen filmów`, który:
 - tworzy ranking filmów malejąco po ocenie z użyciem `std::vector` i `std::sort`,
 - obsługuje pustą bibliotekę bez błędu.
 
+Oceny są w skali od `1` do `5`, tak jak w lekcji
+[04-map-i-slownik.md](04-map-i-slownik.md) i w przykładzie
+[examples/movie_library.cpp](examples/movie_library.cpp).
+
 Scenariusz sprawdzenia:
 
 ```text
-Dodaj: Matrix 9.0
-Dodaj: Alien 8.5
-Zmien: Matrix 9.5
-Szukaj: Matrix -> 9.5
+Dodaj: Matrix 4.5
+Dodaj: Alien 4.0
+Zmien: Matrix 5.0
+Szukaj: Matrix -> 5
 Szukaj: Brak -> nie znaleziono
 Ranking:
-Matrix 9.5
-Alien 8.5
+Matrix 5
+Alien 4
 ```
 
 ## Kryteria zaliczenia segmentu
