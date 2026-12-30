@@ -103,7 +103,21 @@ std::vector<Token> toReversePolishNotation(const std::vector<Token>& tokens) {
     std::vector<Token> output;
     std::vector<Token> operators;
 
+    // Wyrazenie infiksowe ma naprzemienna budowe: liczba albo "(", potem
+    // operator albo ")". Bez tego sprawdzenia "2 3 +" przeszloby, bo te
+    // tokeny sa juz poprawna ONP.
+    bool expectOperand = true;
+
     for (const Token& token : tokens) {
+        if (token.type == TokenType::Number || token.type == TokenType::LeftParen) {
+            if (!expectOperand) {
+                throw std::runtime_error("brakujacy operator");
+            }
+        } else if (expectOperand) {
+            throw std::runtime_error("brakujaca liczba");
+        }
+        expectOperand = token.type == TokenType::Operator || token.type == TokenType::LeftParen;
+
         if (token.type == TokenType::Number) {
             output.push_back(token);
         } else if (token.type == TokenType::Operator) {
@@ -133,6 +147,10 @@ std::vector<Token> toReversePolishNotation(const std::vector<Token>& tokens) {
                 throw std::runtime_error("brakujacy nawias otwierajacy");
             }
         }
+    }
+
+    if (expectOperand) {
+        throw std::runtime_error("niepelne wyrazenie");
     }
 
     while (!operators.empty()) {

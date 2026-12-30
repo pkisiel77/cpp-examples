@@ -143,6 +143,8 @@ nie są wymagane w wariancie podstawowym.
 4. Spróbuj obliczyć `10 / 0` i sprawdź komunikat błędu.
 5. Spróbuj obliczyć `(2 + 3` i sprawdź komunikat o nawiasach.
 6. Spróbuj obliczyć `2 + * 3` i sprawdź komunikat o składni.
+7. Spróbuj obliczyć `2 3 +` i sprawdź, czy program zgłasza błąd. To zapis
+   w ONP, a nie poprawne wyrażenie w zwykłym zapisie.
 
 ## Kryteria zaliczenia
 

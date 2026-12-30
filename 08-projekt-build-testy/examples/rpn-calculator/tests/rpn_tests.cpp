@@ -49,6 +49,13 @@ int main() {
     ok = expectError("") && ok;
     ok = expectError("2 +") && ok;
     ok = expectError("2 & 3") && ok;
+    ok = expectError("2 3 +") && ok;
+    ok = expectError("+ 2 3") && ok;
+    ok = expectError("2 3") && ok;
+    ok = expectError("2 (3)") && ok;
+    ok = expectError("(2)(3)") && ok;
+    ok = expectError("()") && ok;
+    ok = expectNear("((2))", 2.0) && ok;
 
     if (!ok) {
         return 1;
