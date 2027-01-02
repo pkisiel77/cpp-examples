@@ -20,6 +20,7 @@ Dla prowadzącego:
 - model oceniania jest w [docs/postepy-i-ocenianie.md](docs/postepy-i-ocenianie.md),
 - walidacja repozytorium jest opisana w [docs/walidacja-repo.md](docs/walidacja-repo.md),
 - audyt przykładów jest w [docs/przyklady-do-uzupelnienia.md](docs/przyklady-do-uzupelnienia.md).
+- gotowe scenariusze jednostek lekcyjnych, klucz do zadań i kartkówki są w płatnym [przewodniku dla nauczyciela](#przewodnik-dla-nauczyciela).
 
 ## Ebook
 
@@ -39,6 +40,23 @@ produktu jest bezpłatna próbka PDF.
 - [C++ Course (EN)](https://payhip.com/b/cB2Hi), od 9,99 €
 
 Kurs w tym repozytorium pozostaje bezpłatny.
+
+## Przewodnik dla nauczyciela
+
+Dla osób, które prowadzą zajęcia z tego kursu, jest osobna książka „Kurs C++.
+Przewodnik dla nauczyciela”:
+
+- plan 108 jednostek lekcyjnych po 45 minut, z przebiegiem każdej jednostki,
+- typowe nieporozumienia uczniów i sposoby ich wyjaśniania,
+- klucz do wszystkich zadań, mini-sprawdziany z kryteriami oceny i kartkówki
+  w grupach A i B,
+- plan okresu projektowego z kartą oceny,
+- 290 rozwiązań i 13 projektów w ZIP, sprawdzonych kompilatorami Clang i GCC.
+
+Przewodnik ma licencję nauczyciela i licencję szkolną:
+
+- [Przewodnik dla nauczyciela (PL)](https://payhip.com/b/GvgPK)
+- [Teacher's Guide (EN)](https://payhip.com/b/gU81E), do angielskiego ebooka
 
 ## Ścieżka nauki
 
